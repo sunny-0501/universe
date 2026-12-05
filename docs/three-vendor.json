@@ -1,0 +1,707 @@
+{
+  "schemaVersion": 1,
+  "generator": "scripts/extract-three.mjs",
+  "source": {
+    "path": "mirror/assets/observatory/scene.bundle@@v=9.js",
+    "manifest": "mirror/mirror-manifest.json",
+    "manifestKey": "https://xiaoku2300.github.io/assets/observatory/scene.bundle.js?v=9",
+    "bytes": 540727,
+    "sha256": "e24108e0a26d650e3d08a2247db59ed8d9e9838451f914a2dc9c9d1fa7d00f7b"
+  },
+  "three": {
+    "revision": "180",
+    "release": "r180",
+    "packagePatchVersion": null,
+    "versionEvidence": [
+      {
+        "byteOffset": 178266,
+        "line": 44,
+        "column": 49324,
+        "text": "revision:\"180\""
+      },
+      {
+        "byteOffset": 178394,
+        "line": 44,
+        "column": 49452,
+        "text": "window.__THREE__=\"180\""
+      }
+    ]
+  },
+  "extraction": {
+    "method": "Buffer.subarray(0, 499864), without decoding/re-encoding or rewriting source bytes; append only the documented ES export trailer.",
+    "range": {
+      "convention": "zero-based bytes, start inclusive, end exclusive",
+      "start": 0,
+      "endExclusive": 499864
+    },
+    "start": {
+      "byteOffset": 0,
+      "line": 1,
+      "column": 1
+    },
+    "endExclusive": {
+      "byteOffset": 499864,
+      "line": 3840,
+      "column": 50541
+    },
+    "bytes": 499864,
+    "sha256": "a213903cf4e808d6ee6a21a8f2df6e3b4ad18b55b431c7f975f9299525758cf7",
+    "libraryEnd": "e.unpackColorSpace=ne._getUnpackColorSpace()}};",
+    "firstAppBytesExcluded": "var Ri=Object.freeze({home:{number:\"00\",name:\"The armillary\"",
+    "excludedAppBytes": 40863
+  },
+  "license": {
+    "spdx": "MIT",
+    "noticesPreservedVerbatim": [
+      {
+        "byteOffset": 0,
+        "line": 1,
+        "column": 1,
+        "bytes": 91,
+        "text": "/**\n * @license\n * Copyright 2010-2025 Three.js Authors\n * SPDX-License-Identifier: MIT\n */"
+      },
+      {
+        "byteOffset": 178418,
+        "line": 44,
+        "column": 49476,
+        "bytes": 91,
+        "text": "/**\n * @license\n * Copyright 2010-2025 Three.js Authors\n * SPDX-License-Identifier: MIT\n */"
+      }
+    ]
+  },
+  "exports": {
+    "ACESFilmicToneMapping": "jr",
+    "AdditiveBlending": "ei",
+    "BufferAttribute": "Te",
+    "BufferGeometry": "we",
+    "Color": "kt",
+    "DirectionalLight": "ts",
+    "DoubleSide": "Ke",
+    "Float32BufferAttribute": "Ye",
+    "Group": "Pe",
+    "HemisphereLight": "Os",
+    "LinearSRGBColorSpace": "pi",
+    "Mesh": "Ce",
+    "MeshBasicMaterial": "Sn",
+    "MeshStandardMaterial": "ji",
+    "NormalBlending": "di",
+    "PerspectiveCamera": "He",
+    "Points": "Ps",
+    "SRGBColorSpace": "qe",
+    "Scene": "Jn",
+    "ShaderMaterial": "Ge",
+    "Texture": "nn",
+    "Vector3": "N",
+    "WebGLRenderer": "ka"
+  },
+  "exportCount": 23,
+  "exportEvidence": {
+    "ACESFilmicToneMapping": {
+      "local": "jr",
+      "kind": "constant",
+      "value": 4,
+      "sourceEvidence": [
+        {
+          "byteOffset": 389,
+          "line": 5,
+          "column": 302,
+          "text": "jr=4,mc=5"
+        },
+        {
+          "byteOffset": 364697,
+          "line": 3744,
+          "column": 114,
+          "text": "case jr:e=\"ACESFilmic\";break;"
+        }
+      ]
+    },
+    "AdditiveBlending": {
+      "local": "ei",
+      "kind": "constant",
+      "value": 2,
+      "sourceEvidence": [
+        {
+          "byteOffset": 154,
+          "line": 5,
+          "column": 67,
+          "text": "ei=2,Do=3"
+        },
+        {
+          "byteOffset": 410711,
+          "line": 3816,
+          "column": 9252,
+          "text": "case ei:i.blendFunc(i.ONE,i.ONE);break;"
+        }
+      ]
+    },
+    "BufferAttribute": {
+      "local": "Te",
+      "kind": "constructor",
+      "identityFlag": "isBufferAttribute",
+      "sourceEvidence": [
+        {
+          "byteOffset": 100494,
+          "line": 5,
+          "column": 100407,
+          "text": "Te=class{constructor(t,e,n=!1){if(Array.isArray(t))throw new TypeError(\"THREE.BufferAttribute: array should be a Typed Array.\");this.isBufferAttribute=!0"
+        }
+      ]
+    },
+    "BufferGeometry": {
+      "local": "we",
+      "kind": "constructor",
+      "identityFlag": "isBufferGeometry",
+      "concreteType": "BufferGeometry",
+      "sourceEvidence": [
+        {
+          "byteOffset": 104286,
+          "line": 5,
+          "column": 104199,
+          "text": "we=class i extends Nn{constructor(){super(),this.isBufferGeometry=!0"
+        }
+      ]
+    },
+    "Color": {
+      "local": "kt",
+      "kind": "constructor",
+      "identityFlag": "isColor",
+      "sourceEvidence": [
+        {
+          "byteOffset": 82984,
+          "line": 5,
+          "column": 82897,
+          "text": "kt=class{constructor(t,e,n){return this.isColor=!0"
+        }
+      ]
+    },
+    "DirectionalLight": {
+      "local": "ts",
+      "kind": "constructor",
+      "identityFlag": "isDirectionalLight",
+      "concreteType": "DirectionalLight",
+      "sourceEvidence": [
+        {
+          "byteOffset": 167812,
+          "line": 44,
+          "column": 38870,
+          "text": "ts=class extends Fs{constructor(t,e){super(t,e),this.isDirectionalLight=!0,this.type=\"DirectionalLight\""
+        }
+      ]
+    },
+    "DoubleSide": {
+      "local": "Ke",
+      "kind": "constant",
+      "value": 2,
+      "sourceEvidence": [
+        {
+          "byteOffset": 139,
+          "line": 5,
+          "column": 52,
+          "text": "Ke=2,Fn=0"
+        },
+        {
+          "byteOffset": 387742,
+          "line": 3788,
+          "column": 7852,
+          "text": "doubleSided:y.side===Ke"
+        },
+        {
+          "byteOffset": 411806,
+          "line": 3816,
+          "column": 10347,
+          "text": "L.side===Ke?_t(i.CULL_FACE):Q(i.CULL_FACE)"
+        }
+      ]
+    },
+    "Float32BufferAttribute": {
+      "local": "Ye",
+      "kind": "constructor",
+      "identityFlag": "isBufferAttribute",
+      "sourceEvidence": [
+        {
+          "byteOffset": 104151,
+          "line": 5,
+          "column": 104064,
+          "text": "Ye=class extends Te{constructor(t,e,n){super(new Float32Array(t),e,n)}}"
+        }
+      ]
+    },
+    "Group": {
+      "local": "Pe",
+      "kind": "constructor",
+      "identityFlag": "isGroup",
+      "concreteType": "Group",
+      "sourceEvidence": [
+        {
+          "byteOffset": 129436,
+          "line": 44,
+          "column": 494,
+          "text": "Pe=class extends Fe{constructor(){super(),this.isGroup=!0,this.type=\"Group\""
+        }
+      ]
+    },
+    "HemisphereLight": {
+      "local": "Os",
+      "kind": "constructor",
+      "identityFlag": "isHemisphereLight",
+      "concreteType": "HemisphereLight",
+      "sourceEvidence": [
+        {
+          "byteOffset": 163960,
+          "line": 44,
+          "column": 35018,
+          "text": "Os=class extends Fs{constructor(t,e,n){super(t,n),this.isHemisphereLight=!0,this.type=\"HemisphereLight\""
+        }
+      ]
+    },
+    "LinearSRGBColorSpace": {
+      "local": "pi",
+      "kind": "constant",
+      "value": "srgb-linear",
+      "sourceEvidence": [
+        {
+          "byteOffset": 1122,
+          "line": 5,
+          "column": 1035,
+          "text": "pi=\"srgb-linear\""
+        },
+        {
+          "byteOffset": 27171,
+          "line": 5,
+          "column": 27084,
+          "text": "[pi]:{primaries:t,whitePoint:n,transfer:Ss"
+        }
+      ]
+    },
+    "Mesh": {
+      "local": "Ce",
+      "kind": "constructor",
+      "identityFlag": "isMesh",
+      "concreteType": "Mesh",
+      "sourceEvidence": [
+        {
+          "byteOffset": 114507,
+          "line": 5,
+          "column": 114420,
+          "text": "Ce=class extends Fe{constructor(t=new we,e=new Sn){super(),this.isMesh=!0,this.type=\"Mesh\""
+        }
+      ]
+    },
+    "MeshBasicMaterial": {
+      "local": "Sn",
+      "kind": "constructor",
+      "identityFlag": "isMeshBasicMaterial",
+      "concreteType": "MeshBasicMaterial",
+      "sourceEvidence": [
+        {
+          "byteOffset": 99374,
+          "line": 5,
+          "column": 99287,
+          "text": "Sn=class extends Mn{constructor(t){super(),this.isMeshBasicMaterial=!0,this.type=\"MeshBasicMaterial\""
+        }
+      ]
+    },
+    "MeshStandardMaterial": {
+      "local": "ji",
+      "kind": "constructor",
+      "identityFlag": "isMeshStandardMaterial",
+      "concreteType": "MeshStandardMaterial",
+      "sourceEvidence": [
+        {
+          "byteOffset": 147697,
+          "line": 44,
+          "column": 18755,
+          "text": "ji=class extends Mn{constructor(t){super(),this.isMeshStandardMaterial=!0,this.type=\"MeshStandardMaterial\""
+        }
+      ]
+    },
+    "NormalBlending": {
+      "local": "di",
+      "kind": "constant",
+      "value": 1,
+      "sourceEvidence": [
+        {
+          "byteOffset": 149,
+          "line": 5,
+          "column": 62,
+          "text": "di=1,ei=2"
+        },
+        {
+          "byteOffset": 410994,
+          "line": 3816,
+          "column": 9535,
+          "text": "case di:i.blendFuncSeparate(i.SRC_ALPHA,i.ONE_MINUS_SRC_ALPHA,i.ONE,i.ONE_MINUS_SRC_ALPHA);break;"
+        }
+      ]
+    },
+    "PerspectiveCamera": {
+      "local": "He",
+      "kind": "constructor",
+      "identityFlag": "isPerspectiveCamera",
+      "concreteType": "PerspectiveCamera",
+      "sourceEvidence": [
+        {
+          "byteOffset": 123298,
+          "line": 9,
+          "column": 2716,
+          "text": "He=class extends Cs{constructor(t=50,e=1,n=.1,s=2e3){super(),this.isPerspectiveCamera=!0,this.type=\"PerspectiveCamera\""
+        }
+      ]
+    },
+    "Points": {
+      "local": "Ps",
+      "kind": "constructor",
+      "identityFlag": "isPoints",
+      "concreteType": "Points",
+      "sourceEvidence": [
+        {
+          "byteOffset": 141962,
+          "line": 44,
+          "column": 13020,
+          "text": "Ps=class extends Fe{constructor(t=new we,e=new Lr){super(),this.isPoints=!0,this.type=\"Points\""
+        }
+      ]
+    },
+    "SRGBColorSpace": {
+      "local": "qe",
+      "kind": "constant",
+      "value": "srgb",
+      "sourceEvidence": [
+        {
+          "byteOffset": 1112,
+          "line": 5,
+          "column": 1025,
+          "text": "qe=\"srgb\",pi=\"srgb-linear\""
+        },
+        {
+          "byteOffset": 27357,
+          "line": 5,
+          "column": 27270,
+          "text": "[qe]:{primaries:t,whitePoint:n,transfer:ue"
+        }
+      ]
+    },
+    "Scene": {
+      "local": "Jn",
+      "kind": "constructor",
+      "identityFlag": "isScene",
+      "concreteType": "Scene",
+      "sourceEvidence": [
+        {
+          "byteOffset": 132795,
+          "line": 44,
+          "column": 3853,
+          "text": "Jn=class extends Fe{constructor(){super(),this.isScene=!0,this.type=\"Scene\""
+        }
+      ]
+    },
+    "ShaderMaterial": {
+      "local": "Ge",
+      "kind": "constructor",
+      "identityFlag": "isShaderMaterial",
+      "concreteType": "ShaderMaterial",
+      "sourceEvidence": [
+        {
+          "byteOffset": 120586,
+          "line": 9,
+          "column": 4,
+          "text": "Ge=class extends Mn{constructor(t){super(),this.isShaderMaterial=!0,this.type=\"ShaderMaterial\""
+        }
+      ]
+    },
+    "Texture": {
+      "local": "nn",
+      "kind": "constructor",
+      "identityFlag": "isTexture",
+      "sourceEvidence": [
+        {
+          "byteOffset": 30002,
+          "line": 5,
+          "column": 29915,
+          "text": "nn=class i extends Nn{constructor(t=i.DEFAULT_IMAGE,e=i.DEFAULT_MAPPING,n=qn,s=qn,r=pn,a=ni,o=ln,c=_n,l=i.DEFAULT_ANISOTROPY,h=Bn){super(),this.isTexture=!0"
+        },
+        {
+          "byteOffset": 30993,
+          "line": 5,
+          "column": 30906,
+          "text": "get image(){return this.source.data}set image(t=null){this.source.data=t}"
+        },
+        {
+          "byteOffset": 34010,
+          "line": 5,
+          "column": 33923,
+          "text": "set needsUpdate(t){t===!0&&(this.version++,this.source.needsUpdate=!0)}"
+        }
+      ]
+    },
+    "Vector3": {
+      "local": "N",
+      "kind": "constructor",
+      "identityFlag": "isVector3",
+      "sourceEvidence": [
+        {
+          "byteOffset": 15314,
+          "line": 5,
+          "column": 15227,
+          "text": "N=class i{constructor(t=0,e=0,n=0){i.prototype.isVector3=!0"
+        }
+      ]
+    },
+    "WebGLRenderer": {
+      "local": "ka",
+      "kind": "constructor",
+      "identityFlag": "isWebGLRenderer",
+      "sourceEvidence": [
+        {
+          "byteOffset": 468114,
+          "line": 3840,
+          "column": 18791,
+          "text": "ka=class{constructor(t={}){let{canvas:e=Cc()"
+        },
+        {
+          "byteOffset": 468337,
+          "line": 3840,
+          "column": 19014,
+          "text": "reversedDepthBuffer:f=!1}=t;this.isWebGLRenderer=!0"
+        }
+      ]
+    }
+  },
+  "unavailableExports": {
+    "AmbientLight": {
+      "reason": "No retained constructor definition in the tree-shaken source; no alias or substitute was invented.",
+      "absentSourceText": [
+        {
+          "text": "this.isAmbientLight=!0",
+          "occurrencesInWholeBundle": 0
+        },
+        {
+          "text": "this.type=\"AmbientLight\"",
+          "occurrencesInWholeBundle": 0
+        }
+      ]
+    },
+    "PointLight": {
+      "reason": "No retained constructor definition in the tree-shaken source; no alias or substitute was invented.",
+      "absentSourceText": [
+        {
+          "text": "this.isPointLight=!0",
+          "occurrencesInWholeBundle": 0
+        },
+        {
+          "text": "this.type=\"PointLight\"",
+          "occurrencesInWholeBundle": 0
+        }
+      ]
+    },
+    "RingGeometry": {
+      "reason": "No retained constructor definition in the tree-shaken source; no alias or substitute was invented.",
+      "absentSourceText": [
+        {
+          "text": "RingGeometry",
+          "occurrencesInWholeBundle": 0
+        }
+      ]
+    },
+    "SphereGeometry": {
+      "reason": "No retained constructor definition in the tree-shaken source; no alias or substitute was invented.",
+      "absentSourceText": [
+        {
+          "text": "SphereGeometry",
+          "occurrencesInWholeBundle": 0
+        }
+      ]
+    },
+    "TextureLoader": {
+      "reason": "No retained constructor definition in the tree-shaken source; no alias or substitute was invented.",
+      "absentSourceText": [
+        {
+          "text": "TextureLoader",
+          "occurrencesInWholeBundle": 0
+        },
+        {
+          "text": "ImageLoader",
+          "occurrencesInWholeBundle": 0
+        },
+        {
+          "text": "extends Wr",
+          "occurrencesInWholeBundle": 0
+        }
+      ]
+    }
+  },
+  "sceneCompatibility": {
+    "scene": "content/astronomy-scene.mjs",
+    "consumers": [
+      {
+        "path": "content/astronomy-scene.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "ACESFilmicToneMapping",
+          "AdditiveBlending",
+          "BufferAttribute",
+          "BufferGeometry",
+          "Color",
+          "DirectionalLight",
+          "DoubleSide",
+          "Float32BufferAttribute",
+          "Group",
+          "HemisphereLight",
+          "LinearSRGBColorSpace",
+          "Mesh",
+          "MeshBasicMaterial",
+          "MeshStandardMaterial",
+          "NormalBlending",
+          "PerspectiveCamera",
+          "Points",
+          "SRGBColorSpace",
+          "Scene",
+          "ShaderMaterial",
+          "Vector3",
+          "WebGLRenderer"
+        ],
+        "missingSymbols": []
+      },
+      {
+        "path": "content/astronomy-primitives.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "BufferGeometry",
+          "DirectionalLight",
+          "Float32BufferAttribute",
+          "Texture"
+        ],
+        "missingSymbols": []
+      },
+      {
+        "path": "content/saturn-rings.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "BufferGeometry",
+          "Color",
+          "DoubleSide",
+          "Float32BufferAttribute",
+          "Group",
+          "Mesh",
+          "NormalBlending",
+          "Points",
+          "SRGBColorSpace",
+          "ShaderMaterial"
+        ],
+        "missingSymbols": []
+      },
+      {
+        "path": "content/solar-system.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "AdditiveBlending",
+          "BufferAttribute",
+          "BufferGeometry",
+          "Color",
+          "DoubleSide",
+          "Float32BufferAttribute",
+          "Group",
+          "Mesh",
+          "NormalBlending",
+          "Points",
+          "ShaderMaterial",
+          "Vector3"
+        ],
+        "missingSymbols": []
+      },
+      {
+        "path": "content/cosmic-bodies.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "AdditiveBlending",
+          "BufferAttribute",
+          "BufferGeometry",
+          "Color",
+          "DoubleSide",
+          "Float32BufferAttribute",
+          "Group",
+          "Mesh",
+          "MeshStandardMaterial",
+          "NormalBlending",
+          "Points",
+          "ShaderMaterial",
+          "Vector3"
+        ],
+        "missingSymbols": []
+      },
+      {
+        "path": "content/cosmic-journey.mjs",
+        "exists": true,
+        "vendor": "content/vendor/three.module.js",
+        "requiredSymbols": [
+          "ACESFilmicToneMapping",
+          "AdditiveBlending",
+          "BufferAttribute",
+          "BufferGeometry",
+          "Color",
+          "DirectionalLight",
+          "DoubleSide",
+          "Group",
+          "HemisphereLight",
+          "LinearSRGBColorSpace",
+          "Mesh",
+          "MeshBasicMaterial",
+          "MeshStandardMaterial",
+          "PerspectiveCamera",
+          "Points",
+          "SRGBColorSpace",
+          "Scene",
+          "ShaderMaterial",
+          "Vector3",
+          "WebGLRenderer"
+        ],
+        "missingSymbols": []
+      }
+    ],
+    "ready": true,
+    "requiredSymbols": [
+      "ACESFilmicToneMapping",
+      "AdditiveBlending",
+      "BufferAttribute",
+      "BufferGeometry",
+      "Color",
+      "DirectionalLight",
+      "DoubleSide",
+      "Float32BufferAttribute",
+      "Group",
+      "HemisphereLight",
+      "LinearSRGBColorSpace",
+      "Mesh",
+      "MeshBasicMaterial",
+      "MeshStandardMaterial",
+      "NormalBlending",
+      "PerspectiveCamera",
+      "Points",
+      "SRGBColorSpace",
+      "Scene",
+      "ShaderMaterial",
+      "Texture",
+      "Vector3",
+      "WebGLRenderer"
+    ],
+    "missingSymbols": [],
+    "missingConsumerFiles": [],
+    "status": "All THREE references in the consumer files exported."
+  },
+  "validation": {
+    "dynamicImport": "Checks the generated file, constants, constructor flags/types, instance and base-class identity, Texture image assignment and needsUpdate propagation; WebGLRenderer uses guarded source/prototype checks without a GL context.",
+    "checkMode": "Reads only; verifies source guards, both output files byte-for-byte, dynamic imports and THREE coverage for all consumer files. Missing symbols or consumer files cause exit code 1 in either mode."
+  },
+  "output": {
+    "path": "content/vendor/three.module.js",
+    "bytes": 500491,
+    "sha256": "49f1d8446388023342a910159f5512f410e149f00025a26e5b5f564ccd4b0795",
+    "verbatimPrefixBytes": 499864,
+    "appendedTrailerBytes": 627
+  }
+}

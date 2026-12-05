@@ -1,0 +1,833 @@
+{
+  "version": 3,
+  "startedAt": "2026-12-05T12:45:59.875Z",
+  "base": "http://127.0.0.1:4321",
+  "checks": [
+    "desktop first reveal has a real intermediate forming state",
+    "desktop textured 3D geometry submits real draw calls",
+    "desktop complete planet and layered star field are rendered",
+    "desktop all five texture files load locally",
+    "releasing the real pointer springs the ring back",
+    "desktop accessible control expands actual geometry",
+    "desktop horizontal drag rotates the planet with inertia",
+    "wheel near planet changes bounded zoom",
+    "desktop page switch preserves simultaneous intermediate geometries",
+    "desktop navigation keeps one canvas and renderer",
+    "desktop duplicate destination does not restart the transition",
+    "desktop interruption retains in-flight assembly",
+    "desktop interrupted transition reaches the last target",
+    "desktop pause cancels scene animation frames",
+    "desktop paused reload shows an assembled planet",
+    "desktop static expand button updates geometry without animation",
+    "desktop static reset button restores the planet",
+    "desktop paused navigation displays its complete target",
+    "mobile first reveal has a real intermediate forming state",
+    "mobile textured 3D geometry submits real draw calls",
+    "mobile complete planet and layered star field are rendered",
+    "mobile all five texture files load locally",
+    "mobile accessible control expands actual geometry",
+    "mobile horizontal drag rotates the planet with inertia",
+    "mobile vertical swipe scrolls the page",
+    "mobile vertical scrolling leaves drag rotation neutral",
+    "mobile page switch preserves simultaneous intermediate geometries",
+    "mobile navigation keeps one canvas and renderer",
+    "mobile duplicate destination does not restart the transition",
+    "mobile interruption retains in-flight assembly",
+    "mobile interrupted transition reaches the last target",
+    "mobile pause cancels scene animation frames",
+    "mobile paused reload shows an assembled planet",
+    "mobile static expand button updates geometry without animation",
+    "mobile static reset button restores the planet",
+    "mobile paused navigation displays its complete target",
+    "reduced motion bypasses opening and shows full geometry",
+    "desktop opening ignition preserves timeline, depth and focus",
+    "desktop opening aperture preserves timeline, depth and focus",
+    "desktop opening forge preserves timeline, depth and focus",
+    "desktop opening alignment preserves timeline, depth and focus",
+    "desktop opening name preserves timeline, depth and focus",
+    "desktop opening launch preserves timeline, depth and focus",
+    "desktop Escape restores page and scene from a frozen opening",
+    "mobile opening ignition preserves timeline, depth and focus",
+    "mobile opening aperture preserves timeline, depth and focus",
+    "mobile opening forge preserves timeline, depth and focus",
+    "mobile opening alignment preserves timeline, depth and focus",
+    "mobile opening name preserves timeline, depth and focus",
+    "mobile opening launch preserves timeline, depth and focus",
+    "mobile Escape restores page and scene from a frozen opening",
+    "dispose removes its canvas and query-scoped probe",
+    "motion states have zero console or runtime errors",
+    "motion states have zero failed asset requests",
+    "motion states have zero external resource requests"
+  ],
+  "states": [
+    {
+      "name": "desktop-forming",
+      "scene": "saturn",
+      "phase": "forming",
+      "progress": 0.02174,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49021449848956566,
+        "y": -0.12976250089309796,
+        "z": -0.2999137502021483,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 3,
+      "meshCount": 65,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.05,
+      "assemblies": {
+        "saturn": 0.026362291444070027,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 107,
+        "triangles": 25272,
+        "points": 748
+      }
+    },
+    {
+      "name": "desktop-idle",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.506274410082317,
+        "y": -0.11159919394465265,
+        "z": -0.293257273617711,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 237,
+      "meshCount": 50,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 3.9671000000000016,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 92,
+        "triangles": 37368,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-held",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0.80642,
+      "inspect": 0.80642,
+      "targetInspect": true,
+      "rotation": {
+        "x": 0.5090810077347664,
+        "y": -0.07570009897602173,
+        "z": -0.29227474595495007,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 273,
+      "meshCount": 50,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 4.567200000000005,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 91,
+        "triangles": 36848,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-expanded",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0.95148,
+      "inspect": 0.95148,
+      "targetInspect": true,
+      "rotation": {
+        "x": 0.5132815195425798,
+        "y": -0.0632496830513507,
+        "z": -0.29041092624550147,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 342,
+      "meshCount": 50,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 5.734000000000009,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 91,
+        "triangles": 36848,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-dragged",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0.22955,
+      "inspect": 0.22955,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.5783690730916791,
+        "y": 0.4846559483052911,
+        "z": -0.2880751546962047,
+        "yaw": 0.532793279022024,
+        "pitch": 0.05965066485522198
+      },
+      "zoom": 1,
+      "frameCount": 434,
+      "meshCount": 50,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 7.267500000000017,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 92,
+        "triangles": 37368,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-transition",
+      "scene": "orbits",
+      "phase": "transforming",
+      "progress": 0.03283,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.65,
+        "y": 0.13,
+        "z": -0.28,
+        "yaw": 0.00044786010906250383,
+        "pitch": 0.00005017001174800517
+      },
+      "zoom": 1.0003558990877586,
+      "frameCount": 535,
+      "meshCount": 66,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 8.950900000000015,
+      "assemblies": {
+        "saturn": 0.9913464375546517,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 108,
+        "triangles": 37368,
+        "points": 748
+      }
+    },
+    {
+      "name": "desktop-orbits",
+      "scene": "orbits",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.6823046319196518,
+        "y": 0.17200871636216403,
+        "z": -0.2637010579979191,
+        "yaw": 8.483484717592482e-10,
+        "pitch": 9.503336406463421e-11
+      },
+      "zoom": 1.0000000068964205,
+      "frameCount": 612,
+      "meshCount": 21,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 10.501100000000013,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 1,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 28,
+        "triangles": 50640,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-interrupted-final",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.1327819117188624,
+        "y": 0.1971569469689888,
+        "z": -0.2509939849903316,
+        "yaw": 6.643155895337811e-19,
+        "pitch": 7.441770378044845e-20
+      },
+      "zoom": 1.0000000000000007,
+      "frameCount": 754,
+      "meshCount": 15,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 12.96790000000001,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 15,
+        "triangles": 38820,
+        "points": 228
+      }
+    },
+    {
+      "name": "desktop-paused",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.500605870072834,
+        "y": -0.1181583165186014,
+        "z": -0.29568408607275104,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 151,
+      "meshCount": 50,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 2.516900000000001,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 92,
+        "triangles": 37368,
+        "points": 228
+      }
+    },
+    {
+      "name": "mobile-forming",
+      "scene": "saturn",
+      "phase": "forming",
+      "progress": 0.02174,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49021449848956566,
+        "y": -0.12976250089309796,
+        "z": -0.2999137502021483,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 3,
+      "meshCount": 53,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.05,
+      "assemblies": {
+        "saturn": 0.026362291444070027,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 83,
+        "triangles": 13432,
+        "points": 345
+      }
+    },
+    {
+      "name": "mobile-idle",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.506211673263223,
+        "y": -0.11167341693745303,
+        "z": -0.29328498566200917,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 237,
+      "meshCount": 38,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 3.9503000000000013,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 68,
+        "triangles": 19448,
+        "points": 105
+      }
+    },
+    {
+      "name": "mobile-expanded",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0.98299,
+      "inspect": 0.98299,
+      "targetInspect": true,
+      "rotation": {
+        "x": 0.5095720417229813,
+        "y": -0.10762530605174178,
+        "z": -0.2917625649850081,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 293,
+      "meshCount": 38,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 4.883800000000007,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 67,
+        "triangles": 18928,
+        "points": 105
+      }
+    },
+    {
+      "name": "mobile-dragged",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0.23113,
+      "inspect": 0.23113,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.5744345814748374,
+        "y": 0.4312314579156592,
+        "z": -0.2891240936592049,
+        "yaw": 0.5320218642191321,
+        "pitch": 0.05956113331356925
+      },
+      "zoom": 1,
+      "frameCount": 394,
+      "meshCount": 38,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 6.567200000000015,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 68,
+        "triangles": 19448,
+        "points": 105
+      }
+    },
+    {
+      "name": "mobile-transition",
+      "scene": "orbits",
+      "phase": "transforming",
+      "progress": 0.08763,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.65,
+        "y": 0.13,
+        "z": -0.28,
+        "yaw": 7.764414355753631e-10,
+        "pitch": 8.6962016219235e-11
+      },
+      "zoom": 1,
+      "frameCount": 565,
+      "meshCount": 54,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 9.450800000000013,
+      "assemblies": {
+        "saturn": 0.9422368922218977,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 84,
+        "triangles": 19448,
+        "points": 345
+      }
+    },
+    {
+      "name": "mobile-orbits",
+      "scene": "orbits",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.6826327701776901,
+        "y": 0.1730889954777707,
+        "z": -0.2631823906830737,
+        "yaw": 2.5905662928584427e-15,
+        "pitch": 2.9014534471569077e-16
+      },
+      "zoom": 1,
+      "frameCount": 653,
+      "meshCount": 3,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 10.934400000000005,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 1,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 0,
+        "points": 105
+      }
+    },
+    {
+      "name": "mobile-interrupted-final",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.13254066037933065,
+        "y": 0.1977544501792849,
+        "z": -0.2506139227238477,
+        "yaw": 2.690003069388224e-24,
+        "pitch": 3.0128233738142044e-25
+      },
+      "zoom": 1,
+      "frameCount": 799,
+      "meshCount": 3,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 13.368,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 3,
+        "triangles": 0,
+        "points": 105
+      }
+    },
+    {
+      "name": "mobile-paused",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.5005380030140426,
+        "y": -0.11823539960942736,
+        "z": -0.2957123852216571,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 150,
+      "meshCount": 38,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 2.5001999999999978,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 68,
+        "triangles": 19448,
+        "points": 105
+      }
+    },
+    {
+      "name": "reduced-motion",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 3,
+      "meshCount": 38,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 0,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 68,
+        "triangles": 19448,
+        "points": 105
+      }
+    }
+  ],
+  "opening": [
+    {
+      "viewport": "desktop",
+      "phase": "ignition",
+      "frame": 10,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "desktop",
+      "phase": "aperture",
+      "frame": 35,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "desktop",
+      "phase": "forge",
+      "frame": 75,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "desktop",
+      "phase": "alignment",
+      "frame": 130,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "desktop",
+      "phase": "name",
+      "frame": 224,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "desktop",
+      "phase": "launch",
+      "frame": 254,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "ignition",
+      "frame": 10,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "aperture",
+      "frame": 35,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "forge",
+      "frame": 75,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "alignment",
+      "frame": 130,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "name",
+      "frame": 224,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    },
+    {
+      "viewport": "mobile",
+      "phase": "launch",
+      "frame": 254,
+      "inert": true,
+      "focus": "boot-skip",
+      "slices": 8
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "status": "passed",
+  "finishedAt": "2026-12-05T12:46:47.229Z"
+}

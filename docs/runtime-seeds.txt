@@ -1,0 +1,5 @@
+https://xiaoku2300.github.io/assets/observatory/scene.bundle.js?v=9
+https://xiaoku2300.github.io/assets/observatory/writer.js
+https://xiaoku2300.github.io/assets/observatory/vendor/marked.js
+https://xiaoku2300.github.io/doc.html
+https://xiaoku2300.github.io/assets/xw-arch.md

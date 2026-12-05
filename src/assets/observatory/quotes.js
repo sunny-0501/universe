@@ -1,0 +1,1 @@
+window.OBSERVATORY_QUOTES = [{"en":["A quiet kind","of infinity."],"zh":"在无垠处，继续好奇。"},{"en":["Somewhere,","a star is waking."],"zh":"总有一颗星，正照亮此刻。"},{"en":["Between silence","and starlight."],"zh":"在寂静与星光之间，记录宇宙的回声。"},{"en":["Look up.","Stay a little longer."],"zh":"抬头看，再多停留一会儿。"}];

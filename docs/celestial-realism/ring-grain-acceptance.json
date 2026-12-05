@@ -1,0 +1,292 @@
+{
+  "status": "passed",
+  "errors": [],
+  "failed": [],
+  "results": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "deviceScaleFactor": 1,
+        "mobile": false
+      },
+      "state": {
+        "scene": "saturn",
+        "phase": "settled",
+        "progress": 1,
+        "press": 0,
+        "inspect": 0,
+        "targetInspect": false,
+        "rotation": {
+          "x": 0.49,
+          "y": -0.13,
+          "z": -0.3,
+          "yaw": 0,
+          "pitch": 0
+        },
+        "zoom": 1,
+        "frameCount": 113,
+        "meshCount": 16,
+        "textureReady": true,
+        "quality": "high",
+        "pixelRatio": 1,
+        "paused": true,
+        "running": false,
+        "time": 8,
+        "assemblies": {
+          "saturn": 1,
+          "moon": 0,
+          "orbits": 0,
+          "nebula": 0,
+          "signals": 0
+        },
+        "render": {
+          "calls": 22,
+          "triangles": 66456,
+          "points": 110376
+        },
+        "pointerDown": false,
+        "selectionLocked": false,
+        "ring": {
+          "particleCount": 110000,
+          "largeGrains": 539,
+          "continuous": true,
+          "orbitPhase": 0.96,
+          "transform": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "solar": null,
+        "earth": null,
+        "galaxy": null,
+        "layout": {
+          "cx": 1046.765625,
+          "cy": 459,
+          "width": 708.46875,
+          "height": 594,
+          "visible": true
+        },
+        "transit": {
+          "mode": "corner-crossfade",
+          "intact": true,
+          "worlds": [
+            {
+              "id": "saturn",
+              "opacity": 1,
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "scale": 1,
+              "view": {
+                "yaw": 0,
+                "pitch": 0,
+                "zoom": 1
+              }
+            }
+          ]
+        }
+      },
+      "pausedPixelsStable": true,
+      "orbitAdvances": true
+    },
+    {
+      "name": "large",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "deviceScaleFactor": 2,
+        "mobile": false
+      },
+      "state": {
+        "scene": "saturn",
+        "phase": "settled",
+        "progress": 1,
+        "press": 0,
+        "inspect": 0,
+        "targetInspect": false,
+        "rotation": {
+          "x": 0.49,
+          "y": -0.13,
+          "z": -0.3,
+          "yaw": 0,
+          "pitch": 0
+        },
+        "zoom": 1,
+        "frameCount": 107,
+        "meshCount": 16,
+        "textureReady": true,
+        "quality": "high",
+        "pixelRatio": 0.9820927516479826,
+        "paused": true,
+        "running": false,
+        "time": 8,
+        "assemblies": {
+          "saturn": 1,
+          "moon": 0,
+          "orbits": 0,
+          "nebula": 0,
+          "signals": 0
+        },
+        "render": {
+          "calls": 22,
+          "triangles": 66456,
+          "points": 110376
+        },
+        "pointerDown": false,
+        "selectionLocked": false,
+        "ring": {
+          "particleCount": 110000,
+          "largeGrains": 539,
+          "continuous": true,
+          "orbitPhase": 0.96,
+          "transform": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "solar": null,
+        "earth": null,
+        "galaxy": null,
+        "layout": {
+          "cx": 1286.765625,
+          "cy": 459,
+          "width": 708.46875,
+          "height": 594,
+          "visible": true
+        },
+        "transit": {
+          "mode": "corner-crossfade",
+          "intact": true,
+          "worlds": [
+            {
+              "id": "saturn",
+              "opacity": 1,
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "scale": 1,
+              "view": {
+                "yaw": 0,
+                "pitch": 0,
+                "zoom": 1
+              }
+            }
+          ]
+        }
+      },
+      "pausedPixelsStable": true,
+      "orbitAdvances": true
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "deviceScaleFactor": 2,
+        "mobile": true
+      },
+      "state": {
+        "scene": "saturn",
+        "phase": "settled",
+        "progress": 1,
+        "press": 0,
+        "inspect": 0,
+        "targetInspect": false,
+        "rotation": {
+          "x": 0.49,
+          "y": -0.13,
+          "z": -0.3,
+          "yaw": 0,
+          "pitch": 0
+        },
+        "zoom": 1,
+        "frameCount": 112,
+        "meshCount": 16,
+        "textureReady": true,
+        "quality": "mobile",
+        "pixelRatio": 1.25,
+        "paused": true,
+        "running": false,
+        "time": 8,
+        "assemblies": {
+          "saturn": 1,
+          "moon": 0,
+          "orbits": 0,
+          "nebula": 0,
+          "signals": 0
+        },
+        "render": {
+          "calls": 22,
+          "triangles": 25208,
+          "points": 36148
+        },
+        "pointerDown": false,
+        "selectionLocked": false,
+        "ring": {
+          "particleCount": 36000,
+          "largeGrains": 183,
+          "continuous": true,
+          "orbitPhase": 0.96,
+          "transform": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "solar": null,
+        "earth": null,
+        "galaxy": null,
+        "layout": {
+          "cx": 276.3046875,
+          "cy": 170,
+          "width": 179.390625,
+          "height": 160,
+          "visible": true
+        },
+        "transit": {
+          "mode": "corner-crossfade",
+          "intact": true,
+          "worlds": [
+            {
+              "id": "saturn",
+              "opacity": 1,
+              "x": 0,
+              "y": 0,
+              "z": 0,
+              "scale": 1,
+              "view": {
+                "yaw": 0,
+                "pitch": 0,
+                "zoom": 1
+              }
+            }
+          ]
+        }
+      },
+      "pausedPixelsStable": true,
+      "orbitAdvances": true
+    }
+  ]
+}

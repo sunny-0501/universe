@@ -1,0 +1,55 @@
+{
+  "retrievedAt": "2026-12-05T12:01:57.519Z",
+  "files": [
+    {
+      "file": "saturn.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "bytes": 199916,
+      "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+      "creator": "Solar System Scope / INOVE",
+      "license": "CC BY 4.0",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "changes": "Used as local 3D textures; color managed at render time"
+    },
+    {
+      "file": "saturn_ring_alpha.png",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+      "bytes": 12119,
+      "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+      "creator": "Solar System Scope / INOVE",
+      "license": "CC BY 4.0",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "changes": "Used as local 3D textures; color managed at render time"
+    },
+    {
+      "file": "moon.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+      "bytes": 1053869,
+      "sha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd",
+      "creator": "Solar System Scope / INOVE",
+      "license": "CC BY 4.0",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "changes": "Used as local 3D textures; color managed at render time"
+    },
+    {
+      "file": "earth_daymap.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+      "bytes": 463087,
+      "sha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+      "creator": "Solar System Scope / INOVE",
+      "license": "CC BY 4.0",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "changes": "Used as local 3D textures; color managed at render time"
+    },
+    {
+      "file": "earth_clouds.jpg",
+      "url": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+      "bytes": 965676,
+      "sha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+      "creator": "Solar System Scope / INOVE",
+      "license": "CC BY 4.0",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "changes": "Used as local 3D textures; color managed at render time"
+    }
+  ]
+}

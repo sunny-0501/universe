@@ -1,0 +1,43 @@
+{
+  "capturedAt": "2026-12-05T12:01:16.063Z",
+  "method": "WebGL draw submission grouped by requestAnimationFrame timestamp; same browser and viewport; no software-renderer flags",
+  "viewport": [
+    1440,
+    900
+  ],
+  "samples": [
+    {
+      "name": "original",
+      "frames": 118,
+      "fps": 29.618003695921836,
+      "medianIntervalMs": 33.30000000000018,
+      "p95IntervalMs": 33.600000000000364,
+      "drawCalls": 5074,
+      "renderer": "webgl",
+      "state": {
+        "loadState": "ready",
+        "chapter": "home",
+        "reading": "false",
+        "phase": "settled",
+        "renderer": "webgl",
+        "activity": "idle"
+      }
+    },
+    {
+      "name": "v2",
+      "frames": 120,
+      "fps": 29.99747920342828,
+      "medianIntervalMs": 33.30000000000018,
+      "p95IntervalMs": 33.400000000000546,
+      "drawCalls": 120,
+      "renderer": "webgl",
+      "state": {
+        "loadState": "ready",
+        "renderer": "webgl",
+        "scene": "saturn",
+        "phase": "settled"
+      }
+    }
+  ],
+  "status": "complete"
+}

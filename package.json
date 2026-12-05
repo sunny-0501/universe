@@ -1,0 +1,18 @@
+{
+  "name": "aster-astronomy-blog",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/dev-server.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "check": "node scripts/check.mjs",
+    "test:browser": "node scripts/acceptance.mjs",
+    "test:motion": "node scripts/motion-acceptance.mjs",
+    "test:lunar": "node scripts/lunar-orbit-check.mjs",
+    "test:benchmark": "node scripts/motion-benchmark.mjs",
+    "vendor:extract": "node scripts/extract-three.mjs"
+  }
+}

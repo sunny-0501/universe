@@ -1,0 +1,3881 @@
+{
+  "version": 6,
+  "startedAt": "2026-12-05T17:49:36.517Z",
+  "base": "http://127.0.0.1:4321",
+  "checks": [
+    "desktop first reveal preserves an intact 3D world",
+    "desktop textured 3D geometry submits real draw calls",
+    "desktop complete planet and layered star field are rendered",
+    "desktop all five texture files load locally",
+    "desktop ring contains dense grains and larger ice fragments",
+    "desktop ring expansion control is removed",
+    "desktop ring particles continue to orbit in a stable plane",
+    "holding the planet preserves one continuous ring",
+    "dragging from planet across the title creates no text selection",
+    "pointer release restores normal selection",
+    "native double-click text selection works after releasing the planet",
+    "desktop drag begins on the actual celestial stage",
+    "desktop horizontal drag rotates the planet with inertia",
+    "wheel near planet changes bounded zoom",
+    "desktop departing world retains its dragged rotation and zoom",
+    "desktop crossfade uses only a small drift with no enlargement or depth jump",
+    "desktop returning to a world restores its previous view",
+    "desktop corner crossfade keeps both worlds intact",
+    "desktop navigation keeps one canvas and renderer",
+    "desktop solar system contains eight planets and an asteroid belt",
+    "desktop solar system matches the reference width with mobile adaptation",
+    "desktop the Sun is a dominant visible body",
+    "desktop planets remain below the navigation and within the viewport",
+    "desktop duplicate destination does not restart the transition",
+    "desktop interruption retains in-flight assembly",
+    "desktop interrupted transition reaches the last target",
+    "desktop full galaxy contains dense stars and structured dust",
+    "desktop Earth keeps the reduced scale and surrounding breathing room",
+    "desktop subordinate Moon remains visible beside the compact Earth",
+    "desktop Moon visibly revolves during ordinary page playback",
+    "desktop the complete lunar orbit stays inside the visible scene",
+    "desktop lunar revolution crosses both camera-depth sides of Earth",
+    "desktop Earth fully occludes the Moon on the rear arc in actual GPU pixels",
+    "desktop the foreground Moon draws visibly over Earth in actual GPU pixels",
+    "desktop Canvas fallback also animates the single orbiting Moon",
+    "desktop Moon keeps its exact previous stage size and position",
+    "desktop pause cancels scene animation frames",
+    "desktop paused reload shows an assembled planet",
+    "desktop static ring cannot be expanded by the old API",
+    "desktop static reset preserves the complete ring",
+    "desktop paused navigation displays its complete target",
+    "mobile first reveal preserves an intact 3D world",
+    "mobile textured 3D geometry submits real draw calls",
+    "mobile complete planet and layered star field are rendered",
+    "mobile all five texture files load locally",
+    "mobile ring contains dense grains and larger ice fragments",
+    "mobile ring expansion control is removed",
+    "mobile ring particles continue to orbit in a stable plane",
+    "mobile drag begins on the actual celestial stage",
+    "mobile horizontal drag rotates the planet with inertia",
+    "mobile departing world retains its dragged rotation and zoom",
+    "mobile crossfade uses only a small drift with no enlargement or depth jump",
+    "mobile returning to a world restores its previous view",
+    "mobile vertical swipe scrolls the page",
+    "mobile vertical scrolling leaves drag rotation neutral",
+    "mobile corner crossfade keeps both worlds intact",
+    "mobile navigation keeps one canvas and renderer",
+    "mobile solar system contains eight planets and an asteroid belt",
+    "mobile solar system matches the reference width with mobile adaptation",
+    "mobile the Sun is a dominant visible body",
+    "mobile planets remain below the navigation and within the viewport",
+    "mobile duplicate destination does not restart the transition",
+    "mobile interruption retains in-flight assembly",
+    "mobile interrupted transition reaches the last target",
+    "mobile full galaxy contains dense stars and structured dust",
+    "mobile Earth keeps the reduced scale and surrounding breathing room",
+    "mobile subordinate Moon remains visible beside the compact Earth",
+    "mobile Moon visibly revolves during ordinary page playback",
+    "mobile the complete lunar orbit stays inside the visible scene",
+    "mobile lunar revolution crosses both camera-depth sides of Earth",
+    "mobile Earth fully occludes the Moon on the rear arc in actual GPU pixels",
+    "mobile the foreground Moon draws visibly over Earth in actual GPU pixels",
+    "mobile Canvas fallback also animates the single orbiting Moon",
+    "mobile Moon keeps its exact previous stage size and position",
+    "mobile pause cancels scene animation frames",
+    "mobile paused reload shows an assembled planet",
+    "mobile static ring cannot be expanded by the old API",
+    "mobile static reset preserves the complete ring",
+    "mobile paused navigation displays its complete target",
+    "reduced motion bypasses opening and shows full geometry",
+    "desktop voyage galaxy renders in 3D with page focus protected",
+    "desktop voyage warp-solar renders in 3D with page focus protected",
+    "desktop voyage solar renders in 3D with page focus protected",
+    "desktop voyage approach-earth renders in 3D with page focus protected",
+    "desktop voyage earth renders in 3D with page focus protected",
+    "desktop voyage arrival renders in 3D with page focus protected",
+    "desktop voyage moves the camera through real world-space positions",
+    "desktop each voyage phase submits real GPU geometry",
+    "desktop every scene is prewarmed before the single-crossing voyage",
+    "desktop only the interstellar crossing renders depth streaks",
+    "desktop the single crossing accelerates through real depth",
+    "desktop opening has no target marker or lock label",
+    "desktop the entire Earth approach has no second warp, flash or FOV surge",
+    "desktop the camera continuously approaches Earth without a reverse jump",
+    "desktop Earth approach decelerates into a quiet arrival",
+    "desktop interstellar arrival retains one brief flash",
+    "desktop flash stays off outside arrivals at 0",
+    "desktop flash stays off outside arrivals at 2.65",
+    "desktop flash stays off outside arrivals at 3.9",
+    "desktop flash stays off outside arrivals at 5.1",
+    "desktop flash stays off outside arrivals at 7.25",
+    "desktop flash stays off outside arrivals at 8.7",
+    "desktop flash stays off outside arrivals at 9.22",
+    "desktop flash stays off outside arrivals at 9.6",
+    "desktop flash stays off outside arrivals at 11.9",
+    "desktop reverse seek reproduces the same rendered warp frame",
+    "desktop voyage reuses its owned resources across every scale",
+    "desktop detailed Earth handoff preserves world position and radius",
+    "desktop camera stays continuous across the high-detail handoff",
+    "desktop both Earth models overlap during the detail handoff without a visibility gap",
+    "desktop repeated scene renders keep GPU allocations stable",
+    "desktop Escape restores page and scene from a frozen opening",
+    "desktop opening returns keyboard focus to blog content",
+    "mobile voyage galaxy renders in 3D with page focus protected",
+    "mobile voyage warp-solar renders in 3D with page focus protected",
+    "mobile voyage solar renders in 3D with page focus protected",
+    "mobile voyage approach-earth renders in 3D with page focus protected",
+    "mobile voyage earth renders in 3D with page focus protected",
+    "mobile voyage arrival renders in 3D with page focus protected",
+    "mobile voyage moves the camera through real world-space positions",
+    "mobile each voyage phase submits real GPU geometry",
+    "mobile every scene is prewarmed before the single-crossing voyage",
+    "mobile only the interstellar crossing renders depth streaks",
+    "mobile the single crossing accelerates through real depth",
+    "mobile opening has no target marker or lock label",
+    "mobile the entire Earth approach has no second warp, flash or FOV surge",
+    "mobile the camera continuously approaches Earth without a reverse jump",
+    "mobile Earth approach decelerates into a quiet arrival",
+    "mobile interstellar arrival retains one brief flash",
+    "mobile flash stays off outside arrivals at 0",
+    "mobile flash stays off outside arrivals at 2.65",
+    "mobile flash stays off outside arrivals at 3.9",
+    "mobile flash stays off outside arrivals at 5.1",
+    "mobile flash stays off outside arrivals at 7.25",
+    "mobile flash stays off outside arrivals at 8.7",
+    "mobile flash stays off outside arrivals at 9.22",
+    "mobile flash stays off outside arrivals at 9.6",
+    "mobile flash stays off outside arrivals at 11.9",
+    "mobile reverse seek reproduces the same rendered warp frame",
+    "mobile voyage reuses its owned resources across every scale",
+    "mobile detailed Earth handoff preserves world position and radius",
+    "mobile camera stays continuous across the high-detail handoff",
+    "mobile both Earth models overlap during the detail handoff without a visibility gap",
+    "mobile repeated scene renders keep GPU allocations stable",
+    "mobile Escape restores page and scene from a frozen opening",
+    "mobile opening returns keyboard focus to blog content",
+    "opening clock pauses on hidden-document notification",
+    "opening clock follows elapsed time through a long frame",
+    "opening clock resumes after visible-document notification",
+    "opening picture and underlying veil fade together",
+    "skip button restores blog access and focus",
+    "dispose removes its canvas and query-scoped probe",
+    "motion states have zero console or runtime errors",
+    "motion states have zero failed asset requests",
+    "motion states have zero external resource requests"
+  ],
+  "states": [
+    {
+      "name": "desktop-forming",
+      "scene": "saturn",
+      "phase": "revealing",
+      "progress": 0.03929,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 4,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.033400000000000096,
+      "assemblies": {
+        "saturn": 0.004510740634235727,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 21,
+        "triangles": 65936,
+        "points": 110376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 110000,
+        "largeGrains": 539,
+        "continuous": true,
+        "orbitPhase": 0.0040080000000000116,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 459,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 0.004510740634235727,
+            "x": 0.03484212407780175,
+            "y": -0.007963914074926115,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-idle",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 151,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 2.483599999999999,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 66456,
+        "points": 110376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 110000,
+        "largeGrains": 539,
+        "continuous": true,
+        "orbitPhase": 0.2980319999999999,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 459,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-held",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49046070944738807,
+        "y": -0.11008863521137843,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 236,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 3.9003999999999985,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 66456,
+        "points": 110376
+      },
+      "pointerDown": true,
+      "selectionLocked": true,
+      "ring": {
+        "particleCount": 110000,
+        "largeGrains": 539,
+        "continuous": true,
+        "orbitPhase": 0.4680479999999998,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 459,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-dragged",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.5513146520462551,
+        "y": 0.4337412473058745,
+        "z": -0.3,
+        "yaw": 0.539476319751204,
+        "pitch": 0.06040863417165028
+      },
+      "zoom": 1,
+      "frameCount": 327,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 5.417300000000009,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 66456,
+        "points": 110376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 110000,
+        "largeGrains": 539,
+        "continuous": true,
+        "orbitPhase": 0.6500760000000011,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 459,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0.539476319751204,
+              "pitch": 0.06040863417165028,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-transition",
+      "scene": "orbits",
+      "phase": "travelling",
+      "progress": 0.1828,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 1.030582832924717,
+        "y": 0.09135665742104733,
+        "z": -0.06,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 500,
+      "meshCount": 39,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 8.300800000000029,
+      "assemblies": {
+        "saturn": 0.9119649388393962,
+        "moon": 0,
+        "orbits": 0.0880350611606038,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 53,
+        "triangles": 104540,
+        "points": 114576
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": {
+        "sun": {
+          "x": 1069.3791317157195,
+          "y": 463.89779720097675,
+          "radius": 40.34022348638904,
+          "depth": 11.99999815879461,
+          "world": [
+            3.027203838116799,
+            -0.12041779605404779,
+            0
+          ]
+        },
+        "planets": [
+          {
+            "name": "水星",
+            "x": 1012.0990336152731,
+            "y": 477.9339103062069,
+            "radius": 1.9961849213158667,
+            "depth": 12.125193982487906,
+            "world": [
+              2.5573038220986994,
+              -0.24455910703842493,
+              -0.1251956113981691
+            ]
+          },
+          {
+            "name": "金星",
+            "x": 1138.9211317824738,
+            "y": 464.77608196249355,
+            "radius": 3.272462881216489,
+            "depth": 12.1375247201649,
+            "world": [
+              3.6713510299725645,
+              -0.12949491243367123,
+              -0.13752694463887938
+            ]
+          },
+          {
+            "name": "地球",
+            "x": 1118.2169997606302,
+            "y": 414.23486931019045,
+            "radius": 3.941714726776482,
+            "depth": 11.336322317463718,
+            "world": [
+              3.259534319879651,
+              0.292748730074179,
+              0.6636759174116188
+            ]
+          },
+          {
+            "name": "火星",
+            "x": 984.6149810111085,
+            "y": 512.8206386539185,
+            "radius": 2.6056644574596133,
+            "depth": 12.623571220376713,
+            "world": [
+              2.4119045746446126,
+              -0.5725954111798954,
+              -0.6235729326498909
+            ]
+          },
+          {
+            "name": "木星",
+            "x": 1221.1662993593955,
+            "y": 422.4258845991953,
+            "radius": 11.493468811072356,
+            "depth": 11.609465827802135,
+            "world": [
+              4.201048016995893,
+              0.23114099235491187,
+              0.3905318219931685
+            ]
+          },
+          {
+            "name": "土星",
+            "x": 889.2694200296776,
+            "y": 502.46587258372375,
+            "radius": 8.832840809406227,
+            "depth": 12.295961166681403,
+            "world": [
+              1.5028113401495238,
+              -0.46580351973944695,
+              -0.29596228967599725
+            ]
+          },
+          {
+            "name": "天王星",
+            "x": 1016.9636414246941,
+            "y": 356.0257476986433,
+            "radius": 6.435549905273108,
+            "depth": 10.511524241250143,
+            "world": [
+              2.2538897550933124,
+              0.7132431896091305,
+              1.4884748010962496
+            ]
+          },
+          {
+            "name": "海王星",
+            "x": 1259.3919628445985,
+            "y": 491.5879262424495,
+            "radius": 5.036933361198788,
+            "depth": 12.814215969155473,
+            "world": [
+              4.99068309558097,
+              -0.38478874113175165,
+              -0.8142191004509962
+            ]
+          }
+        ],
+        "asteroids": 4200
+      },
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 458.7290057865856,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 0.9119649388393962,
+            "x": -0.0030812271406211334,
+            "y": 0.0007042804892848305,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0.0005856469819654518,
+              "pitch": 0.00006561426653691184,
+              "zoom": 1.000226898267783
+            }
+          },
+          {
+            "id": "orbits",
+            "opacity": 0.0880350611606038,
+            "x": 0.03191877285937887,
+            "y": -0.00729571951071517,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-orbits",
+      "scene": "orbits",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 1.031049702515248,
+        "y": 0.0920740171235074,
+        "z": -0.06,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 538,
+      "meshCount": 26,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 9.000800000000028,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 1,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 34,
+        "triangles": 38084,
+        "points": 4576
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": {
+        "sun": {
+          "x": 1046.76562527325,
+          "y": 402.9733123386047,
+          "radius": 40.340210734063284,
+          "depth": 11.999999989965287,
+          "world": [
+            2.831269003049487,
+            0.4074639215200762,
+            0
+          ]
+        },
+        "planets": [
+          {
+            "name": "水星",
+            "x": 990.710883920657,
+            "y": 419.7888411980716,
+            "radius": 1.9909930855658287,
+            "depth": 12.156810881990403,
+            "world": [
+              2.376232339274534,
+              0.2651859894893882,
+              -0.156810892280234
+            ]
+          },
+          {
+            "name": "金星",
+            "x": 1118.0919805749227,
+            "y": 402.380833459361,
+            "radius": 3.2800250906553785,
+            "depth": 12.109539099030679,
+            "world": [
+              3.4807639103924197,
+              0.41636376898546923,
+              -0.10953911342452446
+            ]
+          },
+          {
+            "name": "地球",
+            "x": 1091.0666430704741,
+            "y": 349.45552936588433,
+            "radius": 3.9445719194459805,
+            "depth": 11.328109107341119,
+            "world": [
+              3.0350990170792183,
+              0.8223924816547572,
+              0.6718908912810025
+            ]
+          },
+          {
+            "name": "火星",
+            "x": 965.1417093922441,
+            "y": 455.6619866515265,
+            "radius": 2.6025241545757227,
+            "depth": 12.638801875717391,
+            "world": [
+              2.237106398603088,
+              -0.05166996189562029,
+              -0.6388018927343548
+            ]
+          },
+          {
+            "name": "木星",
+            "x": 1197.464252626309,
+            "y": 358.22617323031545,
+            "radius": 11.508925202333558,
+            "depth": 11.593871917755362,
+            "world": [
+              3.9969883751519775,
+              0.7682646643065412,
+              0.4061280727737534
+            ]
+          },
+          {
+            "name": "土星",
+            "x": 867.5397549926179,
+            "y": 443.91761477662345,
+            "radius": 8.823697097185084,
+            "depth": 12.308702153435425,
+            "world": [
+              1.3112480178660488,
+              0.05405672992707472,
+              -0.30870216135811607
+            ]
+          },
+          {
+            "name": "天王星",
+            "x": 989.6171619185116,
+            "y": 287.1352555536538,
+            "radius": 6.433610497273512,
+            "depth": 10.514691594814082,
+            "world": [
+              2.0469517172690015,
+              1.2364801057531671,
+              1.4853084208417515
+            ]
+          },
+          {
+            "name": "海王星",
+            "x": 1238.8656296821473,
+            "y": 433.82976565567174,
+            "radius": 5.039509475540154,
+            "depth": 12.807662627738193,
+            "world": [
+              4.798310046390669,
+              0.14953738261659172,
+              -0.8076626579043167
+            ]
+          }
+        ],
+        "asteroids": 4200
+      },
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.9733123779297,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "orbits",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-interrupted-final",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.0718336936559987,
+        "y": -0.01631556531669682,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 646,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 10.80090000000002,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 148096,
+        "points": 376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 1046.7656249999006,
+          "y": 402.8828125000143,
+          "radius": 177.11718749995134,
+          "depth": 12.000000000003649,
+          "world": [
+            2.831269003049487,
+            0.40824805999597036,
+            0
+          ]
+        },
+        "moon": {
+          "x": 823.0077517750103,
+          "y": 378.7300285392049,
+          "radius": 42.80342186628638,
+          "depth": 10.179286193779381,
+          "world": [
+            0.7570956625371492,
+            0.5238264628683349,
+            1.8207138062255313
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 3.9138345038399187,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.8828125,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-galaxy",
+      "scene": "nebula",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.6524019761659302,
+        "y": 0.06234779591576014,
+        "z": -0.24,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 95,
+      "meshCount": 12,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 1.5502000000000002,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 1,
+        "signals": 0
+      },
+      "render": {
+        "calls": 12,
+        "triangles": 5158,
+        "points": 132376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": null,
+      "galaxy": {
+        "stars": 132000,
+        "dust": 2400,
+        "extent": 5.2,
+        "x": 1046.765625,
+        "y": 402.8828125,
+        "radius": 261.56666249999984,
+        "depth": 12,
+        "world": [
+          2.831269003049487,
+          0.40824805999597036,
+          0
+        ]
+      },
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.8828125,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "nebula",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-earth",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.06245300289655729,
+        "y": -0.027601997525145576,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 97,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 1.5836,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 148096,
+        "points": 376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 1046.765625,
+          "y": 402.8828125,
+          "radius": 177.11718749999997,
+          "depth": 12,
+          "world": [
+            2.831269003049487,
+            0.40824805999597036,
+            0
+          ]
+        },
+        "moon": {
+          "x": 792.8525560931914,
+          "y": 262.58435764932915,
+          "radius": 33.29304279695137,
+          "depth": 13.087066985955921,
+          "world": [
+            0.6884155062824191,
+            1.7709719635511845,
+            -1.0870669859559212
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 2.7072927552593664,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.8828125,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-lunar-behind",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.048942255192157204,
+        "y": -0.03894956743580895,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 226,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 39.31780682897256,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 148096,
+        "points": 376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 1046.765625,
+          "y": 402.8828125,
+          "radius": 177.11718749999997,
+          "depth": 12,
+          "world": [
+            2.831269003049487,
+            0.40824805999597036,
+            0
+          ]
+        },
+        "moon": {
+          "x": 1079.2096977884462,
+          "y": 350.16271195235055,
+          "radius": 30.007883647736083,
+          "depth": 14.519793743697496,
+          "world": [
+            3.7659281076710585,
+            1.0466868004040513,
+            -2.519793743697497
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 1.3635035715355297,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.8828125,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-lunar-front",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.07095452842677341,
+        "y": -0.01410679651351502,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 228,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 15.317806828972556,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 148096,
+        "points": 376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 1046.765625,
+          "y": 402.8828125,
+          "radius": 177.11718749999997,
+          "depth": 12,
+          "world": [
+            2.831269003049487,
+            0.40824805999597036,
+            0
+          ]
+        },
+        "moon": {
+          "x": 1006.5963114131285,
+          "y": 491.9746797839057,
+          "radius": 45.99720559766943,
+          "depth": 9.472494591542663,
+          "world": [
+            1.960191435485063,
+            -0.28708816039518226,
+            2.5275054084573374
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 4.505096225125323,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 402.8828125,
+        "width": 708.46875,
+        "height": 521.390625,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-moon-unchanged",
+      "scene": "moon",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.10137507676703353,
+        "y": -0.23865880764651526,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 55,
+      "meshCount": 13,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.8834000000000002,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 1,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 19,
+        "triangles": 17496,
+        "points": 376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1156,
+        "cy": 285,
+        "width": 440,
+        "height": 310,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "moon",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "desktop-paused",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 66,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "high",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 1.0667,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 66456,
+        "points": 110376
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 110000,
+        "largeGrains": 539,
+        "continuous": true,
+        "orbitPhase": 0.128004,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 1046.765625,
+        "cy": 459,
+        "width": 708.46875,
+        "height": 594,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-forming",
+      "scene": "saturn",
+      "phase": "revealing",
+      "progress": 0.03918,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 4,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.033299999999999955,
+      "assemblies": {
+        "saturn": 0.004484131774475869,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 25208,
+        "points": 36148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 36000,
+        "largeGrains": 183,
+        "continuous": true,
+        "orbitPhase": 0.003995999999999994,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 0.004484131774475869,
+            "x": 0.03484305538789335,
+            "y": -0.007964126945804194,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-idle",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 151,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 2.4838000000000005,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 25208,
+        "points": 36148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 36000,
+        "largeGrains": 183,
+        "continuous": true,
+        "orbitPhase": 0.29805600000000004,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-dragged",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.5493706311937642,
+        "y": 0.40032469928455416,
+        "z": -0.3,
+        "yaw": 0.5303246992845542,
+        "pitch": 0.059370631193764206
+      },
+      "zoom": 1,
+      "frameCount": 252,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 4.167000000000001,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 25208,
+        "points": 36148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 36000,
+        "largeGrains": 183,
+        "continuous": true,
+        "orbitPhase": 0.50004,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0.5303246992845542,
+              "pitch": 0.059370631193764206,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-transition",
+      "scene": "orbits",
+      "phase": "travelling",
+      "progress": 0.1828,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 1.0304787382887142,
+        "y": 0.0912059915846077,
+        "z": -0.06,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 489,
+      "meshCount": 39,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 8.167600000000022,
+      "assemblies": {
+        "saturn": 0.9119649388393962,
+        "moon": 0,
+        "orbits": 0.0880350611606038,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 53,
+        "triangles": 51708,
+        "points": 37648
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": {
+        "sun": {
+          "x": 282.030616112477,
+          "y": 170.99307121773313,
+          "radius": 10.214502187499999,
+          "depth": 12,
+          "world": [
+            0.8041126450302003,
+            2.3191591010129544,
+            0
+          ]
+        },
+        "planets": [
+          {
+            "name": "水星",
+            "x": 268.0295421044378,
+            "y": 175.17857514416116,
+            "radius": 0.5093602030746247,
+            "depth": 12.032155781911571,
+            "world": [
+              0.6765588998093595,
+              2.286598366056267,
+              -0.03215578191157225
+            ]
+          },
+          {
+            "name": "金星",
+            "x": 300.4807044346661,
+            "y": 172.16142685392052,
+            "radius": 0.8354285248819487,
+            "depth": 12.038559494268284,
+            "world": [
+              0.9777124207414472,
+              2.315781615741308,
+              -0.0385594942682836
+            ]
+          },
+          {
+            "name": "地球",
+            "x": 290.39871366817954,
+            "y": 154.95250745390777,
+            "radius": 0.957134378432849,
+            "depth": 11.82125076159717,
+            "world": [
+              0.8682994709940886,
+              2.4306113530481785,
+              0.1787492384028298
+            ]
+          },
+          {
+            "name": "火星",
+            "x": 262.9839027381712,
+            "y": 187.4429382278873,
+            "radius": 0.6845035820109866,
+            "depth": 12.167573927124273,
+            "world": [
+              0.6369035558720052,
+              2.197435285127716,
+              -0.16757392712427377
+            ]
+          },
+          {
+            "name": "木星",
+            "x": 317.4466976501773,
+            "y": 158.4731889517924,
+            "radius": 2.8403043678902815,
+            "depth": 11.895355545150897,
+            "world": [
+              1.1214711138605131,
+              2.413602914491621,
+              0.10464445484910229
+            ]
+          },
+          {
+            "name": "土星",
+            "x": 237.1798427406179,
+            "y": 182.62238625422356,
+            "radius": 2.276677944902412,
+            "depth": 12.079259112636054,
+            "world": [
+              0.3922914486099667,
+              2.2263191315955133,
+              -0.07925911263605451
+            ]
+          },
+          {
+            "name": "天王星",
+            "x": 261.72857849725165,
+            "y": 137.05686963584773,
+            "radius": 1.4768943417474643,
+            "depth": 11.597941676202089,
+            "world": [
+              0.5958766689104142,
+              2.5445014291333976,
+              0.4020583237979109
+            ]
+          },
+          {
+            "name": "海王星",
+            "x": 336.78918523572463,
+            "y": 183.13851170589868,
+            "radius": 1.3373948549039745,
+            "depth": 12.220178236870238,
+            "world": [
+              1.3340872538393138,
+              2.247435630837945,
+              -0.22017823687023702
+            ]
+          }
+        ],
+        "asteroids": 1500
+      },
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 169.68428753488124,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 0.9119649388393962,
+            "x": -0.0030812271406211334,
+            "y": 0.0007042804892848305,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 1.4185473813314662e-9,
+              "pitch": 1.5880846870139998e-10,
+              "zoom": 1
+            }
+          },
+          {
+            "id": "orbits",
+            "opacity": 0.0880350611606038,
+            "x": 0.03191877285937887,
+            "y": -0.00729571951071517,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-orbits",
+      "scene": "orbits",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 1.0309878387610871,
+        "y": 0.09197385439783275,
+        "z": -0.06,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 533,
+      "meshCount": 26,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 8.901000000000021,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 1,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 34,
+        "triangles": 26500,
+        "points": 1648
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": {
+        "sun": {
+          "x": 276.3046875,
+          "y": 170.11180114746097,
+          "radius": 10.214502187499999,
+          "depth": 12,
+          "world": [
+            0.7512083705633565,
+            2.3273015276536744,
+            0
+          ]
+        },
+        "planets": [
+          {
+            "name": "水星",
+            "x": 262.70776553611626,
+            "y": 175.04229594073198,
+            "radius": 0.5089802546720246,
+            "depth": 12.0411376595529,
+            "world": [
+              0.6277252389372902,
+              2.2895687453356874,
+              -0.041137659552900815
+            ]
+          },
+          {
+            "name": "金星",
+            "x": 295.010505369582,
+            "y": 170.56891840609734,
+            "radius": 0.8359771069032396,
+            "depth": 12.03065959216977,
+            "world": [
+              0.9264002167970344,
+              2.329013413514339,
+              -0.03065959216976956
+            ]
+          },
+          {
+            "name": "地球",
+            "x": 283.7196302658654,
+            "y": 153.94673005021411,
+            "radius": 0.957326000354301,
+            "depth": 11.818884576217942,
+            "world": [
+              0.8073461938039608,
+              2.4392773795624016,
+              0.18111542378205875
+            ]
+          },
+          {
+            "name": "火星",
+            "x": 257.9504495250498,
+            "y": 186.86933274075858,
+            "radius": 0.6842600642379443,
+            "depth": 12.171904182038755,
+            "world": [
+              0.5899578010538965,
+              2.2035930237701935,
+              -0.1719041820387558
+            ]
+          },
+          {
+            "name": "木星",
+            "x": 311.4640471141212,
+            "y": 157.1996125581236,
+            "radius": 2.8413589592173305,
+            "depth": 11.890940496235961,
+            "world": [
+              1.066281001347623,
+              2.4243672556054214,
+              0.10905950376403847
+            ]
+          },
+          {
+            "name": "土星",
+            "x": 231.6128601458529,
+            "y": 182.06316478912132,
+            "radius": 2.275999005285302,
+            "depth": 12.082862403998611,
+            "world": [
+              0.3406175918404344,
+              2.2321858133391905,
+              -0.08286240399861028
+            ]
+          },
+          {
+            "name": "天王星",
+            "x": 255.45079712113815,
+            "y": 136.31501945316967,
+            "radius": 1.476781432439406,
+            "depth": 11.598828412411526,
+            "world": [
+              0.5398582508952645,
+              2.5513210950055325,
+              0.40117158758847404
+            ]
+          },
+          {
+            "name": "海王星",
+            "x": 331.2942404413901,
+            "y": 182.04183791715795,
+            "radius": 1.337597132881494,
+            "depth": 12.218330241776627,
+            "world": [
+              1.282191668295591,
+              2.257412750280155,
+              -0.21833024177662763
+            ]
+          }
+        ],
+        "asteroids": 1500
+      },
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170.11180114746094,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "orbits",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-interrupted-final",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.07178298588514538,
+        "y": -0.016461760371477726,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 636,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 10.61790000000002,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 50544,
+        "points": 148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 276.3046875,
+          "y": 170.00000000000003,
+          "radius": 44.84765624999998,
+          "depth": 12,
+          "world": [
+            0.7512083705633565,
+            2.3283345057068923,
+            0
+          ]
+        },
+        "moon": {
+          "x": 215.4557527477791,
+          "y": 154.9500865570612,
+          "radius": 9.576532838638622,
+          "depth": 11.520373420521121,
+          "world": [
+            0.18144525263992384,
+            2.3687683171368312,
+            0.4796265794788786
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 3.889879859856297,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-galaxy",
+      "scene": "nebula",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.652554611810483,
+        "y": 0.06249804238755258,
+        "z": -0.24,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 101,
+      "meshCount": 12,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 1.6502,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 1,
+        "signals": 0
+      },
+      "render": {
+        "calls": 12,
+        "triangles": 2382,
+        "points": 51148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": null,
+      "galaxy": {
+        "stars": 51000,
+        "dust": 1100,
+        "extent": 5.2,
+        "x": 276.3046875,
+        "y": 170.00000000000003,
+        "radius": 66.23101874999998,
+        "depth": 12,
+        "world": [
+          0.7512083705633565,
+          2.3283345057068923,
+          0
+        ]
+      },
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "nebula",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-earth",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.06242749525192659,
+        "y": -0.027627097818417008,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 96,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 1.5668999999999993,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 50544,
+        "points": 148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 276.3046875,
+          "y": 170.00000000000003,
+          "radius": 44.84765624999998,
+          "depth": 12,
+          "world": [
+            0.7512083705633565,
+            2.3283345057068923,
+            0
+          ]
+        },
+        "moon": {
+          "x": 213.32437448574214,
+          "y": 137.15363374382562,
+          "radius": 8.973236671799881,
+          "depth": 12.29492081956539,
+          "world": [
+            0.1734676449500765,
+            2.6964974092562746,
+            -0.29492081956538974
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 2.7051067303712437,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-lunar-behind",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.04895240059054358,
+        "y": -0.038970597798323084,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 224,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 39.334506828972565,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 50544,
+        "points": 148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 276.3046875,
+          "y": 170.00000000000003,
+          "radius": 44.84765625,
+          "depth": 12,
+          "world": [
+            0.7512083705633565,
+            2.3283345057068923,
+            0
+          ]
+        },
+        "moon": {
+          "x": 297.6444098093331,
+          "y": 165.79597198142864,
+          "radius": 8.700247665576521,
+          "depth": 12.680700437013282,
+          "world": [
+            1.0021716952153041,
+            2.5014555157685225,
+            -0.6807004370132829
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 1.3656895964236542,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-lunar-front",
+      "scene": "signals",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.0709438673101564,
+        "y": -0.014103888539026877,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 226,
+      "meshCount": 8,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 15.334506828972561,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 1
+      },
+      "render": {
+        "calls": 8,
+        "triangles": 50544,
+        "points": 148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": {
+        "globe": {
+          "x": 276.3046875,
+          "y": 170.00000000000003,
+          "radius": 44.84765624999998,
+          "depth": 12,
+          "world": [
+            0.7512083705633565,
+            2.3283345057068923,
+            0
+          ]
+        },
+        "moon": {
+          "x": 254.38181916966818,
+          "y": 176.4270867176163,
+          "radius": 9.748405878963908,
+          "depth": 11.317259021095023,
+          "world": [
+            0.5174380261267846,
+            2.139859729725938,
+            0.6827409789049782
+          ]
+        },
+        "orbit": {
+          "radius": 1.8,
+          "period": 48,
+          "phase": 4.507282250013446,
+          "inclination": 0.3,
+          "node": -0.28
+        }
+      },
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "signals",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-moon-unchanged",
+      "scene": "moon",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.10134919315391071,
+        "y": -0.2386841039855921,
+        "z": -0.12,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 54,
+      "meshCount": 13,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": false,
+      "running": true,
+      "time": 0.8666999999999999,
+      "assemblies": {
+        "saturn": 0,
+        "moon": 1,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 19,
+        "triangles": 9976,
+        "points": 148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": null,
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "moon",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "mobile-paused",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 68,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 1.1001999999999996,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 25208,
+        "points": 36148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 36000,
+        "largeGrains": 183,
+        "continuous": true,
+        "orbitPhase": 0.13202399999999995,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "reduced-motion",
+      "scene": "saturn",
+      "phase": "settled",
+      "progress": 1,
+      "press": 0,
+      "inspect": 0,
+      "targetInspect": false,
+      "rotation": {
+        "x": 0.49,
+        "y": -0.13,
+        "z": -0.3,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "zoom": 1,
+      "frameCount": 3,
+      "meshCount": 16,
+      "textureReady": true,
+      "quality": "mobile",
+      "pixelRatio": 1,
+      "paused": true,
+      "running": false,
+      "time": 0,
+      "assemblies": {
+        "saturn": 1,
+        "moon": 0,
+        "orbits": 0,
+        "nebula": 0,
+        "signals": 0
+      },
+      "render": {
+        "calls": 22,
+        "triangles": 25208,
+        "points": 36148
+      },
+      "pointerDown": false,
+      "selectionLocked": false,
+      "ring": {
+        "particleCount": 36000,
+        "largeGrains": 183,
+        "continuous": true,
+        "orbitPhase": 0,
+        "transform": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      "solar": null,
+      "earth": null,
+      "galaxy": null,
+      "layout": {
+        "cx": 276.3046875,
+        "cy": 170,
+        "width": 179.390625,
+        "height": 160,
+        "visible": true
+      },
+      "transit": {
+        "mode": "corner-crossfade",
+        "intact": true,
+        "worlds": [
+          {
+            "id": "saturn",
+            "opacity": 1,
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "scale": 1,
+            "view": {
+              "yaw": 0,
+              "pitch": 0,
+              "zoom": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "opening": [
+    {
+      "viewport": "desktop",
+      "time": 1,
+      "phase": "galaxy",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 1,
+        "phase": "galaxy",
+        "progress": 0.08064516129032258,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            19.65106306549022,
+            142.38868564034743,
+            241.54381399924915
+          ],
+          "target": [
+            5.981128001930379,
+            0,
+            3.4889913344593877
+          ],
+          "fov": 48
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            51.67338520939514,
+            1.6045554255624956,
+            25.48534952931924
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 1,
+          "solar": 0,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 0,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 10,
+          "triangles": 5158,
+          "points": 133900,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "desktop",
+      "time": 4.1,
+      "phase": "warp-solar",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 4.1,
+        "phase": "warp-solar",
+        "progress": 0.33064516129032256,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            43.8023113093166,
+            43.06023474410443,
+            97.5636437737293
+          ],
+          "target": [
+            48,
+            0,
+            28
+          ],
+          "fov": 66
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            51.1470285205113,
+            1.8924866085085694,
+            25.01561900426501
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0.0000634865709779886,
+          "solar": 0,
+          "earth": 0,
+          "flight": 1
+        },
+        "warp": {
+          "power": 1,
+          "distance": 582.8093749999996,
+          "speed": 1137.8124999999995,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 3,
+          "triangles": 1400,
+          "points": 2320,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "desktop",
+      "time": 5.5,
+      "phase": "solar",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 5.5,
+        "phase": "solar",
+        "progress": 0.4435483870967742,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            50.18790297425073,
+            20.257089930895997,
+            69.64909977572114
+          ],
+          "target": [
+            48,
+            0,
+            28
+          ],
+          "fov": 48
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            50.8816720509793,
+            2.0068380818207303,
+            24.828188040889106
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 1,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 32,
+          "triangles": 34596,
+          "points": 6100,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "desktop",
+      "time": 8.7,
+      "phase": "approach-earth",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 8.7,
+        "phase": "approach-earth",
+        "progress": 0.7016129032258064,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            50.41305026977464,
+            3.14825152158705,
+            27.001910627331103
+          ],
+          "target": [
+            50.22021982542759,
+            2.227414051839698,
+            24.464314130406194
+          ],
+          "fov": 48
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            50.22021982542759,
+            2.227414051839698,
+            24.464314130406194
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 1,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 23,
+          "triangles": 11012,
+          "points": 6100,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "desktop",
+      "time": 10.3,
+      "phase": "earth",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 10.3,
+        "phase": "earth",
+        "progress": 0.8306451612903226,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            49.95513937109471,
+            2.4553875265813407,
+            25.3125708612456
+          ],
+          "target": [
+            49.80011985307278,
+            2.322551174957615,
+            24.316699612521298
+          ],
+          "fov": 48
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            49.86043966500708,
+            2.31600658644737,
+            24.316699612521298
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": true,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 0.01354502601318286,
+          "earth": 1,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 23,
+          "triangles": 154372,
+          "points": 6100,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "desktop",
+      "time": 11.9,
+      "phase": "arrival",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 11.9,
+        "phase": "arrival",
+        "progress": 0.9596774193548387,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            49.774305051404156,
+            2.4704924914511324,
+            25.218831808055377
+          ],
+          "target": [
+            49.564305051404155,
+            2.3654924914511324,
+            24.258831808055376
+          ],
+          "fov": 48
+        },
+        "objects": {
+          "stars": 134320,
+          "galaxyStars": 132000,
+          "galaxyDust": 2400,
+          "backgroundStars": 1900,
+          "flightStars": 420,
+          "trails": 700,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            49.69430505140416,
+            2.3504924914511323,
+            24.258831808055376
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": true,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 0,
+          "earth": 1,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 784.5999999940395,
+        "size": {
+          "width": 1440,
+          "height": 900,
+          "pixelRatio": 1,
+          "pixels": 1296000,
+          "mobile": false
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 6,
+          "triangles": 148096,
+          "points": 1900,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 1,
+      "phase": "galaxy",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 1,
+        "phase": "galaxy",
+        "progress": 0.08064516129032258,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            19.65106306549022,
+            280.4107849210575,
+            475.6802843691881
+          ],
+          "target": [
+            5.981128001930379,
+            0,
+            3.4889913344593877
+          ],
+          "fov": 54
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            51.67338520939514,
+            1.6045554255624956,
+            25.48534952931924
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 1,
+          "solar": 0,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 0,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 10,
+          "triangles": 2382,
+          "points": 52100,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 4.1,
+      "phase": "warp-solar",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 4.1,
+        "phase": "warp-solar",
+        "progress": 0.33064516129032256,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            44.00954389407167,
+            81.80768440321208,
+            165.81872963488604
+          ],
+          "target": [
+            48,
+            0,
+            28
+          ],
+          "fov": 72
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            51.1470285205113,
+            1.8924866085085694,
+            25.01561900426501
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0.0000634865709779886,
+          "solar": 0,
+          "earth": 0,
+          "flight": 1
+        },
+        "warp": {
+          "power": 1,
+          "distance": 582.8093749999996,
+          "speed": 1137.8124999999995,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 3,
+          "triangles": 720,
+          "points": 1320,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 5.5,
+      "phase": "solar",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 5.5,
+        "phase": "solar",
+        "progress": 0.4435483870967742,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            51.95796165029101,
+            36.38777589258488,
+            102.8106963245056
+          ],
+          "target": [
+            48,
+            0,
+            28
+          ],
+          "fov": 54
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            50.8816720509793,
+            2.0068380818207303,
+            24.828188040889106
+          ],
+          "radius": 0.1872,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 1,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 32,
+          "triangles": 24628,
+          "points": 2600,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 8.7,
+      "phase": "approach-earth",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 8.7,
+        "phase": "approach-earth",
+        "progress": 0.7016129032258064,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            50.51233322676153,
+            3.6223647624210713,
+            28.30844749036321
+          ],
+          "target": [
+            50.22021982542759,
+            2.227414051839698,
+            24.464314130406194
+          ],
+          "fov": 54
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            50.22021982542759,
+            2.227414051839698,
+            24.464314130406194
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": false,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 1,
+          "earth": 0,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 23,
+          "triangles": 8964,
+          "points": 2600,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 10.3,
+      "phase": "earth",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 10.3,
+        "phase": "earth",
+        "progress": 0.8306451612903226,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            50.00389757874187,
+            2.527150841399037,
+            25.8253168785375
+          ],
+          "target": [
+            49.831099771449615,
+            2.322551174957615,
+            24.316699612521298
+          ],
+          "fov": 54
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            49.86043966500708,
+            2.31600658644737,
+            24.316699612521298
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": true,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 0.01354502601318286,
+          "earth": 1,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 23,
+          "triangles": 55028,
+          "points": 2600,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    },
+    {
+      "viewport": "mobile",
+      "time": 11.9,
+      "phase": "arrival",
+      "ready": true,
+      "ended": false,
+      "done": false,
+      "frozen": true,
+      "journey": {
+        "time": 11.9,
+        "phase": "arrival",
+        "progress": 0.9596774193548387,
+        "duration": 12.4,
+        "renderer": "webgl",
+        "disposed": false,
+        "camera": {
+          "position": [
+            49.8154947949939,
+            2.5322771068357475,
+            25.713108731132298
+          ],
+          "target": [
+            49.63107232503848,
+            2.3654924914511324,
+            24.258831808055376
+          ],
+          "fov": 54
+        },
+        "objects": {
+          "stars": 52320,
+          "galaxyStars": 51000,
+          "galaxyDust": 1100,
+          "backgroundStars": 1100,
+          "flightStars": 220,
+          "trails": 360,
+          "planets": 8
+        },
+        "earth": {
+          "position": [
+            49.69430505140416,
+            2.3504924914511323,
+            24.258831808055376
+          ],
+          "radius": 0.18719999999999998,
+          "handoff": true,
+          "handoffTime": 9.2
+        },
+        "opacity": {
+          "galaxy": 0,
+          "solar": 0,
+          "earth": 1,
+          "flight": 0
+        },
+        "warp": {
+          "power": 0,
+          "distance": 1964.0656750000012,
+          "speed": 0,
+          "flash": 0
+        },
+        "warmed": true,
+        "warmupMs": 667.1000000089407,
+        "size": {
+          "width": 390,
+          "height": 844,
+          "pixelRatio": 1,
+          "pixels": 329160,
+          "mobile": true
+        },
+        "resources": {
+          "geometries": 25,
+          "materials": 40,
+          "textures": 6
+        },
+        "render": {
+          "calls": 6,
+          "triangles": 50544,
+          "points": 1100,
+          "geometries": 25,
+          "textures": 6
+        },
+        "cameraPath": "single-warp-gentle-approach",
+        "galaxyExtent": 104,
+        "solarExtent": 12.740000000000002
+      }
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "external": [],
+  "status": "passed",
+  "finishedAt": "2026-12-05T17:50:43.133Z"
+}

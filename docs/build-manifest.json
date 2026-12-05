@@ -1,0 +1,1072 @@
+{
+  "version": 5,
+  "sourceOrigin": "https://xiaoku2300.github.io",
+  "siteUrl": "http://127.0.0.1:4321/",
+  "design": "docs/cosmic-journey.md",
+  "files": [
+    {
+      "path": "assets/observatory/fonts.css",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts.css",
+      "sourceSha256": "a6a61a785f5687ad1789a075f3a31072b71cc871e3ebb1a4acd1ea3d60148c46",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a6a61a785f5687ad1789a075f3a31072b71cc871e3ebb1a4acd1ea3d60148c46"
+    },
+    {
+      "path": "assets/observatory/vendor/gsap.min.js",
+      "source": "https://xiaoku2300.github.io/assets/observatory/vendor/gsap.min.js",
+      "sourceSha256": "96c01b81f44a3290e2b4532f55e2c9534b2adc43273a19f3756b2cb41f0fd0b6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "96c01b81f44a3290e2b4532f55e2c9534b2adc43273a19f3756b2cb41f0fd0b6"
+    },
+    {
+      "path": "assets/observatory/vendor/purify.min.js",
+      "source": "https://xiaoku2300.github.io/assets/observatory/vendor/purify.min.js",
+      "sourceSha256": "40cff492b54353a55cdf9ffb369786539ffb7d54d25f97dd4a1e8975b309c35d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "40cff492b54353a55cdf9ffb369786539ffb7d54d25f97dd4a1e8975b309c35d"
+    },
+    {
+      "path": "assets/observatory/fonts/d1b233760bed303a.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/d1b233760bed303a.woff2",
+      "sourceSha256": "f8c22ec1804bd6966b70f43ac7c327025645b4c09597117fca2a5a6c750106fe",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "f8c22ec1804bd6966b70f43ac7c327025645b4c09597117fca2a5a6c750106fe"
+    },
+    {
+      "path": "assets/observatory/fonts/f9c74283b1693b2d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/f9c74283b1693b2d.woff2",
+      "sourceSha256": "7635422bd10ddbbcb0e0caa1154b928298f5c8319b8c00b30978d4395f4783ce",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7635422bd10ddbbcb0e0caa1154b928298f5c8319b8c00b30978d4395f4783ce"
+    },
+    {
+      "path": "assets/observatory/fonts/2a73cdecea5ce99c.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/2a73cdecea5ce99c.woff2",
+      "sourceSha256": "62632b6375305e70ddcafdd895218e6ae41a184fcd280a69c739460604ca00a9",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "62632b6375305e70ddcafdd895218e6ae41a184fcd280a69c739460604ca00a9"
+    },
+    {
+      "path": "assets/observatory/fonts/ae5fc1eadb0588e6.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/ae5fc1eadb0588e6.woff2",
+      "sourceSha256": "6bc0f226a5b7884a8170e3f62c63d7675609d4631bdc5931b5cdab81821f00eb",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "6bc0f226a5b7884a8170e3f62c63d7675609d4631bdc5931b5cdab81821f00eb"
+    },
+    {
+      "path": "assets/observatory/fonts/7e3d7e3c7de8e8f7.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/7e3d7e3c7de8e8f7.woff2",
+      "sourceSha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+    },
+    {
+      "path": "assets/observatory/fonts/aed880482056605e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/aed880482056605e.woff2",
+      "sourceSha256": "f8c2a01389c3f72ce07df92b4df14bdbe6ddc33996c786e28d6ee4453613f2eb",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "f8c2a01389c3f72ce07df92b4df14bdbe6ddc33996c786e28d6ee4453613f2eb"
+    },
+    {
+      "path": "assets/observatory/fonts/15b1b955651c6fd6.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/15b1b955651c6fd6.woff2",
+      "sourceSha256": "0771bedcf8c4cdd5203b9d4ab7a444072f991e5cf3ed42fbc26f9af847694775",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "0771bedcf8c4cdd5203b9d4ab7a444072f991e5cf3ed42fbc26f9af847694775"
+    },
+    {
+      "path": "assets/observatory/fonts/4881e0da40d18ada.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4881e0da40d18ada.woff2",
+      "sourceSha256": "ad6c35ec2a2fd263c6d44292f0c7963cafdbfaf2d1b8177f28786f6c456a3125",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "ad6c35ec2a2fd263c6d44292f0c7963cafdbfaf2d1b8177f28786f6c456a3125"
+    },
+    {
+      "path": "assets/observatory/fonts/b9ccb71b8cf3f73b.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/b9ccb71b8cf3f73b.woff2",
+      "sourceSha256": "b3c3e160e8b913a5da606c0e140c98930b0a2ca7eaf92de91ebfa622d7a583fa",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b3c3e160e8b913a5da606c0e140c98930b0a2ca7eaf92de91ebfa622d7a583fa"
+    },
+    {
+      "path": "assets/observatory/fonts/e919c16b7ebd159f.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/e919c16b7ebd159f.woff2",
+      "sourceSha256": "e23171ed24e22465a474fa9bba9618149f7aaf8f98b2e5c1672af175c8d9a904",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e23171ed24e22465a474fa9bba9618149f7aaf8f98b2e5c1672af175c8d9a904"
+    },
+    {
+      "path": "assets/observatory/fonts/583a16988cc12828.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/583a16988cc12828.woff2",
+      "sourceSha256": "296cc89ddae0470074c93aff95fe025c55606ae8d1d2005b153f3de8c0a8271e",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "296cc89ddae0470074c93aff95fe025c55606ae8d1d2005b153f3de8c0a8271e"
+    },
+    {
+      "path": "assets/observatory/fonts/348a1262a1d0e103.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/348a1262a1d0e103.woff2",
+      "sourceSha256": "9fafd93ac77b81ffdeeb30c31e7d5911eb5b6a0a976b54c6e418eec8701a97e2",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "9fafd93ac77b81ffdeeb30c31e7d5911eb5b6a0a976b54c6e418eec8701a97e2"
+    },
+    {
+      "path": "assets/observatory/fonts/833e1bc94f52ca77.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/833e1bc94f52ca77.woff2",
+      "sourceSha256": "e64f57937e3ae4feb9dd073d6a5257a74fda82575060718a162c95c8c09ef2ae",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e64f57937e3ae4feb9dd073d6a5257a74fda82575060718a162c95c8c09ef2ae"
+    },
+    {
+      "path": "assets/observatory/fonts/f4e95cf2507cebf2.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/f4e95cf2507cebf2.woff2",
+      "sourceSha256": "17e15c4f0a5bfd92e65a65d285833633f2cc8d4a51a8ba6a2080663989123d7e",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "17e15c4f0a5bfd92e65a65d285833633f2cc8d4a51a8ba6a2080663989123d7e"
+    },
+    {
+      "path": "assets/observatory/fonts/7ecbad9683e6ada6.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/7ecbad9683e6ada6.woff2",
+      "sourceSha256": "c1409c43e55ecff21bd7eee9327e71a6f4c66449842861b368dcdfe14445aab3",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "c1409c43e55ecff21bd7eee9327e71a6f4c66449842861b368dcdfe14445aab3"
+    },
+    {
+      "path": "assets/observatory/fonts/2c18b4d9414dc21d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/2c18b4d9414dc21d.woff2",
+      "sourceSha256": "77037ed42ff4e7b0e5cc296cabe4f0580d1d518239a4a067c00ff8097f60819f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "77037ed42ff4e7b0e5cc296cabe4f0580d1d518239a4a067c00ff8097f60819f"
+    },
+    {
+      "path": "assets/observatory/fonts/315f3bacece8295e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/315f3bacece8295e.woff2",
+      "sourceSha256": "38d0df21ac374e938a5c885f50a80b7be2dbab9a34803462a4f2c6c6fa777128",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "38d0df21ac374e938a5c885f50a80b7be2dbab9a34803462a4f2c6c6fa777128"
+    },
+    {
+      "path": "assets/observatory/fonts/d15cefa6a6c7423e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/d15cefa6a6c7423e.woff2",
+      "sourceSha256": "8fa21e7e457acf3e8ca2e0561d5df4dd26cf0824a27a721c2b831b202e88e195",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8fa21e7e457acf3e8ca2e0561d5df4dd26cf0824a27a721c2b831b202e88e195"
+    },
+    {
+      "path": "assets/observatory/fonts/c2c438e9296a7aad.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c2c438e9296a7aad.woff2",
+      "sourceSha256": "f760b7a3871d214d421b378faa2e27a763bc632000f983964a837f2323665f1d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "f760b7a3871d214d421b378faa2e27a763bc632000f983964a837f2323665f1d"
+    },
+    {
+      "path": "assets/observatory/fonts/c8ce03939619d547.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c8ce03939619d547.woff2",
+      "sourceSha256": "be8386e7bd7facfe78886db838ece2fac15056ef9ea6c48d631054460cd37c6f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "be8386e7bd7facfe78886db838ece2fac15056ef9ea6c48d631054460cd37c6f"
+    },
+    {
+      "path": "assets/observatory/fonts/9a65118fc8d1206c.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/9a65118fc8d1206c.woff2",
+      "sourceSha256": "4895abcaddbd162e48a212dd75c270d3ba1706519f527dff5fd7ec47dfa64dfd",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "4895abcaddbd162e48a212dd75c270d3ba1706519f527dff5fd7ec47dfa64dfd"
+    },
+    {
+      "path": "assets/observatory/fonts/a13743d3230c7553.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/a13743d3230c7553.woff2",
+      "sourceSha256": "82540b6201a9b9ade19206b3e6e9ba65038e6ab5d8b61952352d87b92978f967",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "82540b6201a9b9ade19206b3e6e9ba65038e6ab5d8b61952352d87b92978f967"
+    },
+    {
+      "path": "assets/observatory/fonts/3bccb7459751f355.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/3bccb7459751f355.woff2",
+      "sourceSha256": "ff21d8fcc60ce39145c09da40c66f190dbb52b4b5ae6de1861dcaf15f87ef497",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "ff21d8fcc60ce39145c09da40c66f190dbb52b4b5ae6de1861dcaf15f87ef497"
+    },
+    {
+      "path": "assets/observatory/fonts/23574a2d4f96c1af.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/23574a2d4f96c1af.woff2",
+      "sourceSha256": "1f76f6ffded00b9ead063038ebfd5019ad334ffeb7035dda3aa33f4dd1bb7adc",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "1f76f6ffded00b9ead063038ebfd5019ad334ffeb7035dda3aa33f4dd1bb7adc"
+    },
+    {
+      "path": "assets/observatory/fonts/cf1c2dd6f3fef52a.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/cf1c2dd6f3fef52a.woff2",
+      "sourceSha256": "e6c25be1bb08a63a0f4cd0cea425fc90b65df538be8505e3cf4010bec2853b64",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e6c25be1bb08a63a0f4cd0cea425fc90b65df538be8505e3cf4010bec2853b64"
+    },
+    {
+      "path": "assets/observatory/fonts/42d34494e9b41ab6.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/42d34494e9b41ab6.woff2",
+      "sourceSha256": "0cda750d7d04a4e12e4b2ea1d78c0a3ec430b5c07e02b87064e809ff75d76998",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "0cda750d7d04a4e12e4b2ea1d78c0a3ec430b5c07e02b87064e809ff75d76998"
+    },
+    {
+      "path": "assets/observatory/fonts/b12946d091965607.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/b12946d091965607.woff2",
+      "sourceSha256": "b9732b5606bd87c51942e5f56270d26495f2bc22a157493725417af2c70c265e",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b9732b5606bd87c51942e5f56270d26495f2bc22a157493725417af2c70c265e"
+    },
+    {
+      "path": "assets/observatory/fonts/8aacbd85649d060e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/8aacbd85649d060e.woff2",
+      "sourceSha256": "38aa326b4c84902a342b4225a452a7ca3ac32ebf40792663d7db2013c22bee9d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "38aa326b4c84902a342b4225a452a7ca3ac32ebf40792663d7db2013c22bee9d"
+    },
+    {
+      "path": "assets/observatory/fonts/c9bfd78b4147e27a.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c9bfd78b4147e27a.woff2",
+      "sourceSha256": "bd98226c8e0aa80876366386a23e909087df5d6b570f48b2366a8849a3ca137b",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "bd98226c8e0aa80876366386a23e909087df5d6b570f48b2366a8849a3ca137b"
+    },
+    {
+      "path": "assets/observatory/fonts/c700cbbc8bdd7938.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c700cbbc8bdd7938.woff2",
+      "sourceSha256": "0db1ca695a491d372060eba39ae66b1816457e8992698fbaacd35cc0f7786658",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "0db1ca695a491d372060eba39ae66b1816457e8992698fbaacd35cc0f7786658"
+    },
+    {
+      "path": "assets/observatory/fonts/491733eec7be3386.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/491733eec7be3386.woff2",
+      "sourceSha256": "8df409a4e0a237c21db73608de96e2ae49c53de50826098d050a0e2cca867836",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8df409a4e0a237c21db73608de96e2ae49c53de50826098d050a0e2cca867836"
+    },
+    {
+      "path": "assets/observatory/fonts/5591740d4401b38d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/5591740d4401b38d.woff2",
+      "sourceSha256": "672d2d994994a3c39072fbbc4a40f0e25424ab2ff36ec63f3b55849d1ab8a650",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "672d2d994994a3c39072fbbc4a40f0e25424ab2ff36ec63f3b55849d1ab8a650"
+    },
+    {
+      "path": "assets/observatory/fonts/d8d7eeaa2558f825.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/d8d7eeaa2558f825.woff2",
+      "sourceSha256": "272d6d0e153f56e8ab7d9412ca1e8581c06ce371641cf863859a0ab01751c1ea",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "272d6d0e153f56e8ab7d9412ca1e8581c06ce371641cf863859a0ab01751c1ea"
+    },
+    {
+      "path": "assets/observatory/fonts/0d665a295b89a119.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0d665a295b89a119.woff2",
+      "sourceSha256": "5b9ef1ed48420aa7b9da1fbc18c4a4dfd3d4edf1c6b8aab89cf12b40913335a3",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "5b9ef1ed48420aa7b9da1fbc18c4a4dfd3d4edf1c6b8aab89cf12b40913335a3"
+    },
+    {
+      "path": "assets/observatory/fonts/0ef9be124604d784.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0ef9be124604d784.woff2",
+      "sourceSha256": "30aee47f660fd88a68fee63052ce8f3746e78e606813de686b710692d7610529",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "30aee47f660fd88a68fee63052ce8f3746e78e606813de686b710692d7610529"
+    },
+    {
+      "path": "assets/observatory/fonts/1148db23dbf3dd12.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/1148db23dbf3dd12.woff2",
+      "sourceSha256": "ec0014830db682b682120085e07476df857d016fa7bb1b4bb3dfe82113819a10",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "ec0014830db682b682120085e07476df857d016fa7bb1b4bb3dfe82113819a10"
+    },
+    {
+      "path": "assets/observatory/fonts/fad77b533253dbac.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/fad77b533253dbac.woff2",
+      "sourceSha256": "43df2b5dad9bb8353549d68023297605443f251f1f846a9cb2e5363b84aacd0b",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "43df2b5dad9bb8353549d68023297605443f251f1f846a9cb2e5363b84aacd0b"
+    },
+    {
+      "path": "assets/observatory/fonts/83c7d72fb38eb9fd.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/83c7d72fb38eb9fd.woff2",
+      "sourceSha256": "acaa6195041b1a928d35c7e80365a4e653ffc5cba556c0a1443ee3a561228eb8",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "acaa6195041b1a928d35c7e80365a4e653ffc5cba556c0a1443ee3a561228eb8"
+    },
+    {
+      "path": "assets/observatory/fonts/4810a9e6b36e6275.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4810a9e6b36e6275.woff2",
+      "sourceSha256": "8cdb9903f770db21bd3d17eab6a1dd7d302b47f7eab059b2ff814d9593ce2526",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8cdb9903f770db21bd3d17eab6a1dd7d302b47f7eab059b2ff814d9593ce2526"
+    },
+    {
+      "path": "assets/observatory/fonts/80f40ab08701887d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/80f40ab08701887d.woff2",
+      "sourceSha256": "6590d0a6fe94571cfb84a6d9536e0f58b6a6164643ffa339d3c1788835c96147",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "6590d0a6fe94571cfb84a6d9536e0f58b6a6164643ffa339d3c1788835c96147"
+    },
+    {
+      "path": "assets/observatory/fonts/37d9b85e825206b3.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/37d9b85e825206b3.woff2",
+      "sourceSha256": "b05afdd32b3bf722adac4b2c936a3c3390fb4b6b8adc20a132a0b42cb9c23e83",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b05afdd32b3bf722adac4b2c936a3c3390fb4b6b8adc20a132a0b42cb9c23e83"
+    },
+    {
+      "path": "assets/observatory/fonts/5dd55dc81ab68e6b.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/5dd55dc81ab68e6b.woff2",
+      "sourceSha256": "c9585f7d070700be0435c1014761af37cd512faa68ffc33341d1e4634abed682",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "c9585f7d070700be0435c1014761af37cd512faa68ffc33341d1e4634abed682"
+    },
+    {
+      "path": "assets/observatory/fonts/691df0b64069475f.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/691df0b64069475f.woff2",
+      "sourceSha256": "4943895a4dfa5dcf427429a13e1c56bb3fd344c1dd7b1ad927b9d6743e358ac0",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "4943895a4dfa5dcf427429a13e1c56bb3fd344c1dd7b1ad927b9d6743e358ac0"
+    },
+    {
+      "path": "assets/observatory/fonts/5c429b7a2c9aee00.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/5c429b7a2c9aee00.woff2",
+      "sourceSha256": "13e51063d7743cfe2d533620860719890426ef12f6fe036d50b3c1a8f41508e7",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "13e51063d7743cfe2d533620860719890426ef12f6fe036d50b3c1a8f41508e7"
+    },
+    {
+      "path": "assets/observatory/fonts/53718f4481a10c88.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/53718f4481a10c88.woff2",
+      "sourceSha256": "fd4df1f02c2cb4d7db99d2d35225561f9695483f5f829e0f6667adac4bbe7ff6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "fd4df1f02c2cb4d7db99d2d35225561f9695483f5f829e0f6667adac4bbe7ff6"
+    },
+    {
+      "path": "assets/observatory/fonts/c4fcd091b01df0c5.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c4fcd091b01df0c5.woff2",
+      "sourceSha256": "06999a39c4c3a7ea279822ec42aeaf7e2f99d4047e4f8b7c48254158b7e293fa",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "06999a39c4c3a7ea279822ec42aeaf7e2f99d4047e4f8b7c48254158b7e293fa"
+    },
+    {
+      "path": "assets/observatory/fonts/e5ced97a28f413ca.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/e5ced97a28f413ca.woff2",
+      "sourceSha256": "767b7b9864658d91d81787ebeac555cb9d67ec920002845061516dd87fa1b95f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "767b7b9864658d91d81787ebeac555cb9d67ec920002845061516dd87fa1b95f"
+    },
+    {
+      "path": "assets/observatory/fonts/aed2ddb2e81dc58e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/aed2ddb2e81dc58e.woff2",
+      "sourceSha256": "4cd00537a46f6f1acaf2762a59176e059062d7259217a8a85a589df775531ea6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "4cd00537a46f6f1acaf2762a59176e059062d7259217a8a85a589df775531ea6"
+    },
+    {
+      "path": "assets/observatory/fonts/0465e227a44b6624.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0465e227a44b6624.woff2",
+      "sourceSha256": "0118ec5d8c30b1971a59ec5982f3eeee3e687a40ef5b79108e99e5d82fa67aa9",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "0118ec5d8c30b1971a59ec5982f3eeee3e687a40ef5b79108e99e5d82fa67aa9"
+    },
+    {
+      "path": "assets/observatory/fonts/f14ed3e3b6d076ee.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/f14ed3e3b6d076ee.woff2",
+      "sourceSha256": "a3e4a78929826930956ef1e3b3c1c329815d75c88f67296c4ffeac203e2cb544",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a3e4a78929826930956ef1e3b3c1c329815d75c88f67296c4ffeac203e2cb544"
+    },
+    {
+      "path": "assets/observatory/fonts/2b2e94e96649de77.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/2b2e94e96649de77.woff2",
+      "sourceSha256": "7623501009e4a6db7c2d5a635f57099da3e78de33fa85cccdf8d3c1596064ccb",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7623501009e4a6db7c2d5a635f57099da3e78de33fa85cccdf8d3c1596064ccb"
+    },
+    {
+      "path": "assets/observatory/fonts/053089b6f5f65c86.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/053089b6f5f65c86.woff2",
+      "sourceSha256": "56ae1a59a32e4a258336c6d100d5288f3d1ece6f9e4f2bb3ec0548c289ede761",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "56ae1a59a32e4a258336c6d100d5288f3d1ece6f9e4f2bb3ec0548c289ede761"
+    },
+    {
+      "path": "assets/observatory/fonts/87e4943be5d14b1f.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/87e4943be5d14b1f.woff2",
+      "sourceSha256": "7a377a40e99fd9bc3b1eb38517f08c4ac09520437bed24c3d3a39e2b64ff0ee9",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7a377a40e99fd9bc3b1eb38517f08c4ac09520437bed24c3d3a39e2b64ff0ee9"
+    },
+    {
+      "path": "assets/observatory/fonts/eaaed9cbfa77dd49.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/eaaed9cbfa77dd49.woff2",
+      "sourceSha256": "3657f66babdf6aff2d2ca3cbadf7bcdce820bda6be7c765d909afee8e74dad5c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "3657f66babdf6aff2d2ca3cbadf7bcdce820bda6be7c765d909afee8e74dad5c"
+    },
+    {
+      "path": "assets/observatory/fonts/e560b4cd196ed409.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/e560b4cd196ed409.woff2",
+      "sourceSha256": "23919a2eb11d25dd3a78c020ecc337c9c72b8ca760412f5b4cd567cc43b776ba",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "23919a2eb11d25dd3a78c020ecc337c9c72b8ca760412f5b4cd567cc43b776ba"
+    },
+    {
+      "path": "assets/observatory/fonts/1ebbd182efd38f4b.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/1ebbd182efd38f4b.woff2",
+      "sourceSha256": "a901edf25bc1cfae0fc4c474fce9f8783e93a46b9e88a1cb1cb1301feb1cbdb2",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a901edf25bc1cfae0fc4c474fce9f8783e93a46b9e88a1cb1cb1301feb1cbdb2"
+    },
+    {
+      "path": "assets/observatory/fonts/b319733b26c17e06.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/b319733b26c17e06.woff2",
+      "sourceSha256": "92f56f713cc0b62f1cbbbc3533b957cff5d2db2abdb4b45a173564011d217ddc",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "92f56f713cc0b62f1cbbbc3533b957cff5d2db2abdb4b45a173564011d217ddc"
+    },
+    {
+      "path": "assets/observatory/fonts/c41aef9d01146b79.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c41aef9d01146b79.woff2",
+      "sourceSha256": "4929c9f39a5a4bd941050c7358e1556e57cef901b8c75503453e62c23ede281c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "4929c9f39a5a4bd941050c7358e1556e57cef901b8c75503453e62c23ede281c"
+    },
+    {
+      "path": "assets/observatory/fonts/daae8bb6f172b536.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/daae8bb6f172b536.woff2",
+      "sourceSha256": "8daa61282fb62a111c17f896b12429a43a3d60bd5f2eceb8c5a4f7d57a26d83c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8daa61282fb62a111c17f896b12429a43a3d60bd5f2eceb8c5a4f7d57a26d83c"
+    },
+    {
+      "path": "assets/observatory/fonts/8eede11e2c749e07.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/8eede11e2c749e07.woff2",
+      "sourceSha256": "6479166925eb462be1a74ad446099719e8021949abf5c3eafefd9ad290836b9c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "6479166925eb462be1a74ad446099719e8021949abf5c3eafefd9ad290836b9c"
+    },
+    {
+      "path": "assets/observatory/fonts/6322a04cb87b7998.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/6322a04cb87b7998.woff2",
+      "sourceSha256": "a6b0e11c4c761ffda2e693d037f1384af67b6a338f81a8c0fcd7aa4eea9a177c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a6b0e11c4c761ffda2e693d037f1384af67b6a338f81a8c0fcd7aa4eea9a177c"
+    },
+    {
+      "path": "assets/observatory/fonts/3039dc8a322e0dcf.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/3039dc8a322e0dcf.woff2",
+      "sourceSha256": "65b77f1fe9d68dae692578370f64b50ace8469fcf737b34d8b4cdfabed344f23",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "65b77f1fe9d68dae692578370f64b50ace8469fcf737b34d8b4cdfabed344f23"
+    },
+    {
+      "path": "assets/observatory/fonts/871a1889c434d23b.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/871a1889c434d23b.woff2",
+      "sourceSha256": "b34f765cbbf4d02e71cc0d3ea9d488ad4a9da2bcea08f4c84a74e6ec82877f06",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b34f765cbbf4d02e71cc0d3ea9d488ad4a9da2bcea08f4c84a74e6ec82877f06"
+    },
+    {
+      "path": "assets/observatory/fonts/1430491100e1f620.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/1430491100e1f620.woff2",
+      "sourceSha256": "a99d55c00e4f95b79ccc545fcd5464428edb7127670eaed421003473fd4ede7f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a99d55c00e4f95b79ccc545fcd5464428edb7127670eaed421003473fd4ede7f"
+    },
+    {
+      "path": "assets/observatory/fonts/a17df09059207432.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/a17df09059207432.woff2",
+      "sourceSha256": "3298bed30dc8d23323c0ba9cab32aa4088d39f5316d126b5cbdabd56884a5f01",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "3298bed30dc8d23323c0ba9cab32aa4088d39f5316d126b5cbdabd56884a5f01"
+    },
+    {
+      "path": "assets/observatory/fonts/c6ee32ce09edd39f.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c6ee32ce09edd39f.woff2",
+      "sourceSha256": "6597209ca97077267b65fc072819325eb5a6d3787791d193cc481b3a71fb1b76",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "6597209ca97077267b65fc072819325eb5a6d3787791d193cc481b3a71fb1b76"
+    },
+    {
+      "path": "assets/observatory/fonts/6fd4f4f75aace1d6.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/6fd4f4f75aace1d6.woff2",
+      "sourceSha256": "e7ac1d4930eabd781b541d961576a89b49580cdf336ca2413e0eb7709b41e72a",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e7ac1d4930eabd781b541d961576a89b49580cdf336ca2413e0eb7709b41e72a"
+    },
+    {
+      "path": "assets/observatory/fonts/aba6606e6b14d2ad.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/aba6606e6b14d2ad.woff2",
+      "sourceSha256": "1f0287be83a28e7ac104beb7f1b12ea6c0f327dd2dcd50033fb11c4aba123734",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "1f0287be83a28e7ac104beb7f1b12ea6c0f327dd2dcd50033fb11c4aba123734"
+    },
+    {
+      "path": "assets/observatory/fonts/6b6ca9715a25bec1.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/6b6ca9715a25bec1.woff2",
+      "sourceSha256": "d9a4bb7bcc2be578e52835906301f04f6caf285ffcd299065521830529532fd6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "d9a4bb7bcc2be578e52835906301f04f6caf285ffcd299065521830529532fd6"
+    },
+    {
+      "path": "assets/observatory/fonts/a3d9161acf4c457c.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/a3d9161acf4c457c.woff2",
+      "sourceSha256": "5a019946bcadcec6e510d2786b1a490a8ca4442c849e3fbf6251bdc06a7e1f47",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "5a019946bcadcec6e510d2786b1a490a8ca4442c849e3fbf6251bdc06a7e1f47"
+    },
+    {
+      "path": "assets/observatory/fonts/4519341d4f8208b7.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4519341d4f8208b7.woff2",
+      "sourceSha256": "7c445e85d04f5319eda4b07329a71f5e468fb7906547d34150b819916d2f6d31",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7c445e85d04f5319eda4b07329a71f5e468fb7906547d34150b819916d2f6d31"
+    },
+    {
+      "path": "assets/observatory/fonts/07ab20a5532b9fd8.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/07ab20a5532b9fd8.woff2",
+      "sourceSha256": "7d4afb70f641781cfe859e18b81b5b641fb76872fb44760e9314e76fa6b42e3f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7d4afb70f641781cfe859e18b81b5b641fb76872fb44760e9314e76fa6b42e3f"
+    },
+    {
+      "path": "assets/observatory/fonts/dcc356f7293d1805.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/dcc356f7293d1805.woff2",
+      "sourceSha256": "5798753a721bb4eccbf7d9ca923d2496524009a6c27c4bfc36e2b27f0251ee59",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "5798753a721bb4eccbf7d9ca923d2496524009a6c27c4bfc36e2b27f0251ee59"
+    },
+    {
+      "path": "assets/observatory/fonts/d9dfb6ba5309fd2c.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/d9dfb6ba5309fd2c.woff2",
+      "sourceSha256": "db887159ca6e46f3f2787f7a1037940805bb7db727fd3a7ee2bdf9fb47f74469",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "db887159ca6e46f3f2787f7a1037940805bb7db727fd3a7ee2bdf9fb47f74469"
+    },
+    {
+      "path": "assets/observatory/fonts/0f7bdd836bd9c6d2.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0f7bdd836bd9c6d2.woff2",
+      "sourceSha256": "71e5743bbd225b3d80426f1b9e1d45c61fa7265aa453e2d22181944ec52569ff",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "71e5743bbd225b3d80426f1b9e1d45c61fa7265aa453e2d22181944ec52569ff"
+    },
+    {
+      "path": "assets/observatory/fonts/22fb89bf67df80ff.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/22fb89bf67df80ff.woff2",
+      "sourceSha256": "8c5094c3785fd04f84142ebc0362d835cce48e56b13e90d9900ddce5f9fe060f",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8c5094c3785fd04f84142ebc0362d835cce48e56b13e90d9900ddce5f9fe060f"
+    },
+    {
+      "path": "assets/observatory/fonts/6661c1d24a8e7bf3.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/6661c1d24a8e7bf3.woff2",
+      "sourceSha256": "4a60a1ccba9052841d6f22a1d8d84a553184689b1de4c3dc6bcaa654c2c91ef6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "4a60a1ccba9052841d6f22a1d8d84a553184689b1de4c3dc6bcaa654c2c91ef6"
+    },
+    {
+      "path": "assets/observatory/fonts/4e260cc3ba0f0acf.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4e260cc3ba0f0acf.woff2",
+      "sourceSha256": "3ed54e59ef4758e3cf1f81d9dd5ac9197ba8a7071ec8c0d69e2d52b2a2826be6",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "3ed54e59ef4758e3cf1f81d9dd5ac9197ba8a7071ec8c0d69e2d52b2a2826be6"
+    },
+    {
+      "path": "assets/observatory/fonts/3cb0b4fa2d6e6cf7.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/3cb0b4fa2d6e6cf7.woff2",
+      "sourceSha256": "e87e0a1342e1778c69040e768b5ad1d615068cec94579ba0176a875cb4170bde",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e87e0a1342e1778c69040e768b5ad1d615068cec94579ba0176a875cb4170bde"
+    },
+    {
+      "path": "assets/observatory/fonts/312873494df32f1f.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/312873494df32f1f.woff2",
+      "sourceSha256": "6d3ac3e20959dbcb9c0f4fbe786a2fc4040f565577b35a13275959eec27a9ae0",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "6d3ac3e20959dbcb9c0f4fbe786a2fc4040f565577b35a13275959eec27a9ae0"
+    },
+    {
+      "path": "assets/observatory/fonts/ad43b21802056156.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/ad43b21802056156.woff2",
+      "sourceSha256": "0eeffd5daad5c17bba306e06e89e93ac563a497c806c0fa1d4c3a53a8ffa4225",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "0eeffd5daad5c17bba306e06e89e93ac563a497c806c0fa1d4c3a53a8ffa4225"
+    },
+    {
+      "path": "assets/observatory/fonts/8b248fc8272e9696.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/8b248fc8272e9696.woff2",
+      "sourceSha256": "b1d9582dfa2684636af41b19f0e2b397f8200337e0302dcaac3638ad431b7000",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b1d9582dfa2684636af41b19f0e2b397f8200337e0302dcaac3638ad431b7000"
+    },
+    {
+      "path": "assets/observatory/fonts/e1e11eed1b89dba3.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/e1e11eed1b89dba3.woff2",
+      "sourceSha256": "8b437aeb9e9fcb5aa31bd8565986f92cb7c43dbf1ac3763531b8b384fcda7290",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8b437aeb9e9fcb5aa31bd8565986f92cb7c43dbf1ac3763531b8b384fcda7290"
+    },
+    {
+      "path": "assets/observatory/fonts/503405f23c086307.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/503405f23c086307.woff2",
+      "sourceSha256": "83b0a59e0a5e045a44b1819d98795bee83684f746844f6fc4ebf448db3d53d39",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "83b0a59e0a5e045a44b1819d98795bee83684f746844f6fc4ebf448db3d53d39"
+    },
+    {
+      "path": "assets/observatory/fonts/403b7fdb64b5193d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/403b7fdb64b5193d.woff2",
+      "sourceSha256": "382f72b98d4bb9d7006109efa128aedf846904490b52a5d4f1db151a73718faf",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "382f72b98d4bb9d7006109efa128aedf846904490b52a5d4f1db151a73718faf"
+    },
+    {
+      "path": "assets/observatory/fonts/0baf1cf72ad34e2b.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0baf1cf72ad34e2b.woff2",
+      "sourceSha256": "5e52856457c5cdaba991d72419e6f419f6627a5231b674275b8152f691328a33",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "5e52856457c5cdaba991d72419e6f419f6627a5231b674275b8152f691328a33"
+    },
+    {
+      "path": "assets/observatory/fonts/5d6047b477128b5e.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/5d6047b477128b5e.woff2",
+      "sourceSha256": "ffded4e7fd560d935f847ddd084187a049bbaca55d1deea9d2e6daf153cdea5b",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "ffded4e7fd560d935f847ddd084187a049bbaca55d1deea9d2e6daf153cdea5b"
+    },
+    {
+      "path": "assets/observatory/fonts/c3aa2e199b363967.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c3aa2e199b363967.woff2",
+      "sourceSha256": "54e302c23f11a8fd518f0948183800ac954315067f0990eed41b9c91e55761ef",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "54e302c23f11a8fd518f0948183800ac954315067f0990eed41b9c91e55761ef"
+    },
+    {
+      "path": "assets/observatory/fonts/c0d4f4088af558b9.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c0d4f4088af558b9.woff2",
+      "sourceSha256": "ad5f29028d5699a59688d807fda531f23cb2c1ecd7815495853bbae8e75b8646",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "ad5f29028d5699a59688d807fda531f23cb2c1ecd7815495853bbae8e75b8646"
+    },
+    {
+      "path": "assets/observatory/fonts/d96a1bfa45776258.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/d96a1bfa45776258.woff2",
+      "sourceSha256": "e189b81fc22ca6afcf03a1fcbf8fad93e8272a502d4b23241900113d9ddbe51a",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e189b81fc22ca6afcf03a1fcbf8fad93e8272a502d4b23241900113d9ddbe51a"
+    },
+    {
+      "path": "assets/observatory/fonts/db4708b086d1217a.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/db4708b086d1217a.woff2",
+      "sourceSha256": "941c0c2971fc1d6d1e36c3d40d74e6a133ad02f58f0bc3a9cb265d8a60f3eb31",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "941c0c2971fc1d6d1e36c3d40d74e6a133ad02f58f0bc3a9cb265d8a60f3eb31"
+    },
+    {
+      "path": "assets/observatory/fonts/f7b2e0e32562f2ee.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/f7b2e0e32562f2ee.woff2",
+      "sourceSha256": "bafbd591af6493fface8ee91ca8701cd227f18b1636c5a380c1dbd84cd79b92d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "bafbd591af6493fface8ee91ca8701cd227f18b1636c5a380c1dbd84cd79b92d"
+    },
+    {
+      "path": "assets/observatory/fonts/0d0510b6aab9ccbb.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0d0510b6aab9ccbb.woff2",
+      "sourceSha256": "b0bf80ced89dd61bc3c1427c23203b44413dfef6aafb50da905ab28a7937a923",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b0bf80ced89dd61bc3c1427c23203b44413dfef6aafb50da905ab28a7937a923"
+    },
+    {
+      "path": "assets/observatory/fonts/960edfc1b707b384.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/960edfc1b707b384.woff2",
+      "sourceSha256": "8d8b4e6f4a00621d2be4279e9ba4b07cded89ab6d4018d9b87d2116867ead335",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "8d8b4e6f4a00621d2be4279e9ba4b07cded89ab6d4018d9b87d2116867ead335"
+    },
+    {
+      "path": "assets/observatory/fonts/0aafdd4c8e8077d0.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0aafdd4c8e8077d0.woff2",
+      "sourceSha256": "bae74acc629d2e7484c66fd9bb0614df5bf3e98c39811d9e7e9222845a1c4b62",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "bae74acc629d2e7484c66fd9bb0614df5bf3e98c39811d9e7e9222845a1c4b62"
+    },
+    {
+      "path": "assets/observatory/fonts/7a78ee3d4a0eede0.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/7a78ee3d4a0eede0.woff2",
+      "sourceSha256": "a42eff5010de7b0d6922a14734dd06c9b495655ac6e4397506f44c8e3eaee10c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a42eff5010de7b0d6922a14734dd06c9b495655ac6e4397506f44c8e3eaee10c"
+    },
+    {
+      "path": "assets/observatory/fonts/e0ea3ef26dc50300.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/e0ea3ef26dc50300.woff2",
+      "sourceSha256": "91882203459867be07157e9c8d433372b65cd4ce484fda26b97b05ed2cf6290d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "91882203459867be07157e9c8d433372b65cd4ce484fda26b97b05ed2cf6290d"
+    },
+    {
+      "path": "assets/observatory/fonts/68aa32e5fbe5a1bd.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/68aa32e5fbe5a1bd.woff2",
+      "sourceSha256": "a91f8b038e5ce10805a173a293484c8c49552c275cf901cdf21324d6dca3ed17",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a91f8b038e5ce10805a173a293484c8c49552c275cf901cdf21324d6dca3ed17"
+    },
+    {
+      "path": "assets/observatory/fonts/4f9677a4373c1c14.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4f9677a4373c1c14.woff2",
+      "sourceSha256": "bbca9081655c45233a25c4cca030c47ebcf2e156eeedd48110836658adb31fa0",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "bbca9081655c45233a25c4cca030c47ebcf2e156eeedd48110836658adb31fa0"
+    },
+    {
+      "path": "assets/observatory/fonts/9550dd0bd06acc7c.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/9550dd0bd06acc7c.woff2",
+      "sourceSha256": "372be010ac0e87cb12065a861da39821104a43d68345a62ca95d3d3e2fb2c269",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "372be010ac0e87cb12065a861da39821104a43d68345a62ca95d3d3e2fb2c269"
+    },
+    {
+      "path": "assets/observatory/fonts/1d57717e8c632ed3.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/1d57717e8c632ed3.woff2",
+      "sourceSha256": "34a4580239eae8dc54b726a1e1e9fec266e74225b112063ed93b412d54b97ccd",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "34a4580239eae8dc54b726a1e1e9fec266e74225b112063ed93b412d54b97ccd"
+    },
+    {
+      "path": "assets/observatory/fonts/eaee82cb341451f7.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/eaee82cb341451f7.woff2",
+      "sourceSha256": "614ab8f616352583f92cc2130fe8812c5aaaa8560b3828de45eefb318be7b503",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "614ab8f616352583f92cc2130fe8812c5aaaa8560b3828de45eefb318be7b503"
+    },
+    {
+      "path": "assets/observatory/fonts/ce1c27f68f43ef39.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/ce1c27f68f43ef39.woff2",
+      "sourceSha256": "cf7b8344807a316e8db054500a2b44ad9346ffa00763fec203ab5aa1c99ff602",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "cf7b8344807a316e8db054500a2b44ad9346ffa00763fec203ab5aa1c99ff602"
+    },
+    {
+      "path": "assets/observatory/fonts/25bd190778a77b11.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/25bd190778a77b11.woff2",
+      "sourceSha256": "fb29957c7adccb9a89e34fb28d3d1c7d12bd7401f80c0dba6e1c9e5259cb3262",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "fb29957c7adccb9a89e34fb28d3d1c7d12bd7401f80c0dba6e1c9e5259cb3262"
+    },
+    {
+      "path": "assets/observatory/fonts/f68452c58c3d26be.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/f68452c58c3d26be.woff2",
+      "sourceSha256": "a98dc5a726f82141f74a827c443e120709a12fe737fabacf2530927a275fce0d",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "a98dc5a726f82141f74a827c443e120709a12fe737fabacf2530927a275fce0d"
+    },
+    {
+      "path": "assets/observatory/fonts/031bdd855231701a.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/031bdd855231701a.woff2",
+      "sourceSha256": "d94b5af0c14838af99bf9855f91e851878726558531ddef5bd2100b70dfbe90c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "d94b5af0c14838af99bf9855f91e851878726558531ddef5bd2100b70dfbe90c"
+    },
+    {
+      "path": "assets/observatory/fonts/867dff64941113cb.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/867dff64941113cb.woff2",
+      "sourceSha256": "76c9ddb85ae4578cccd35ae4f6e6bbffaa2c8c2aec0fea17d3c17c84a3c6f7d1",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "76c9ddb85ae4578cccd35ae4f6e6bbffaa2c8c2aec0fea17d3c17c84a3c6f7d1"
+    },
+    {
+      "path": "assets/observatory/fonts/c929f58c6d9d1528.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/c929f58c6d9d1528.woff2",
+      "sourceSha256": "b3b2374881f4cd93f239820dfd91f0fde8d52f8f92ba2888f7ab9cba21e4d7eb",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "b3b2374881f4cd93f239820dfd91f0fde8d52f8f92ba2888f7ab9cba21e4d7eb"
+    },
+    {
+      "path": "assets/observatory/fonts/0c999a4eced7cd10.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/0c999a4eced7cd10.woff2",
+      "sourceSha256": "5932d441e7126669016ce303fb19247ff258622291f13069124eb9b91304bbf9",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "5932d441e7126669016ce303fb19247ff258622291f13069124eb9b91304bbf9"
+    },
+    {
+      "path": "assets/observatory/fonts/3424382b7c1151bc.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/3424382b7c1151bc.woff2",
+      "sourceSha256": "cba3d00c8db989f0f0c3c7c48b1672468d9cb3c8c06514fc5cf1bb82ddccae7e",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "cba3d00c8db989f0f0c3c7c48b1672468d9cb3c8c06514fc5cf1bb82ddccae7e"
+    },
+    {
+      "path": "assets/observatory/fonts/4759ba6147a86e43.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/4759ba6147a86e43.woff2",
+      "sourceSha256": "e316201f3fc493d191136a3ea728d184227b9651aea2bb38e279c45ef58646a7",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "e316201f3fc493d191136a3ea728d184227b9651aea2bb38e279c45ef58646a7"
+    },
+    {
+      "path": "assets/observatory/fonts/6918b74fa16e439d.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/6918b74fa16e439d.woff2",
+      "sourceSha256": "c1d919c8701a86ed7f33a8044f7c4e5675db2fce8b754091e97b2c0792f9782c",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "c1d919c8701a86ed7f33a8044f7c4e5675db2fce8b754091e97b2c0792f9782c"
+    },
+    {
+      "path": "assets/observatory/fonts/noto-serif-sc.woff2",
+      "source": "https://xiaoku2300.github.io/assets/observatory/fonts/noto-serif-sc.woff2",
+      "sourceSha256": "7dd5aea2df4644e916c2eb558bc8ed6ad6d8925c2c8e251fe68f7206da211696",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "7dd5aea2df4644e916c2eb558bc8ed6ad6d8925c2c8e251fe68f7206da211696"
+    },
+    {
+      "path": "assets/observatory/vendor/marked.js",
+      "source": "https://xiaoku2300.github.io/assets/observatory/vendor/marked.js",
+      "sourceSha256": "2cf87a5a5f9f677fedca30aee75c2d791e79b2330cccc77345efc87091d09f12",
+      "kind": "preserved-font-or-vendor",
+      "outputSha256": "2cf87a5a5f9f677fedca30aee75c2d791e79b2330cccc77345efc87091d09f12"
+    },
+    {
+      "path": "assets/observatory/observatory.css",
+      "source": "content/astronomy.css",
+      "sourceSha256": "c73de47bd00f4e06d23a69b36b30a564cdbd9c6b557d9b7f8e2971cbe383bb0c",
+      "kind": "astronomy-redesign",
+      "outputSha256": "c73de47bd00f4e06d23a69b36b30a564cdbd9c6b557d9b7f8e2971cbe383bb0c"
+    },
+    {
+      "path": "assets/observatory/site.js",
+      "source": "content/site-app.js",
+      "sourceSha256": "6e9b29c7e0fca40b65c4504b1a6b162eb1ea0ae7c357ce1b50f9b579ecad4f08",
+      "kind": "astronomy-redesign",
+      "outputSha256": "6e9b29c7e0fca40b65c4504b1a6b162eb1ea0ae7c357ce1b50f9b579ecad4f08"
+    },
+    {
+      "path": "assets/observatory/astronomy-scene.js",
+      "source": "content/astronomy-scene.mjs",
+      "sourceSha256": "bce92dbc211ac763091ef3395119cfadbcea80b93a579555030d4d1531cb1f59",
+      "kind": "astronomy-redesign",
+      "outputSha256": "bce92dbc211ac763091ef3395119cfadbcea80b93a579555030d4d1531cb1f59"
+    },
+    {
+      "path": "assets/observatory/astronomy-primitives.mjs",
+      "source": "content/astronomy-primitives.mjs",
+      "sourceSha256": "6b6897a86a490531d7db9e82dbbee02d23359c2707953e0feff5c0f0511b7c43",
+      "kind": "astronomy-redesign",
+      "outputSha256": "6b6897a86a490531d7db9e82dbbee02d23359c2707953e0feff5c0f0511b7c43"
+    },
+    {
+      "path": "assets/observatory/saturn-rings.mjs",
+      "source": "content/saturn-rings.mjs",
+      "sourceSha256": "c7cad76c6c827cf4789efd76941e47ac5c72ba7bd17b2e9a0029ae8eea6afc60",
+      "kind": "astronomy-redesign",
+      "outputSha256": "c7cad76c6c827cf4789efd76941e47ac5c72ba7bd17b2e9a0029ae8eea6afc60"
+    },
+    {
+      "path": "assets/observatory/solar-system.mjs",
+      "source": "content/solar-system.mjs",
+      "sourceSha256": "21a3da6c6288b3cc62cf922744ecc6f1375af24990477d3a2b6bd0d2a1aa8338",
+      "kind": "astronomy-redesign",
+      "outputSha256": "21a3da6c6288b3cc62cf922744ecc6f1375af24990477d3a2b6bd0d2a1aa8338"
+    },
+    {
+      "path": "assets/observatory/cosmic-bodies.mjs",
+      "source": "content/cosmic-bodies.mjs",
+      "sourceSha256": "37aaeb10e5133f1e87759c51424e81761eeab135822c7e7893170621cd095e9e",
+      "kind": "astronomy-redesign",
+      "outputSha256": "37aaeb10e5133f1e87759c51424e81761eeab135822c7e7893170621cd095e9e"
+    },
+    {
+      "path": "assets/observatory/cosmic-journey.mjs",
+      "source": "content/cosmic-journey.mjs",
+      "sourceSha256": "21d4f11bef8f8a1d1b1406f50435d7b6bdb738cd3a1d04d6e14f1dd0fd31dfca",
+      "kind": "astronomy-redesign",
+      "outputSha256": "21d4f11bef8f8a1d1b1406f50435d7b6bdb738cd3a1d04d6e14f1dd0fd31dfca"
+    },
+    {
+      "path": "assets/observatory/cosmic-warp.mjs",
+      "source": "content/cosmic-warp.mjs",
+      "sourceSha256": "f105d5574191f32e91540893969198ca1c5bcd36b2cd4499362d07ce7c83f23a",
+      "kind": "astronomy-redesign",
+      "outputSha256": "f105d5574191f32e91540893969198ca1c5bcd36b2cd4499362d07ce7c83f23a"
+    },
+    {
+      "path": "assets/observatory/boot.js",
+      "source": "content/astronomy-boot.js",
+      "sourceSha256": "6c9b1a432175ccce81f0fa7302677f0b4371e1a234d709d33bf89c2ae0df173d",
+      "kind": "astronomy-redesign",
+      "outputSha256": "6c9b1a432175ccce81f0fa7302677f0b4371e1a234d709d33bf89c2ae0df173d"
+    },
+    {
+      "path": "assets/observatory/boot.css",
+      "source": "content/astronomy-boot.css",
+      "sourceSha256": "17501569bce3443dba417656070231f703cbae93fb1be3d55a07b1dd41c06d76",
+      "kind": "astronomy-redesign",
+      "outputSha256": "17501569bce3443dba417656070231f703cbae93fb1be3d55a07b1dd41c06d76"
+    },
+    {
+      "path": "assets/observatory/writer.js",
+      "source": "content/writer.mjs",
+      "sourceSha256": "3acf88c9b465b94aab06fb54930e6189ad867e815ee8e5d699e17256156eda6c",
+      "kind": "astronomy-redesign",
+      "outputSha256": "3acf88c9b465b94aab06fb54930e6189ad867e815ee8e5d699e17256156eda6c"
+    },
+    {
+      "path": "assets/observatory/vendor/three.module.js",
+      "source": "content/vendor/three.module.js",
+      "sourceSha256": "49f1d8446388023342a910159f5512f410e149f00025a26e5b5f564ccd4b0795",
+      "kind": "astronomy-redesign",
+      "outputSha256": "49f1d8446388023342a910159f5512f410e149f00025a26e5b5f564ccd4b0795"
+    },
+    {
+      "path": "assets/observatory/textures/saturn.jpg",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_saturn.jpg",
+      "sourceSha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+      "license": "CC BY 4.0",
+      "kind": "celestial-texture",
+      "outputSha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac"
+    },
+    {
+      "path": "assets/observatory/textures/saturn_ring_alpha.png",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_saturn_ring_alpha.png",
+      "sourceSha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+      "license": "CC BY 4.0",
+      "kind": "celestial-texture",
+      "outputSha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334"
+    },
+    {
+      "path": "assets/observatory/textures/moon.jpg",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_moon.jpg",
+      "sourceSha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd",
+      "license": "CC BY 4.0",
+      "kind": "celestial-texture",
+      "outputSha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd"
+    },
+    {
+      "path": "assets/observatory/textures/earth_daymap.jpg",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_daymap.jpg",
+      "sourceSha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+      "license": "CC BY 4.0",
+      "kind": "celestial-texture",
+      "outputSha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c"
+    },
+    {
+      "path": "assets/observatory/textures/earth_clouds.jpg",
+      "source": "https://www.solarsystemscope.com/textures/download/2k_earth_clouds.jpg",
+      "sourceSha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+      "license": "CC BY 4.0",
+      "kind": "celestial-texture",
+      "outputSha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed"
+    },
+    {
+      "path": "index.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "ab499faa3039a912533c80039a2f6bdb4734760a67a261c23d5be8195eb96cec"
+    },
+    {
+      "path": "blog.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "bddcb20704f9e341b5a1f3d03fae3605c280b73f83b4af9acfee30c994ca69fa"
+    },
+    {
+      "path": "post.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "462e5a4cb19e832bb9e0229f3c2352c93edcceea6ddecf6b8e21453e3e1d90a4"
+    },
+    {
+      "path": "projects.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "cc80713fb2d5c53c8b5ad7cb4ada6f772044edd1ccd149e30f930b1d0dc2eca4"
+    },
+    {
+      "path": "about.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "2e13cdc3daf3013cce9b8dd598e15c243ed48b9b1678cfee81986b7473750716"
+    },
+    {
+      "path": "contact.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "2c05288bd83b36b0b8c6e278201a4731ee662355188e29cedd3f3ed780de43d0"
+    },
+    {
+      "path": "write.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "b17d290e8489b769876c2ee5836722a2fe495aa92d30154f2a33b55492b4330f"
+    },
+    {
+      "path": "doc.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "9cf837c81ff0299ad0faff8b9e51a90191680b084ab3ae048d5b569a6683074b"
+    },
+    {
+      "path": "credits.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "40e7f22fd7578d186b1568edd55eb6dda87b0888e363a45a94ace232a8999f3d"
+    },
+    {
+      "path": "404.html",
+      "source": "content/shell.html",
+      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "kind": "astronomy-shell",
+      "outputSha256": "d3d29dddbf49142f5b2d3e5df3b5b1bc0e8720a3b534e99e37f8c71a04010ce8"
+    },
+    {
+      "path": "assets/js/data.js",
+      "source": "content/site-data.mjs",
+      "kind": "site-content",
+      "outputSha256": "a1206460f433f4a2370c9a34b8318cf351cd26a41833b4a884d6bfa1c7b69b8a"
+    },
+    {
+      "path": "assets/observatory/quotes.js",
+      "source": "content/site-data.mjs",
+      "kind": "site-content",
+      "outputSha256": "6e67bd81ce9468c2db6075dcbcdf8c51fbd12edb0ddc662b9a3eb33bd13a4036"
+    },
+    {
+      "path": "assets/observatory/mark.svg",
+      "kind": "astronomy-mark",
+      "outputSha256": "25c6e7713fbe83de8de297a22bbe3fff01dc67333d5f580ac4dcddd9e7533a6f"
+    },
+    {
+      "path": "feed.xml",
+      "kind": "local-rss",
+      "outputSha256": "bcd9ae2acdeb27ead8c5e975c7dcb0942c62369682b86491cd4f277b53567ca3"
+    },
+    {
+      "path": "robots.txt",
+      "kind": "local-default",
+      "outputSha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    {
+      "path": "server.mjs",
+      "source": "scripts/dev-server.mjs",
+      "sourceSha256": "3be0b9ca366aea56a15623b38f6eaf4bc490255d89d1ed76cb8c85ef86edb8c7",
+      "kind": "standalone-server",
+      "outputSha256": "06ce1c9224b1e1136c52e8192bb90d7cd632e7fea1de47bfe18582052d3d11b7"
+    },
+    {
+      "path": "package.json",
+      "kind": "standalone-package",
+      "outputSha256": "79d067dd65964cdece3989f59de9a88aaf937e20aab8f60a984c00b18a14013f"
+    },
+    {
+      "path": "README.md",
+      "kind": "standalone-doc",
+      "outputSha256": "a245890b1eef163d8e73dd984503e575f153c1a7c75f021ddfec1f8395ddd118"
+    }
+  ]
+}
