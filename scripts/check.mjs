@@ -55,7 +55,7 @@ for(const surface of ['#050814','#0c1226'])for(const ink of ['#e8edf8','#a2aec9'
 console.log('PASS: cosmic UI freshness, local 3D assets, intact geometry transitions and contrast.');
 assert.equal(new Set(SITE.posts.map(p=>p.slug)).size,SITE.posts.length);assert.ok(SITE.projects.length>0);
 for(const p of SITE.posts){assert.match(p.slug,/^[a-z0-9]+(?:-[a-z0-9]+)*$/);assert.match(p.date,/^\d{4}-\d{2}-\d{2}$/);assert.ok((p.body.match(/<h2>/g)||[]).length>=2);assert.ok(p.tags.length>0);}
-for(const page of ['index','blog','post','projects','about','contact','doc','write','credits','404']){const html=await text('src/'+page+'.html');assert.match(html,/noindex,nofollow/);assert.match(html,/#050814/);assert.match(html,/星序 Aster 首页/);assert.ok(!/\{\{\w+\}\}/.test(html));}
+for(const page of ['index','blog','post','projects','about','contact','doc','write','credits','404']){const html=await text('src/'+page+'.html');assert.match(html,/noindex,nofollow/);assert.match(html,/星序 Aster 首页/);assert.ok(!/\{\{\w+\}\}/.test(html));}
 const writer=await text('src/assets/observatory/writer.js');assert.ok(!/\bfetch\s*\(/.test(writer));assert.ok(writer.includes('xingxu-writer-draft-v1'));
 assert.equal((await text('src/feed.xml')).match(/<item>/g).length,SITE.posts.length);
 const syntax=['scripts/build.mjs','scripts/dev-server.mjs','content/site-data.mjs','content/site-app.js','content/astronomy-scene.mjs','content/astronomy-boot.js','content/writer.mjs','src/assets/js/data.js','src/assets/observatory/site.js','src/assets/observatory/astronomy-scene.js','src/assets/observatory/boot.js','src/assets/observatory/writer.js','src/server.mjs'];

@@ -1,7 +1,7 @@
 {
   "version": 5,
   "sourceOrigin": "https://xiaoku2300.github.io",
-  "siteUrl": "http://127.0.0.1:4321/",
+  "siteUrl": "https://sunny-0501.github.io/universe/",
   "design": "docs/cosmic-journey.md",
   "files": [
     {
@@ -826,16 +826,16 @@
     {
       "path": "assets/observatory/observatory.css",
       "source": "content/astronomy.css",
-      "sourceSha256": "c73de47bd00f4e06d23a69b36b30a564cdbd9c6b557d9b7f8e2971cbe383bb0c",
+      "sourceSha256": "decaed6c6b308df7bcd27c3e4d9ae3a6b233d2280505e98b3445fcd96e0b230b",
       "kind": "astronomy-redesign",
-      "outputSha256": "c73de47bd00f4e06d23a69b36b30a564cdbd9c6b557d9b7f8e2971cbe383bb0c"
+      "outputSha256": "decaed6c6b308df7bcd27c3e4d9ae3a6b233d2280505e98b3445fcd96e0b230b"
     },
     {
       "path": "assets/observatory/site.js",
       "source": "content/site-app.js",
-      "sourceSha256": "6e9b29c7e0fca40b65c4504b1a6b162eb1ea0ae7c357ce1b50f9b579ecad4f08",
+      "sourceSha256": "f9ad6da1cc0c107566919921d3837ea4b380862391202b97ee96a792a7e75813",
       "kind": "astronomy-redesign",
-      "outputSha256": "6e9b29c7e0fca40b65c4504b1a6b162eb1ea0ae7c357ce1b50f9b579ecad4f08"
+      "outputSha256": "f9ad6da1cc0c107566919921d3837ea4b380862391202b97ee96a792a7e75813"
     },
     {
       "path": "assets/observatory/astronomy-scene.js",
@@ -903,9 +903,9 @@
     {
       "path": "assets/observatory/writer.js",
       "source": "content/writer.mjs",
-      "sourceSha256": "3acf88c9b465b94aab06fb54930e6189ad867e815ee8e5d699e17256156eda6c",
+      "sourceSha256": "ecfc1d0880bd59af9605f704eec1ffdad1615ddc8adcc29e8b79e5151926c44f",
       "kind": "astronomy-redesign",
-      "outputSha256": "3acf88c9b465b94aab06fb54930e6189ad867e815ee8e5d699e17256156eda6c"
+      "outputSha256": "ecfc1d0880bd59af9605f704eec1ffdad1615ddc8adcc29e8b79e5151926c44f"
     },
     {
       "path": "assets/observatory/vendor/three.module.js",
@@ -957,78 +957,78 @@
     {
       "path": "index.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "ab499faa3039a912533c80039a2f6bdb4734760a67a261c23d5be8195eb96cec"
+      "outputSha256": "ce91ffffb81ba04790266b5d101c1e8bbd2a6541dbe9655703eafdd01693df21"
     },
     {
       "path": "blog.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "bddcb20704f9e341b5a1f3d03fae3605c280b73f83b4af9acfee30c994ca69fa"
+      "outputSha256": "2380a4fec01feec096e4fd4300bc4380dad434e2ec28f0a0fef93971e955318d"
     },
     {
       "path": "post.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "462e5a4cb19e832bb9e0229f3c2352c93edcceea6ddecf6b8e21453e3e1d90a4"
+      "outputSha256": "8c07186279e9b734411d0ab6826f4f9690ab1403ec6f140ce51cb446dcb8037e"
     },
     {
       "path": "projects.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "cc80713fb2d5c53c8b5ad7cb4ada6f772044edd1ccd149e30f930b1d0dc2eca4"
+      "outputSha256": "1e60f84f679ca2ab86b3ef43d150867e21f0b1ee9f6d3bce626429f58aaa9ae5"
     },
     {
       "path": "about.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "2e13cdc3daf3013cce9b8dd598e15c243ed48b9b1678cfee81986b7473750716"
+      "outputSha256": "97f5b024df671a57460b85851092e040872c008e4d9be856c69927b452a268de"
     },
     {
       "path": "contact.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "2c05288bd83b36b0b8c6e278201a4731ee662355188e29cedd3f3ed780de43d0"
+      "outputSha256": "4a5c6ebd99a9ff4571e70696bb0fda5f659181349c38b7a48b12fcfc8018f908"
     },
     {
       "path": "write.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "b17d290e8489b769876c2ee5836722a2fe495aa92d30154f2a33b55492b4330f"
+      "outputSha256": "9e7c4212a045dbc453130d2db84d3ffaf9c2f441c529cab2c6c34c1b74d3847b"
     },
     {
       "path": "doc.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "9cf837c81ff0299ad0faff8b9e51a90191680b084ab3ae048d5b569a6683074b"
+      "outputSha256": "b45d63c018b371bd45a08a693fcb5037feb1a712388613227c273dadf24dd93f"
     },
     {
       "path": "credits.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "40e7f22fd7578d186b1568edd55eb6dda87b0888e363a45a94ace232a8999f3d"
+      "outputSha256": "c8f5cd4e85faf493bda2da69ed7fffa124b4039a3614ca6229392283f43e2253"
     },
     {
       "path": "404.html",
       "source": "content/shell.html",
-      "sourceSha256": "816ea57d7083eeeaf1587a423218e1a0ff6b571407caeb2878894e3b649c7b44",
+      "sourceSha256": "2891a29fd9d02d36e6337fc076c1503168902b7d95b4a5cc8c4df034c42a2f44",
       "kind": "astronomy-shell",
-      "outputSha256": "d3d29dddbf49142f5b2d3e5df3b5b1bc0e8720a3b534e99e37f8c71a04010ce8"
+      "outputSha256": "151220a0076302536832e2e0b9cbad547ff2da80235eb03ee1e2e3e8d3e58286"
     },
     {
       "path": "assets/js/data.js",
       "source": "content/site-data.mjs",
       "kind": "site-content",
-      "outputSha256": "a1206460f433f4a2370c9a34b8318cf351cd26a41833b4a884d6bfa1c7b69b8a"
+      "outputSha256": "027e363a145004314982f6940bd625f8932295c3580b4398d50a378f4a5949de"
     },
     {
       "path": "assets/observatory/quotes.js",
@@ -1044,7 +1044,7 @@
     {
       "path": "feed.xml",
       "kind": "local-rss",
-      "outputSha256": "bcd9ae2acdeb27ead8c5e975c7dcb0942c62369682b86491cd4f277b53567ca3"
+      "outputSha256": "01339ef63afdea5a00c4bdb3c425ee4f3d3e7c0fda75b7e8fc787b965474851b"
     },
     {
       "path": "robots.txt",

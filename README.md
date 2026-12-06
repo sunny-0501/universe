@@ -89,4 +89,4 @@ npm.cmd run test:motion
 
 `src/` 包含字体、样式、脚本、文章数据、自带服务器和 package.json，可单独复制后运行 `npm.cmd start`。不需要原始镜像或外部资源。
 
-目前服务器仅绑定 127.0.0.1，保留 noindex，没有公开部署或推送仓库。来源与第三方文件说明见站内“非官方复刻 · 来源署名”和项目 DEPLOY.md。
+已配置 GitHub Pages 自动部署：推送 `main` 会运行 `npm.cmd run build` 和 `npm.cmd run check`，并发布 `src/` 到 https://sunny-0501.github.io/universe/。页面仍保留 noindex 与 robots 禁止索引设置。来源与第三方文件说明见站内“非官方复刻 · 来源署名”和项目 DEPLOY.md。

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <meta name="theme-color" content="#050814">
-  <meta name="description" content="星序，一份关于星空的私人札记。记录观星入门、月面观察、深空探索与星野摄影，把每一次抬头的好奇留下来。">
+  <meta name="description" content="星序是一座可以慢慢回来的个人博客，记录天文、随笔、项目与阅读，把正在思考和正在完成的事留下来。">
   <title>阅读札记 · 星序</title>
   <link rel="icon" href="assets/observatory/mark.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="星序 · 天文观测札记" href="feed.xml">
@@ -35,7 +35,7 @@
       </a>
       <nav class="navigation" id="navigation" aria-label="主要导航">
         <a href="index.html" data-nav="home"><small>00</small>首页</a>
-        <a href="blog.html" data-nav="blog"><small>01</small>札记</a>
+        <a href="blog.html" data-nav="blog"><small>01</small>博客</a>
         <a href="projects.html" data-nav="projects"><small>02</small>探索</a>
         <a href="about.html" data-nav="about"><small>03</small>关于</a>
         <a href="contact.html" data-nav="contact"><small>04</small>来信</a>
@@ -43,6 +43,16 @@
       </nav>
       <div class="header-tools">
         <button class="motion-button" id="motion-toggle" aria-pressed="false" aria-label="暂停动效"><svg class="motion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(-35 12 12)" stroke-opacity=".7"/></svg><span id="motion-label">星空动效</span></button>
+        <div class="appearance-control">
+          <button class="appearance-button" id="appearance-toggle" type="button" aria-controls="appearance-panel" aria-expanded="false" aria-label="打开外观设置"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 3a9 9 0 1 0 8.7 11.3c.2-.8-.5-1.5-1.3-1.5h-2.1a2.3 2.3 0 0 1-2.3-2.3V9.4A2.4 2.4 0 0 0 12.6 7H10a2 2 0 0 1-2-2v-.3A9 9 0 0 1 12 3Z"/><circle cx="7.5" cy="12" r=".8" fill="currentColor"/><circle cx="11" cy="16" r=".8" fill="currentColor"/><circle cx="16" cy="6.5" r=".8" fill="currentColor"/></svg><span>外观</span></button>
+          <div class="appearance-panel" id="appearance-panel" hidden>
+            <div class="appearance-heading"><div><span class="appearance-kicker">PERSONALIZE / 外观</span><strong>把博客调成你喜欢的颜色</strong></div><button class="appearance-close" id="appearance-close" type="button" aria-label="关闭外观设置">×</button></div>
+            <p class="appearance-note">偏好保存在当前浏览器，换页后仍会保留。</p>
+            <div class="appearance-group"><span>主题颜色</span><div class="theme-options" role="group" aria-label="主题颜色"><button class="theme-option" type="button" data-theme-preset="nebula" aria-pressed="true"><i class="theme-swatch swatch-nebula" aria-hidden="true"></i><span>星云蓝</span></button><button class="theme-option" type="button" data-theme-preset="forest" aria-pressed="false"><i class="theme-swatch swatch-forest" aria-hidden="true"></i><span>森林青</span></button><button class="theme-option" type="button" data-theme-preset="sunset" aria-pressed="false"><i class="theme-swatch swatch-sunset" aria-hidden="true"></i><span>暮光橙</span></button><button class="theme-option" type="button" data-theme-preset="lunar" aria-pressed="false"><i class="theme-swatch swatch-lunar" aria-hidden="true"></i><span>月面紫</span></button></div></div>
+            <div class="appearance-group"><span>文章浏览方式</span><div class="layout-options" role="group" aria-label="文章浏览方式"><button type="button" data-layout-mode="list" aria-pressed="true">列表阅读</button><button type="button" data-layout-mode="grid" aria-pressed="false">网格浏览</button></div></div>
+          </div>
+        </div>
+        <button class="global-search-button" id="global-search-toggle" type="button" aria-label="搜索博客"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索</span></button>
         <a class="header-write" href="write.html">写下发现<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
         <button class="menu-button" id="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="打开导航菜单"><span></span><span></span></button>
       </div>
@@ -51,6 +61,11 @@
   <main id="main"><div class="shell no-js-message"><h1>星序 · Aster</h1><p>一份关于星空的私人札记。</p><noscript><p>启用 JavaScript 后可以阅读文章与探索互动星空。</p><p><a href="feed.xml">通过 RSS 阅读文章摘要</a></p></noscript></div></main>
   <footer id="site-footer"></footer>
   <button class="back-top" id="back-top" aria-label="回到顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></button>
+  <dialog class="site-search" id="site-search" aria-labelledby="site-search-title">
+    <div class="search-dialog-head"><div><span class="search-kicker">SEARCH / 搜索</span><h2 id="site-search-title">在博客里找一篇文章</h2></div><button class="search-close" id="search-close" type="button" aria-label="关闭搜索">×</button></div>
+    <label class="global-search-field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="global-search-input" type="search" autocomplete="off" placeholder="搜索标题、摘要、类型或标签" aria-label="搜索博客内容"></label>
+    <p class="search-status" id="search-status" role="status" aria-live="polite">输入一个词，开始寻找。</p><div class="search-results" id="search-results"></div>
+  </dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
