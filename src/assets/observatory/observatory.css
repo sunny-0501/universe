@@ -837,3 +837,33 @@ button:active,.filter:active,.text-link:active { transform: scale(.97); }
   .site-search[open],.site-search::backdrop,.menu-open .navigation a { animation: none !important; }
   .primary-link::before { display: none; }
 }
+/* Screenshot refinement: lift the reading block and give world handoffs an orbital aperture. */
+@media(min-width:761px) { .home-hero .hero-intro { margin-top: -104px; } }
+.visual-world::before,.visual-world::after { content: ''; position: absolute; inset: -18% -14%; z-index: 1; pointer-events: none; opacity: 0; }
+.visual-world::before {
+  background:
+    radial-gradient(ellipse at center,transparent 44%,transparent 45%,#8ac7ed8a 45.12%,transparent 45.45%),
+    radial-gradient(ellipse at center,transparent 60%,#9d8bd500 60.15%,#9d8bd55c 60.38%,transparent 60.75%),
+    radial-gradient(ellipse at center,transparent 72%,#d8b7863d 72.14%,transparent 72.42%);
+  filter: drop-shadow(0 0 16px #8ac7ed30);
+}
+.visual-world::after {
+  background: conic-gradient(from -35deg at 50% 50%,transparent 0deg 298deg,#8ac7ed00 304deg,#8ac7edb3 316deg,#d8b78699 322deg,transparent 330deg 360deg);
+  -webkit-mask: radial-gradient(ellipse at center,transparent 41.5%,#000 43%,#000 64%,transparent 66%);
+  mask: radial-gradient(ellipse at center,transparent 41.5%,#000 43%,#000 64%,transparent 66%);
+}
+.visual-world[data-phase=travelling]::before { animation: orbital-aperture .82s var(--ease-orbit) both; will-change: transform,opacity; }
+.visual-world[data-phase=travelling]::after { animation: orbital-flare .82s cubic-bezier(.35,0,.2,1) both; will-change: transform,opacity; }
+@keyframes orbital-aperture {
+  0% { opacity: 0; transform: rotate(-20deg) scale(.62,.38); }
+  17% { opacity: .76; }
+  58% { opacity: .48; transform: rotate(3deg) scale(1.03,.72); }
+  100% { opacity: 0; transform: rotate(22deg) scale(1.42,.98); }
+}
+@keyframes orbital-flare {
+  0% { opacity: 0; transform: rotate(-28deg) scale(.66,.42); }
+  28% { opacity: .82; }
+  100% { opacity: 0; transform: rotate(332deg) scale(1.18,.82); }
+}
+.motion-paused .visual-world::before,.motion-paused .visual-world::after { opacity: 0 !important; animation: none !important; }
+@media(prefers-reduced-motion:reduce) { .visual-world::before,.visual-world::after { opacity: 0 !important; animation: none !important; } }

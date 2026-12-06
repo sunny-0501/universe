@@ -826,9 +826,9 @@
     {
       "path": "assets/observatory/observatory.css",
       "source": "content/astronomy.css",
-      "sourceSha256": "cf1deef62abef6f7d46ab35d760bede98099f10e7ff5833b9eb93dec69400418",
+      "sourceSha256": "e5a8efea1932b7b6b87902510735cd9a03e4d1a69af060b3795da946705035fe",
       "kind": "astronomy-redesign",
-      "outputSha256": "cf1deef62abef6f7d46ab35d760bede98099f10e7ff5833b9eb93dec69400418"
+      "outputSha256": "e5a8efea1932b7b6b87902510735cd9a03e4d1a69af060b3795da946705035fe"
     },
     {
       "path": "assets/observatory/site.js",
@@ -840,9 +840,9 @@
     {
       "path": "assets/observatory/astronomy-scene.js",
       "source": "content/astronomy-scene.mjs",
-      "sourceSha256": "ea77e0de7b2b33640da076b0eb9802516ba4c748ee37105048331c927665594c",
+      "sourceSha256": "b2c1a2875624dc0884abd4ac057e9a346753d94bfaf7deb3cc6de06b08138e5e",
       "kind": "astronomy-redesign",
-      "outputSha256": "ea77e0de7b2b33640da076b0eb9802516ba4c748ee37105048331c927665594c"
+      "outputSha256": "b2c1a2875624dc0884abd4ac057e9a346753d94bfaf7deb3cc6de06b08138e5e"
     },
     {
       "path": "assets/observatory/astronomy-primitives.mjs",

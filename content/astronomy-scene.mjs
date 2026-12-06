@@ -14,7 +14,7 @@ const scenes = { home: 'saturn', blog: 'moon', post: 'moon', doc: 'moon', write:
 const ids = ['saturn', 'moon', 'orbits', 'nebula', 'signals'];
 const interactive = 'a,button,input,textarea,select,summary,[role="button"],[contenteditable]:not([contenteditable="false"]),[data-copy]';
 const RING_IN = 1.13, RING_OUT = 2.09;
-const sceneScale = id => id === 'moon' ? .25 : id === 'signals' ? .25 : id === 'orbits' ? .073 : id === 'nebula' ? .071 : .2153;
+const sceneScale = id => id === 'moon' ? .25 : id === 'signals' ? .25 : id === 'orbits' ? .073 : id === 'nebula' ? .071 : .24;
 
 function randomFrom(seed) {
   return () => {
