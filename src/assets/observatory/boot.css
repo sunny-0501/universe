@@ -24,3 +24,13 @@ html.booting.boot-revealing body::before{opacity:0}
 .cosmic-boot[data-state=loading] .journey-flash{visibility:hidden}
 @media(max-width:760px){.journey-brand{top:28px;left:24px;font-size:22px}.journey-caption{left:24px;bottom:142px;max-width:calc(100% - 48px)}.journey-name{font-size:32px}.journey-note{font-size:11px;max-width:270px}.journey-overline{font-size:10px}.boot-skip{right:24px;bottom:max(55px,env(safe-area-inset-bottom));font-size:10px}.journey-progress{left:24px;right:24px;bottom:28px}}
 @media(prefers-reduced-motion:reduce){.cosmic-boot{transition:none}html.booting body::before{display:none}}
+.journey-brand { text-shadow: 0 0 28px #8ac7ed1c; }
+.journey-name { text-shadow: 0 3px 30px #8ac7ed17; }
+.journey-vignette { background: linear-gradient(180deg,#03050b66 0,transparent 18%,transparent 64%,#02040be0 100%),radial-gradient(ellipse at 55% 44%,transparent 44%,#02040a70 100%); }
+.boot-skip { transition: color .35s,border-color .35s,transform .45s cubic-bezier(.22,1,.36,1); }
+.boot-skip span { display: inline-block; transition: transform .45s cubic-bezier(.22,1,.36,1),color .35s; }
+.boot-skip:hover { transform: translateY(-2px); color: #fff; }
+.boot-skip:hover span { transform: translate(3px,-3px); color: #b8ddf4; }
+.journey-progress { height: 2px; background: #9caec12b; }
+.journey-progress i { background: linear-gradient(90deg,#718bac,#dce8f3); filter: drop-shadow(0 0 5px #8ac7ed80); }
+@media(prefers-reduced-motion:reduce) { .boot-skip,.boot-skip span { transition: none; } }

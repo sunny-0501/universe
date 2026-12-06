@@ -12,6 +12,7 @@
     return {home:['星环与远方'],blog:['观测札记',`${allPosts.length} 篇记录`],projects:['探索计划',`${SITE.projects.length} 个入口`],about:['关于星序'],contact:['星际来信'],post:['阅读札记'],doc:['观测指南'],write:['写下新的发现']}[page] || [];
   }
   const main = $('#main');
+  document.documentElement.classList.add('motion-ready');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const readStore = key => { try{return localStorage.getItem(key);}catch{return null;} };
   const saveStore = (key,value) => {try{localStorage.setItem(key,value);return true;}catch{return false;} };
@@ -30,7 +31,7 @@
     if(widest>available)title.style.fontSize=(Math.floor(base*available/widest*10)/10)+'px';
   }
   let motionPaused = readStore('xingxu-motion') === 'off' || (readStore('xingxu-motion') === null && reduced.matches);
-  let scene, animationContext, tocObserver, pageCleanup, navigationId = 0;
+  let scene, animationContext, tocObserver, revealObserver, pageCleanup, navigationId = 0;
   let currentPage = 'home', currentAddress = location.pathname+location.search, pageReady = Promise.resolve(), toastTimer, scrollQueued = false;
   const routes = { 'index.html':'home','blog.html':'blog','post.html':'post','projects.html':'projects','about.html':'about','contact.html':'contact','doc.html':'doc','write.html':'write','credits.html':'credits','404.html':'notfound' };
   const pagePath = () => location.pathname.split('/').pop() || 'index.html';
@@ -113,7 +114,9 @@
     function update(sync=true){
       const q=query.trim().toLocaleLowerCase();const found=allPosts.filter(p=>(contentType==='all'||typeForPost(p)===contentType)&&(category==='全部主题'||p.category===category)&&(tag==='全部标签'||p.tags.includes(tag))&&(!q||[p.title,p.summary,p.category,typeLabel(typeForPost(p)),...p.tags].join(' ').toLocaleLowerCase().includes(q)));
       $('#results-count').textContent=`${found.length} 篇文章 / ${contentType==='all'?'全部内容':typeLabel(contentType)}${category!=='全部主题'?' / '+category:''}${tag!=='全部标签'?' / #'+tag:''}${q?' / '+query:''}`;
+      revealObserver?.disconnect();revealObserver=null;
       $('#archive-list').innerHTML=found.length?found.map(transmission).join(''):`<div class="empty-state"><h2>No signal, yet.</h2><p>没有找到对应的文章，试试换一个类型、主题或关键词。</p><button class="text-link" id="reset-search">清除筛选 ${arrow}</button></div>`;
+      observeRevealItems(main);
       $$('.filter[data-type]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.type===contentType)));
       $$('.filter[data-category]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===category)));
       $$('.filter[data-tag]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tag===tag)));
@@ -132,7 +135,9 @@
     main.innerHTML=`<div class="shell"><header class="solar-hero"><div class="solar-intro"><div class="eyebrow intro-motion">从太阳，走向远方</div><h1 class="page-title intro-motion">探索计划</h1><p class="page-description intro-motion">让关于宇宙的好奇，<br>有一个出发的方向。</p><p class="page-caption intro-motion">穿过岩石行星与小行星带，<br>到更远的冰巨星。下一次发现，从这里开始。</p></div><div class="solar-stage" data-celestial-anchor aria-label="可拖动观察的太阳系，包含太阳和八颗行星"><div class="solar-caption"><span>太阳与八颗行星</span><small>距离与大小经视觉压缩</small></div><div class="solar-controls"><span>拖动环视 · 滚轮缩放</span><button type="button" data-scene-reset aria-label="复位太阳系视角">复位视角</button></div></div></header><section class="page-content"><div class="filters project-filter-row intro-motion" aria-label="项目分类">${groups.map(([id,name])=>`<button class="filter" data-project-filter="${id}" aria-pressed="${id==='all'}">${name}</button>`).join('')}</div><div class="project-list" id="project-list"></div></section></div>`;
     const render=group=>{
       const rows=SITE.projects.map((p,i)=>({...p,index:i})).filter(p=>group==='all'||p.tone===group);
+      revealObserver?.disconnect();revealObserver=null;
       $('#project-list').innerHTML=rows.map(p=>`<article class="project-entry reveal"><div class="project-art">${workGraphic(p.index===1?'moon':p.tone==='hw'?'optics':p.tone==='sys'?'orbits':'constellation')}</div><span class="project-no">${esc(p.year)}</span><span class="project-status"><i class="status-dot" aria-hidden="true"></i>${esc(p.status)}</span><h2>${esc(p.name)}</h2><p>${esc(p.desc)}</p>${tags(p.tags)}${p.link?`<a class="text-link" href="${esc(p.link)}"><span>开始探索</span>${arrow}</a>`:`<span class="mono muted">等待下一个晴夜</span>`}</article>`).join('');
+      observeRevealItems($('#project-list'));
     };
     render('all');$$('[data-project-filter]').forEach(b=>b.addEventListener('click',()=>{$$('[data-project-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render(b.dataset.projectFilter);if(!motionPaused)gsap.from('#project-list .project-entry',{opacity:0,y:12,duration:.45,stagger:.04});}));
   }
@@ -177,11 +182,20 @@
   }
   function setDescription(text){$('meta[name="description"]')?.setAttribute('content',text);}
   let bootWaiting=false;
+  function observeRevealItems(root=main){
+    const nodes=$$('.reveal:not(.is-visible):not(.is-pending)',root);if(!nodes.length)return;
+    if(motionPaused||reduced.matches||!('IntersectionObserver' in window)){nodes.forEach(node=>node.classList.add('is-visible'));return;}
+    if(!revealObserver)revealObserver=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(!entry.isIntersecting)return;const siblings=entry.target.parentElement?.querySelectorAll(':scope > .reveal');const index=siblings?[...siblings].indexOf(entry.target):0;entry.target.style.setProperty('--reveal-delay',`${Math.min(Math.max(index,0),5)*48}ms`);entry.target.classList.remove('is-pending');entry.target.classList.add('is-visible');revealObserver?.unobserve(entry.target);});
+    },{threshold:.12,rootMargin:'0px 0px -7% 0px'});
+    nodes.forEach(node=>{node.classList.add('is-pending');revealObserver.observe(node);});
+  }
   function animatePage(){
-    if(motionPaused)return;
+    if(motionPaused||reduced.matches)return;
     const boot=window.asterBoot;
     if(boot&&!boot.done){if(!bootWaiting){bootWaiting=true;boot.revealed.then(()=>{bootWaiting=false;animationContext?.revert();animationContext=null;animatePage();});}return;}
     animationContext=gsap.context(()=>{
+      const intros=$$('.intro-motion',main);if(intros.length)gsap.from(intros,{y:14,opacity:0,duration:.78,stagger:.07,ease:'power3.out',clearProps:'transform,opacity'});
       if(currentPage==='home')gsap.from('.hero-title',{y:6,opacity:0,duration:.24,delay:.12,ease:'power2.out',clearProps:'transform,opacity'});
       const group=$('.article-body',main);
       if(currentPage==='post'&&group)gsap.from(group,{y:5,opacity:.85,duration:.19,ease:'power2.out',clearProps:'transform,opacity'});
@@ -194,7 +208,7 @@
     window.dispatchEvent(new CustomEvent('xingxu-motion-change',{detail:{paused:motionPaused}}));
     animationContext?.revert();animationContext=null;
     gsap.set('.reveal',{clearProps:'transform,opacity'});
-    if(!motionPaused)animatePage();
+    if(!motionPaused&&!reduced.matches)animatePage();
   }
   function setMenu(open){
     document.documentElement.classList.toggle('menu-open',open);
@@ -212,13 +226,14 @@
     if(focus){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}
   }
   function render({focus=false,scrollTop=true,restoreY}={}){
-    const id=++navigationId;animationContext?.revert();animationContext=null;tocObserver?.disconnect();pageCleanup?.();pageCleanup=null;
+    const id=++navigationId;revealObserver?.disconnect();revealObserver=null;animationContext?.revert();animationContext=null;tocObserver?.disconnect();pageCleanup?.();pageCleanup=null;
     currentPage=route();currentAddress=location.pathname+location.search;document.body.dataset.page=currentPage;
     $$('[data-nav]').forEach(a=>{const active=a.dataset.nav===currentPage||(currentPage==='post'||currentPage==='doc')&&a.dataset.nav==='blog';a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
     const titles={home:'sunny · personal blog',blog:'博客 · sunny',projects:'项目 · sunny',about:'关于 sunny',contact:'来信 · sunny',write:'写作室 · sunny',credits:'来源与致谢 · sunny',notfound:'页面未找到 · sunny'};
     document.title=titles[currentPage]||'sunny · personal blog';setDescription(SITE.profile.intro);
     let pending;
     if(currentPage==='home')renderHome();else if(currentPage==='blog')renderBlog();else if(currentPage==='projects')renderProjects();else if(currentPage==='about')renderAbout();else if(currentPage==='contact')renderContact();else if(currentPage==='post')renderPost();else if(currentPage==='doc')pending=renderDocument(id);else if(currentPage==='write')pending=renderWriter(id);else if(currentPage==='credits')renderCredits();else renderNotFound();
+    observeRevealItems();
     if(currentPage==='home'){fitHeadline();document.fonts?.ready.then(fitHeadline);}closeMenu();if(scrollTop)window.scrollTo({top:0,behavior:'instant'});scene?.setPage(scenePage(currentPage));scene?.setHud?.(hudLinesFor(currentPage));animatePage();onScroll();
     main.setAttribute('tabindex','-1');if(focus)main.focus({preventScroll:true});
     if(!pending&&Number.isFinite(restoreY))window.scrollTo({top:restoreY,behavior:'instant'});

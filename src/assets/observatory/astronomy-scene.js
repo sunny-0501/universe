@@ -767,7 +767,7 @@ export async function createObservatory(host, { paused = false } = {}) {
   listen(window, 'resize', resize, { passive: true }); listen(window, 'scroll', layoutChanged, { passive: true });
   listen(window, 'pointermove', pointerMoved, { passive: false }); listen(window, 'pointerdown', pointerPressed, { passive: false });
   listen(window, 'pointerup', releasePointer, { passive: true }); listen(window, 'pointercancel', releasePointer, { passive: true });
-  listen(window, 'lostpointercapture', releasePointer, { passive: true });
+  listen(window, 'lostpointercapture', event => { if (event.buttons === 0) releasePointer(event); }, { passive: true });
   listen(document, 'selectstart', preventDragSelection, true); listen(document, 'dragstart', preventDragSelection, true);
   listen(window, 'blur', pointerLeft); listen(window, 'wheel', wheel, { passive: false });
   listen(document.documentElement, 'pointerleave', pointerLeft, { passive: true }); listen(document, 'visibilitychange', visibilityChanged);

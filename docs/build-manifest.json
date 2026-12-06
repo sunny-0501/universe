@@ -826,23 +826,23 @@
     {
       "path": "assets/observatory/observatory.css",
       "source": "content/astronomy.css",
-      "sourceSha256": "a5863e5b884d19d886423514be612fc824c9ecc89320dfc32487397cf0a15a6e",
+      "sourceSha256": "cf1deef62abef6f7d46ab35d760bede98099f10e7ff5833b9eb93dec69400418",
       "kind": "astronomy-redesign",
-      "outputSha256": "a5863e5b884d19d886423514be612fc824c9ecc89320dfc32487397cf0a15a6e"
+      "outputSha256": "cf1deef62abef6f7d46ab35d760bede98099f10e7ff5833b9eb93dec69400418"
     },
     {
       "path": "assets/observatory/site.js",
       "source": "content/site-app.js",
-      "sourceSha256": "ef9c0c07c8dd921e87a76135d709a7c1f36d82f249ef73caffb32ecfca472afc",
+      "sourceSha256": "00d23ac29da1ef680d69ea7af751a968e1f3b1e150b97b9b3a46d7fa1693af87",
       "kind": "astronomy-redesign",
-      "outputSha256": "ef9c0c07c8dd921e87a76135d709a7c1f36d82f249ef73caffb32ecfca472afc"
+      "outputSha256": "00d23ac29da1ef680d69ea7af751a968e1f3b1e150b97b9b3a46d7fa1693af87"
     },
     {
       "path": "assets/observatory/astronomy-scene.js",
       "source": "content/astronomy-scene.mjs",
-      "sourceSha256": "9b3e8d3a6d51e7ce52176ba8be68ec8ad788d9330b868ebe802602cbe179c234",
+      "sourceSha256": "ea77e0de7b2b33640da076b0eb9802516ba4c748ee37105048331c927665594c",
       "kind": "astronomy-redesign",
-      "outputSha256": "9b3e8d3a6d51e7ce52176ba8be68ec8ad788d9330b868ebe802602cbe179c234"
+      "outputSha256": "ea77e0de7b2b33640da076b0eb9802516ba4c748ee37105048331c927665594c"
     },
     {
       "path": "assets/observatory/astronomy-primitives.mjs",
@@ -896,9 +896,9 @@
     {
       "path": "assets/observatory/boot.css",
       "source": "content/astronomy-boot.css",
-      "sourceSha256": "c7d73295a197665ce4b2a5fb133eccb40830ea928c0ed07144fdd2445ad43cf0",
+      "sourceSha256": "bf198e3fb039e8cd947cbe3236337caf234092d9daf31125b4bc438335779486",
       "kind": "astronomy-redesign",
-      "outputSha256": "c7d73295a197665ce4b2a5fb133eccb40830ea928c0ed07144fdd2445ad43cf0"
+      "outputSha256": "bf198e3fb039e8cd947cbe3236337caf234092d9daf31125b4bc438335779486"
     },
     {
       "path": "assets/observatory/writer.js",
