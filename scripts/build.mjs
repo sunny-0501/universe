@@ -19,7 +19,7 @@ async function write(relative,data,origin={}){
 // whether the redesigned application uses a particular original file.
 for(const [url,entry] of Object.entries(ledger.files)){
   if(!entry.path)throw new Error('Missing evidence '+url);
-  if(sha(await readFile(path.join(mirror,entry.path)))!==entry.sha256)throw new Error('Changed evidence '+entry.path);
+  if(sha(await readFile(path.join(mirror,entry.path.replaceAll('\\', '/'))))!==entry.sha256)throw new Error('Changed evidence '+entry.path);
 }
 const contentFiles={
   'content/astronomy.css':'assets/observatory/observatory.css',
@@ -43,7 +43,7 @@ const shell=await readFile(path.join(root,'content/shell.html'),'utf8');
 for(const [url,entry]of Object.entries(ledger.files)){
   const pathname=new URL(url).pathname;
   if(!pathname.startsWith('/assets/observatory/fonts/')&&!['/assets/observatory/fonts.css','/assets/observatory/vendor/gsap.min.js','/assets/observatory/vendor/purify.min.js','/assets/observatory/vendor/marked.js'].includes(pathname))continue;
-  await write(pathname.slice(1),await readFile(path.join(mirror,entry.path)),{source:url,sourceSha256:entry.sha256,kind:'preserved-font-or-vendor'});
+  await write(pathname.slice(1),await readFile(path.join(mirror,entry.path.replaceAll('\\', '/'))),{source:url,sourceSha256:entry.sha256,kind:'preserved-font-or-vendor'});
 }
 for(const {source,target,bytes}of sources)await write(target,bytes,{source,sourceSha256:sha(bytes),kind:'astronomy-redesign'});
 const assetManifest=JSON.parse(await readFile(path.join(root,'docs/celestial-assets.json'),'utf8'));

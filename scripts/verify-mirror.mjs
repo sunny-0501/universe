@@ -206,7 +206,7 @@ const failedRows = entries.filter(([, f]) => f && !f.path);
 // it is exempt from the recomputed-mapping checks — not from the byte checks.
 const isTemplate = ([, f]) => f.path === "404.html";
 
-const norm = (p) => String(p).split(path.sep).join("/");
+const norm = (p) => String(p).replaceAll('\\', '/');
 
 // rel path -> what the ORIGIN said this file is. The declared content-type is
 // the oracle for both the authenticity gate and the "is this text?" question;
@@ -321,7 +321,7 @@ if (!SKIP.has("ledger")) {
   const absent = [];
   for (const [url, f] of saved) {
     const rel = norm(f.path);
-    const abs = path.join(ROOT, f.path);
+    const abs = path.join(ROOT, norm(f.path));
     let st;
     try {
       st = await stat(abs);
