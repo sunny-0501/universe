@@ -6,27 +6,46 @@ import { buildGalaxy, buildEarth } from './cosmic-bodies.mjs';
 import { buildSolarSystem } from './solar-system.mjs';
 import { buildWarpTunnel } from './cosmic-warp.mjs';
 
-const DURATION = 12.4;
+const DURATION = 9.2;
 const TAU = Math.PI * 2;
 const ARM = [48, 0, 28];
 const SOLAR_SCALE = 2.6;
-const HANDOFF = 9.2;
+const HANDOFF = 6.96;
+const WARP_START = 1.8;
+const WARP_ACCELERATED = 2.24;
+const WARP_DECELERATE = 2.54;
+const WARP_END = 3.05;
+const SOLAR_DEPARTURE = 4.45;
 const clamp = (value, low = 0, high = 1) => Math.max(low, Math.min(high, value));
 const smooth = (start, end, value) => {
   const u = clamp((value - start) / (end - start));
   return u * u * u * (u * (u * 6 - 15) + 10);
 };
 const PHASES = [
-  { phase: 'galaxy', end: 2.65, title: '从银河，出发', subtitle: '沿着旋臂，向熟悉的星光前行。' },
-  { phase: 'warp-solar', end: 4.9, title: '穿越星海', subtitle: '让远方的光，渐渐靠近。' },
-  { phase: 'solar', end: 6.15, title: '抵达，太阳系', subtitle: '一颗恒星，八颗行星。' },
-  { phase: 'approach-earth', end: 9.5, title: '走近，蔚蓝', subtitle: '沿着行星的轨道，缓缓走近。' },
-  { phase: 'earth', end: 11.25, title: '地球，我们的归处', subtitle: '所有遥远的出发，都在这里有了回响。' },
-  { phase: 'arrival', end: DURATION, title: '让好奇，继续远行', subtitle: '从这里，开始你的星空之旅。' }
+  { phase: 'galaxy', end: WARP_START, title: '从银河，出发', subtitle: '沿着旋臂，向熟悉的星光前行。' },
+  { phase: 'warp-solar', end: WARP_END, title: '穿越星海', subtitle: '让远方的光，渐渐靠近。' },
+  { phase: 'solar', end: SOLAR_DEPARTURE, title: '抵达，太阳系', subtitle: '一颗恒星，八颗行星。' },
+  { phase: 'approach-earth', end: 7.18, title: '走近，蔚蓝', subtitle: '沿着行星的轨道，缓缓走近。' },
+  { phase: 'earth', end: 8.7, title: '地球，我们的归处', subtitle: '所有遥远的出发，都在这里有了回响。' },
+  { phase: 'arrival', end: DURATION, title: '地球，我们的归处', subtitle: '所有遥远的出发，都在这里有了回响。' }
 ];
-const arrivalFlash = (time, center) => smooth(center - .14, center, time) * (1 - smooth(center, center + .30, time));
-const warpEnvelope = (time, start, peak, end) => smooth(start, peak, time) * (1 - smooth(end, end + .28, time));
-const warpDistance = (time, start) => { const t = Math.max(0, time - start); return 34 * t + 175 * t ** 3; };
+const warpEnvelope = time => smooth(WARP_START, WARP_ACCELERATED, time) * (1 - smooth(WARP_DECELERATE, WARP_END, time));
+// A cubic smoothstep speed ramp and its integral keep travel deterministic on seeks.
+const speedRamp = u => u * u * (3 - 2 * u);
+const rampDistance = u => u ** 3 * (1 - u / 2);
+function sampleWarp(time) {
+  const elapsed = clamp(time, WARP_START, WARP_END) - WARP_START;
+  const acceleration = WARP_ACCELERATED - WARP_START;
+  const cruise = WARP_DECELERATE - WARP_ACCELERATED;
+  const braking = WARP_END - WARP_DECELERATE;
+  const rise = clamp(elapsed / acceleration);
+  const coast = clamp(elapsed - acceleration, 0, cruise);
+  const fall = clamp((elapsed - acceleration - cruise) / braking);
+  return {
+    speed: 620 * speedRamp(rise) * (1 - speedRamp(fall)),
+    distance: 620 * (acceleration * rampDistance(rise) + coast + braking * (fall - rampDistance(fall)))
+  };
+}
 
 function randomFrom(seed) {
   let value = seed >>> 0;
@@ -109,7 +128,7 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
   const state = {
     time: 0, phase: 'galaxy', progress: 0, disposed: false, warmed: false, warmupMs: 0,
     galaxyOpacity: 1, solarOpacity: 0, earthOpacity: 0, flightOpacity: 0,
-    warpPower: 0, warpDistance: 0, warpSpeed: 0, flash: 0
+    orbitOpacity: 1, warpPower: 0, warpDistance: 0, warpSpeed: 0, flash: 0
   };
   let renderer = null, scene = null, ready = false, loadTimer = null;
   let camera = null, galaxy = null, earth = null, sky = null, flight = null;
@@ -284,6 +303,10 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
         for (const material of list) { ownMaterial(material); solarMaterials.add(material); }
       }
     });
+    const orbitMaterials = new Set(model.parts.filter(entry => entry.kind === 'orbit').map(entry => entry.node.material));
+    // Ease the luminous solar disk out before it crosses the caption-safe area.
+    const solarEmitter = model.solar.sun.parent.children;
+    const emitterMaterials = new Set(solarEmitter.map(node => node.material));
     const earthMaterials = new Set();
     earthAxial.traverse(node => {
       for (const material of node.material ? (Array.isArray(node.material) ? node.material : [node.material]) : []) earthMaterials.add(material);
@@ -378,30 +401,30 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
       const armPoint = (x, y, z, fit = 1) => [ARM[0] + x * fit, ARM[1] + y * fit, ARM[2] + z * fit];
       const earthPoint = (x, y, z, fit = 1) => [earthReference.x + x * fit, earthReference.y + y * fit, earthReference.z + z * fit];
       sampleCamera = flightSpline([
-        [0, [18, 145 * wideFit, 245 * wideFit]],
-        [1.5, [21, 140 * wideFit, 238 * wideFit]],
-        [2.65, [25, 130 * wideFit, 215 * wideFit]],
-        [3.12, [28, 115 * wideFit, 190 * wideFit]],
-        [4.6, armPoint(1, 22, 44, solarFit)],
-        [5.25, armPoint(2, 20.5, 42, solarFit)],
-        [6.15, armPoint(2.5, 19.7, 40.8, solarFit)],
-        [7.25, earthPoint(.8, 6.8, 16.8, nearFit)],
-        [8.05, earthPoint(.34, 2.6, 6.6, nearFit)],
-        [8.65, earthPoint(.20, 1.0, 2.7, nearFit)],
-        [9.2, earthPoint(.14, .36, 1.45, nearFit)],
-        [9.65, earthPoint(.11, .19, 1.08, nearFit)],
-        [10.6, earthPoint(.09, .13, .98, nearFit)],
-        [11.4, earthPoint(.08, .12, .96, nearFit)],
+        [0, [12, 145 * wideFit, 245 * wideFit]],
+        [1.05, [26, 140 * wideFit, 237 * wideFit]],
+        [1.8, [35, 130 * wideFit, 215 * wideFit]],
+        [2.08, [37, 115 * wideFit, 190 * wideFit]],
+        [2.88, armPoint(1, 22, 44, solarFit)],
+        [3.38, armPoint(2, 20.5, 42, solarFit)],
+        [4.45, armPoint(2.5, 19.7, 40.8, solarFit)],
+        [5.33, earthPoint(.8, 6.8, 16.8, nearFit)],
+        [5.95, earthPoint(.34, 2.6, 6.6, nearFit)],
+        [6.45, earthPoint(.20, 1.0, 2.7, nearFit)],
+        [HANDOFF, earthPoint(.14, .36, 1.45, nearFit)],
+        [7.35, earthPoint(.11, .19, 1.08, nearFit)],
+        [8.1, earthPoint(.09, .13, .98, nearFit)],
+        [8.55, earthPoint(.08, .12, .96, nearFit)],
         [DURATION, earthPoint(.08, .12, .96, nearFit)]
       ]);
       sampleTarget = flightSpline([
-        [0, [0, 0, 0]], [1.5, [12, 0, 7]], [2.65, ARM],
-        [4.6, ARM], [5.25, ARM], [6.15, ARM],
-        [7.25, earthPoint(0, 0, 0)], [8.05, earthPoint(0, 0, 0)],
-        [9.2, earthPoint(0, 0, 0)], [9.65, earthPoint(-.02 * rightSpace, 0, 0)],
-        [10.6, earthPoint(-.08 * rightSpace, .01, 0)],
-        [11.4, earthPoint(-.13 * rightSpace, .015, 0)],
-        [DURATION, earthPoint(-.13 * rightSpace, .015, 0)]
+        [0, [0, 0, 0]], [1.05, [12, 0, 7]], [1.8, ARM],
+        [2.88, ARM], [3.38, ARM], [4.45, ARM],
+        [5.33, earthPoint(0, 0, 0)], [5.95, earthPoint(-.09 * rightSpace, -.04, 0)],
+        [HANDOFF, earthPoint(0, 0, 0)], [7.35, earthPoint(-.02 * rightSpace, 0, 0)],
+        [8.1, earthPoint(-.08 * rightSpace, .01, 0)],
+        [8.55, earthPoint(-.28 * rightSpace, .015, 0)],
+        [DURATION, earthPoint(-.28 * rightSpace, .015, 0)]
       ]);
       camera.fov = aspect < .8 ? 54 : 48;
       camera.aspect = aspect;
@@ -429,24 +452,30 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
       const time = Number.isNaN(input) ? 0 : clamp(input, 0, DURATION);
       state.time = time;
       state.progress = time / DURATION;
-      const settling = smooth(10.1, 11.4, time);
-      const motionTime = time * (1 - settling) + 11.05 * settling;
+      const settling = smooth(7.65, 8.6, time);
+      const motionTime = 11.05 * (time / 8.6 * (1 - settling) + settling);
       updateMotions(motionTime);
-      state.warpPower = warpEnvelope(time, 2.65, 3.55, 4.58);
-      const warpAge = clamp(time - 2.65, 0, 2.21);
-      state.warpDistance = warpDistance(Math.min(time, 4.86), 2.65);
-      state.warpSpeed = state.warpPower > 0 ? 34 + 525 * warpAge ** 2 : 0;
-      state.flash = arrivalFlash(time, 4.62) * .94;
-      state.galaxyOpacity = 1 - smooth(3.05, 4.12, time);
-      state.solarOpacity = smooth(4.56, 4.87, time) * (1 - smooth(9.55, 10.4, time));
-      state.earthOpacity = smooth(8.85, 9.55, time);
+      state.warpPower = warpEnvelope(time);
+      const warpMotion = sampleWarp(time);
+      state.warpDistance = warpMotion.distance;
+      state.warpSpeed = warpMotion.speed;
+      state.flash = .09 * smooth(2.83, 2.98, time) * (1 - smooth(2.98, 3.18, time));
+      state.galaxyOpacity = 1 - smooth(2.02, 2.75, time);
+      state.solarOpacity = smooth(2.82, 3.13, time) * (1 - smooth(7.22, 7.9, time));
+      state.earthOpacity = smooth(6.66, 7.22, time);
       state.flightOpacity = state.warpPower;
       galaxyRoot.visible = state.galaxyOpacity > .0001;
       if (galaxyRoot.visible) galaxy.update(time, state.galaxyOpacity, size.pixelRatio, 1);
 
       model.updateSolar(motionTime, 1, size.pixelRatio, size.width);
+      state.orbitOpacity = 1 - .67 * smooth(SOLAR_DEPARTURE, 5.82, time);
+      const emitterOpacity = 1 - smooth(4.7, 5.72, time);
+      for (const node of solarEmitter) node.visible = emitterOpacity > .001;
       for (const material of solarMaterials) {
-        const opacity = earthMaterials.has(material) ? 1 - state.earthOpacity : state.solarOpacity;
+        let opacity = state.solarOpacity;
+        if (earthMaterials.has(material)) opacity = 1 - state.earthOpacity;
+        else if (orbitMaterials.has(material)) opacity *= state.orbitOpacity;
+        else if (emitterMaterials.has(material)) opacity *= emitterOpacity;
         if (material.uniforms?.uOpacity) {
           material.uniforms.uOpacity.value *= opacity;
           material.opacity = opacity;
@@ -454,9 +483,9 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
       }
       solarRoot.visible = state.solarOpacity > .0001;
       earthAxial.visible = state.earthOpacity < 1;
-      model.sunLight.intensity = model.sunIntensity * SOLAR_SCALE * SOLAR_SCALE * (1 - smooth(8.5, 9.65, time) * .96);
+      model.sunLight.intensity = model.sunIntensity * SOLAR_SCALE * SOLAR_SCALE * (1 - smooth(6.4, 7.4, time) * .96);
       model.sunLight.visible = state.solarOpacity > .0001;
-      earthKey.intensity = smooth(8.7, 9.55, time) * 2.8;
+      earthKey.intensity = smooth(6.51, 7.22, time) * 2.8;
 
       earthRoot.visible = state.earthOpacity > 0;
       if (earthRoot.visible) {
@@ -476,7 +505,7 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
           inverseRoot.copy(earthRoot.quaternion).invert();
           earth.clouds.quaternion.copy(inverseRoot).multiply(globeQuaternion).multiply(meridianCorrection);
         }
-        const moonAlpha = smooth(9.55, 10.3, time);
+        const moonAlpha = smooth(7.22, 7.78, time);
         earth.moon.visible = moonAlpha > .001;
         earth.moon.material.opacity *= moonAlpha;
         earth.moon.material.depthWrite = moonAlpha >= .999;
@@ -484,11 +513,11 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
 
       sampleCamera(time, camera.position);
       sampleTarget(time, target);
-      followOffset.copy(earthPosition).sub(earthReference).multiplyScalar(smooth(6.15, 7.25, time));
+      followOffset.copy(earthPosition).sub(earthReference).multiplyScalar(smooth(SOLAR_DEPARTURE, 5.33, time));
       camera.position.add(followOffset);
       target.add(followOffset);
-      const near = .002 + .198 * (1 - smooth(7.25, 9.1, time));
-      const fov = (size.width / size.height < .8 ? 54 : 48) + state.warpPower * 18;
+      const near = .002 + .198 * (1 - smooth(5.33, 6.89, time));
+      const fov = (size.width / size.height < .8 ? 54 : 48) + state.warpPower * 9;
       if (Math.abs(camera.near - near) > .00001 || Math.abs(camera.fov - fov) > .001) { camera.near = near; camera.fov = fov; camera.updateProjectionMatrix(); }
       camera.lookAt(target);
       camera.updateMatrixWorld(true);
@@ -496,7 +525,7 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
       flightRoot.quaternion.copy(camera.quaternion);
       warp.update(time, state.warpPower, size.pixelRatio, state.warpDistance, state.warpPower);
       sky.material.uniforms.uDpr.value = size.pixelRatio;
-      sky.material.uniforms.uOpacity.value = .72 - smooth(10, 13, time) * .25;
+      sky.material.uniforms.uOpacity.value = .72 - smooth(7.65, DURATION, time) * .25;
       renderer.render(scene, camera);
 
       let phaseIndex = 0;
@@ -517,7 +546,7 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
           backgroundStars: skyCount, flightStars: flightCount, trails: trailCount, planets: 8
         },
         earth: { position: earthPosition.toArray(), radius: earthRadius, handoff: state.time >= HANDOFF, handoffTime: HANDOFF },
-        opacity: { galaxy: state.galaxyOpacity, solar: state.solarOpacity, earth: state.earthOpacity, flight: state.flightOpacity },
+        opacity: { galaxy: state.galaxyOpacity, solar: state.solarOpacity, earth: state.earthOpacity, orbits: state.orbitOpacity, flight: state.flightOpacity },
         warp: { power: state.warpPower, distance: state.warpDistance, speed: state.warpSpeed, flash: state.flash },
         warmed: state.warmed, warmupMs: state.warmupMs,
         size: { ...size },
@@ -535,7 +564,7 @@ export async function createCosmicJourney(canvas, { onPhase = () => {} } = {}) {
     galaxy.update(0, 1, size.pixelRatio, 1); model.updateSolar(0, 1, size.pixelRatio, size.width); earth.update(0, 1, size.pixelRatio);
     warp.update(0, 1, size.pixelRatio, 0, 1);
     if (typeof renderer.compileAsync === 'function') await renderer.compileAsync(scene, camera);
-    for (const sample of [0, 5.7, 9.8, 3.9, 8.7, 0]) {
+    for (const sample of [0, 3.7, 7.85, 2.37, 6.45, 0]) {
       render(sample);
       await new Promise(resolve => typeof requestAnimationFrame === 'function' ? requestAnimationFrame(() => resolve()) : setTimeout(resolve, 0));
     }

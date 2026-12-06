@@ -1,16 +1,15 @@
-/* Project-owned cosmic journey coordinator. The visible voyage is rendered in 3D.
- * The page prepares behind the camera; scene readiness and cinematic completion
- * meet at handoff. No fragmented logos, image slices or forced motion. */
+/* The voyage owns its overlay and focus. The homepage prepares in parallel
+ * and can reveal its decorative fallback while its renderer is still loading. */
 (() => {
   'use strict';
   const root=document.documentElement,params=new URLSearchParams(location.search);
-  let endedResolve,revealedResolve,journey=null,overlay=null,raf=0,last=0,time=0,duration=12.4;
+  let endedResolve,revealedResolve,journey=null,overlay=null,raf=0,last=0,time=0,duration=9.2;
   let captionName=null,captionNote=null,lastPhase='';
-  let ended=false,done=false,sceneReady=false,closing=false,timer=0,failTimer=0,frozen=false;
+  let ended=false,done=false,closing=false,timer=0,failTimer=0,frozen=false;
   const cleanups=[],inertStates=[],previous=document.activeElement;
   const api={
     ended:new Promise(resolve=>endedResolve=resolve),revealed:new Promise(resolve=>revealedResolve=resolve),
-    get done(){return done;},handoff(){sceneReady=true;if(ended)reveal();},skip(){finish(true);},
+    get done(){return done;},skip(){finish(true);},
     getState(){return {time,phase:overlay?.dataset.phase||'complete',ready:Boolean(journey),ended,done,frozen,journey:journey?.getState()||null};}
   };
   window.asterBoot=api;
@@ -30,13 +29,14 @@
     if(done||closing||!ended)return;closing=true;clearTimeout(failTimer);
     if(!overlay){release();return;}
     root.classList.add('boot-revealing');overlay.dataset.state='revealing';overlay.classList.add('is-revealing');
-    timer=setTimeout(release,850);
+    timer=setTimeout(release,420);
   }
   function finish(skipped=false){
     if(done||ended)return;ended=true;stop();clearTimeout(failTimer);endedResolve();
+    const playing=overlay?.dataset.state==='playing';
     if(overlay){overlay.dataset.state='arrived';overlay.dataset.skipped=String(skipped);}
-    if(skipped)disposeJourney();
-    if(sceneReady)reveal();else failTimer=setTimeout(reveal,2500);
+    if(skipped&&(!journey||reduced.matches||!playing))release();
+    else reveal();
   }
   function updatePhase(value){
     if(!overlay)return;
@@ -79,9 +79,9 @@
   listen(reduced,'change',event=>{if(event.matches)finish(true);});
   listen(document,'visibilitychange',()=>{
     stop();clearTimeout(failTimer);
-    if(!document.hidden&&!done){
-      if(ended){if(!closing)failTimer=setTimeout(reveal,2500);}
-      else if(!frozen){failTimer=setTimeout(()=>finish(true),30000);if(journey)raf=requestAnimationFrame(tick);}
+    if(!document.hidden&&!done&&!ended&&!frozen){
+      failTimer=setTimeout(()=>finish(true),30000);
+      if(journey)raf=requestAnimationFrame(tick);
     }
   });
   listen(window,'resize',()=>{journey?.resize();if(journey&&!done)frame();},{passive:true});

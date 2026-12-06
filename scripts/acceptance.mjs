@@ -8,7 +8,8 @@ import {chromeSentinel,assertOwnBrowser} from './lib/ports.mjs';
 import {connectCdp} from './lib/cdp.mjs';
 import SITE from '../content/site-data.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const evidence=path.join(root,'docs/compare');await mkdir(evidence,{recursive:true});
+const evidence=process.env.TEST_EVIDENCE_DIR||path.join(root,'docs/compare');await mkdir(evidence,{recursive:true});
+const reportPath=process.env.TEST_EVIDENCE_DIR?path.join(evidence,'acceptance.json'):path.join(root,'docs/acceptance-report.json');
 const scratch=process.env.PI_SCRATCH_DIR||path.join(root,'Temp');await mkdir(scratch,{recursive:true});
 const downloads=path.join(scratch,'astronomy-downloads-'+Date.now());await mkdir(downloads,{recursive:true});
 process.env.TEMP=scratch;process.env.TMP=scratch;
@@ -54,7 +55,9 @@ try{
       assert.equal(state.renderer,'webgl',route+' should use real WebGL in the default browser');assert.equal(state.scene,sceneFor[state.page],route+' incorrect astronomy scene');
       const corner=await evaluate("(()=>{const el=document.querySelector('[data-celestial-anchor]');if(!el)return null;const r=el.getBoundingClientRect(),parent=el.parentElement.getBoundingClientRect(),h=document.querySelector('h1').getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height,right:r.right,bottom:r.bottom,parentWidth:parent.width,parentRight:parent.right,profile:el.matches('.page-orbit-slot')?'compact':'world',heading:{x:h.x,y:h.y,right:h.right,bottom:h.bottom}}})()");
       if(corner){
-        assert.ok(corner.width<=viewport.width*.5&&corner.x+corner.width/2>viewport.width*.6&&corner.y>=80&&corner.y<180,route+' celestial stage must stay on the right and fit the viewport '+JSON.stringify(corner));
+        if(viewport.mobile&&state.scene==='orbits'){
+          assert.ok(corner.x>=0&&corner.width>=viewport.width*.8&&corner.y>=80,route+' solar stage should use the centered mobile layout');
+        }else assert.ok(corner.width<=viewport.width*.5&&corner.x+corner.width/2>viewport.width*.6&&corner.y>=80&&corner.y<180,route+' celestial stage must stay on the right and fit the viewport '+JSON.stringify(corner));
         assert.ok(corner.right<=viewport.width+1,route+' celestial stage exceeds viewport');
         assert.ok(corner.bottom<=corner.heading.y||corner.x>=corner.heading.right-1,route+' celestial stage overlaps heading '+JSON.stringify(corner));
         if(viewport.width>1100&&corner.profile==='world')assert.ok(Math.abs(corner.width-corner.parentWidth*.54)<1&&corner.width>viewport.width*.47,route+' world must match the wide Saturn reference');
@@ -63,8 +66,8 @@ try{
           assert.ok(Math.abs(corner.width-expectedWidth)<.1&&Math.abs(corner.height-(viewport.width<=760?160:viewport.width<=1100?270:310))<.1&&Math.abs(corner.y-(viewport.width<=760?90:130))<.1&&Math.abs(corner.right-corner.parentRight)<.1,route+' Moon size and position must remain unchanged '+JSON.stringify(corner));
         }
       }
-      if(route==='/blog.html')assert.equal(await evaluate("document.querySelectorAll('#archive-list .transmission').length"),6);
-      if(route==='/projects.html')assert.equal(await evaluate("document.querySelectorAll('.project-entry').length"),6);
+      if(route==='/blog.html')assert.equal(await evaluate("document.querySelectorAll('#archive-list .transmission').length"),SITE.posts.length);
+      if(route==='/projects.html')assert.equal(await evaluate("document.querySelectorAll('.project-entry').length"),SITE.projects.length);
       if(route.startsWith('/post.html?slug=')&&!route.includes('missing'))assert.ok(state.headings>=2);
       routeResults.push({viewport:viewport.name,route,...state,celestial:corner});
       if((['desktop','mobile'].includes(viewport.name)&&['/','/blog.html','/projects.html','/about.html','/contact.html','/write.html','/post.html?slug=read-the-night-sky'].includes(route))||route==='/' )await screenshot(viewport.name+'-'+(route==='/'?'home':route.includes('post')?'article':route.slice(1,-5)));
@@ -84,7 +87,7 @@ try{
   check(await evaluate("document.querySelectorAll('#archive-list .transmission').length===1 && new URL(location.href).searchParams.get('cat')==='月面观察'"),'category filtering syncs to URL');
   await fill('#archive-search','不存在的信号XYZ');
   check(await evaluate("document.querySelectorAll('#archive-list .transmission').length===0 && !!document.querySelector('#reset-search')"),'search empty state is actionable');
-  await click('#reset-search');check(await evaluate("document.querySelectorAll('#archive-list .transmission').length===6 && !location.search"),'reset restores all notes and clean URL');
+  await click('#reset-search');check(await evaluate(`document.querySelectorAll('#archive-list .transmission').length===${SITE.posts.length} && !location.search`),'reset restores all notes and clean URL');
   await go('/blog.html?cat='+encodeURIComponent('星野摄影')+'&q='+encodeURIComponent('星野'));check(await evaluate("document.querySelectorAll('#archive-list .transmission').length===1 && document.querySelector('#archive-search').value==='星野'"),'direct archive query restores filters');
   await evaluate('window.__sameDocument=42');await click('#navigation [data-nav="projects"]');await waitFor("document.body.dataset.page==='projects'",'SPA projects');
   check(await evaluate('window.__sameDocument===42'),'navigation preserves document and WebGL context');
@@ -124,7 +127,7 @@ try{
   await go('/');await evaluate(`(()=>{const canvas=document.querySelector('.astronomy-canvas'),gl=canvas.getContext('webgl2')||canvas.getContext('webgl');const ext=gl.getExtension('WEBGL_lose_context');if(!ext)throw new Error('Context-loss extension unavailable');ext.loseContext()})()`);
   await waitFor("document.querySelector('#visual-world').dataset.renderer==='canvas'",'Canvas fallback after GPU loss');check(await evaluate("document.querySelector('#visual-world').dataset.loadState==='ready' && !!document.querySelector('h1')"),'WebGL context loss falls back to Canvas without hiding content');await screenshot('canvas-fallback');
   await go('/blog.html');
-  const rss=await evaluate("fetch('feed.xml').then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,'application/xml');return {errors:d.querySelectorAll('parsererror').length,items:d.querySelectorAll('item').length}})");check(rss.errors===0&&rss.items===6,'RSS parses as XML and contains every note');
+  const rss=await evaluate("fetch('feed.xml').then(r=>r.text()).then(t=>{const d=new DOMParser().parseFromString(t,'application/xml');return {errors:d.querySelectorAll('parsererror').length,items:d.querySelectorAll('item').length}})");check(rss.errors===0&&rss.items===SITE.posts.length,'RSS parses as XML and contains every note');
   const reading=await go('/post.html?slug=read-the-night-sky');check(await evaluate("Number(getComputedStyle(document.querySelector('#visual-world')).opacity)<.2"),'reading view dims astronomy background below text');
   const layoutIssues=await evaluate(`Array.from(document.querySelectorAll('button,input,textarea')).filter(e=>e.getClientRects().length).filter(e=>e.getBoundingClientRect().right>innerWidth+1).length`);check(layoutIssues===0,'reading controls stay within viewport');
   check(errors.length===0,'zero console or page errors');check(failed.length===0,'zero failed asset requests');check(external.length===0,'zero external resource requests');
@@ -133,5 +136,5 @@ try{
   const head=await fetch(base+'/',{method:'HEAD'});assert.equal(head.status,200);assert.equal((await head.text()).length,0);assert.match(head.headers.get('x-robots-tag'),/noindex/);checks.push('HEAD support and noindex headers');
   report.status='passed';report.finishedAt=new Date().toISOString();
 }catch(error){report.status='failed';report.failure=error.stack;process.exitCode=1;console.error(error.stack);}
-finally{await writeFile(path.join(root,'docs/acceptance-report.json'),JSON.stringify(report,null,2));cdp?.close();chrome.reap();}
-console.log(`Acceptance ${report.status}: ${routeResults.length} route/viewport states, ${checks.length} checks. Evidence: docs/acceptance-report.json`);
+finally{await writeFile(reportPath,JSON.stringify(report,null,2));cdp?.close();chrome.reap();}
+console.log(`Acceptance ${report.status}: ${routeResults.length} route/viewport states, ${checks.length} checks. Evidence: ${reportPath}`);

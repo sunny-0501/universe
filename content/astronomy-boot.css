@@ -1,8 +1,9 @@
 /* The voyage is a real Three scene; CSS supplies only readable captions and a quiet handoff. */
 html.booting{overflow:hidden}
-html.booting body::before{content:'';position:fixed;inset:0;z-index:999;background:#03050b;pointer-events:none;opacity:1;transition:opacity .85s cubic-bezier(.22,1,.36,1)}
+html.booting:not(.motion-paused) .hero-title{opacity:0}
+html.booting body::before{content:'';position:fixed;inset:0;z-index:999;background:#03050b;pointer-events:none;opacity:1;transition:opacity .42s ease-in-out}
 html.booting.boot-revealing body::before{opacity:0}
-.cosmic-boot{position:fixed;inset:0;z-index:1000;overflow:hidden;background:#03050b;color:#e8edf8;contain:strict;--journey-progress:0;transition:opacity .85s cubic-bezier(.22,1,.36,1);user-select:none;-webkit-user-select:none}
+.cosmic-boot{position:fixed;inset:0;z-index:1000;overflow:hidden;background:#03050b;color:#e8edf8;contain:strict;--journey-progress:0;transition:opacity .42s ease-in-out;user-select:none;-webkit-user-select:none}
 .cosmic-boot.is-revealing{opacity:0;pointer-events:none}
 .journey-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .journey-vignette{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#03050b77 0,transparent 20%,transparent 65%,#03050bcc 100%),radial-gradient(ellipse at 55% 44%,transparent 44%,#02040a66 100%)}
@@ -21,6 +22,5 @@ html.booting.boot-revealing body::before{opacity:0}
 .journey-progress i{display:block;width:100%;height:100%;background:linear-gradient(90deg,#5c7498,#d0deea);transform-origin:left;transform:scaleX(var(--journey-progress))}
 .cosmic-boot[data-state=loading] .journey-canvas{opacity:0}
 .cosmic-boot[data-state=loading] .journey-flash{visibility:hidden}
-.cosmic-boot[data-phase=arrival] .journey-caption{bottom:105px}
-@media(max-width:760px){.journey-brand{top:28px;left:24px;font-size:22px}.journey-caption{left:24px;bottom:142px;max-width:calc(100% - 48px)}.journey-name{font-size:32px}.journey-note{font-size:11px;max-width:270px}.journey-overline{font-size:10px}.boot-skip{right:24px;bottom:max(55px,env(safe-area-inset-bottom));font-size:10px}.journey-progress{left:24px;right:24px;bottom:28px}.cosmic-boot[data-phase=arrival] .journey-caption{bottom:145px}}
+@media(max-width:760px){.journey-brand{top:28px;left:24px;font-size:22px}.journey-caption{left:24px;bottom:142px;max-width:calc(100% - 48px)}.journey-name{font-size:32px}.journey-note{font-size:11px;max-width:270px}.journey-overline{font-size:10px}.boot-skip{right:24px;bottom:max(55px,env(safe-area-inset-bottom));font-size:10px}.journey-progress{left:24px;right:24px;bottom:28px}}
 @media(prefers-reduced-motion:reduce){.cosmic-boot{transition:none}html.booting body::before{display:none}}

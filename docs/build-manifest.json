@@ -826,23 +826,23 @@
     {
       "path": "assets/observatory/observatory.css",
       "source": "content/astronomy.css",
-      "sourceSha256": "decaed6c6b308df7bcd27c3e4d9ae3a6b233d2280505e98b3445fcd96e0b230b",
+      "sourceSha256": "a5863e5b884d19d886423514be612fc824c9ecc89320dfc32487397cf0a15a6e",
       "kind": "astronomy-redesign",
-      "outputSha256": "decaed6c6b308df7bcd27c3e4d9ae3a6b233d2280505e98b3445fcd96e0b230b"
+      "outputSha256": "a5863e5b884d19d886423514be612fc824c9ecc89320dfc32487397cf0a15a6e"
     },
     {
       "path": "assets/observatory/site.js",
       "source": "content/site-app.js",
-      "sourceSha256": "f9ad6da1cc0c107566919921d3837ea4b380862391202b97ee96a792a7e75813",
+      "sourceSha256": "ef9c0c07c8dd921e87a76135d709a7c1f36d82f249ef73caffb32ecfca472afc",
       "kind": "astronomy-redesign",
-      "outputSha256": "f9ad6da1cc0c107566919921d3837ea4b380862391202b97ee96a792a7e75813"
+      "outputSha256": "ef9c0c07c8dd921e87a76135d709a7c1f36d82f249ef73caffb32ecfca472afc"
     },
     {
       "path": "assets/observatory/astronomy-scene.js",
       "source": "content/astronomy-scene.mjs",
-      "sourceSha256": "bce92dbc211ac763091ef3395119cfadbcea80b93a579555030d4d1531cb1f59",
+      "sourceSha256": "9b3e8d3a6d51e7ce52176ba8be68ec8ad788d9330b868ebe802602cbe179c234",
       "kind": "astronomy-redesign",
-      "outputSha256": "bce92dbc211ac763091ef3395119cfadbcea80b93a579555030d4d1531cb1f59"
+      "outputSha256": "9b3e8d3a6d51e7ce52176ba8be68ec8ad788d9330b868ebe802602cbe179c234"
     },
     {
       "path": "assets/observatory/astronomy-primitives.mjs",
@@ -868,37 +868,37 @@
     {
       "path": "assets/observatory/cosmic-bodies.mjs",
       "source": "content/cosmic-bodies.mjs",
-      "sourceSha256": "37aaeb10e5133f1e87759c51424e81761eeab135822c7e7893170621cd095e9e",
+      "sourceSha256": "13f5eafab2b36450120d27700decae0c78c06722cf0dd6b7d55eacca3c0cb9cd",
       "kind": "astronomy-redesign",
-      "outputSha256": "37aaeb10e5133f1e87759c51424e81761eeab135822c7e7893170621cd095e9e"
+      "outputSha256": "13f5eafab2b36450120d27700decae0c78c06722cf0dd6b7d55eacca3c0cb9cd"
     },
     {
       "path": "assets/observatory/cosmic-journey.mjs",
       "source": "content/cosmic-journey.mjs",
-      "sourceSha256": "21d4f11bef8f8a1d1b1406f50435d7b6bdb738cd3a1d04d6e14f1dd0fd31dfca",
+      "sourceSha256": "f7cae31fda135f7f2a58fa978003deabdf7b7d28bde0eecc73736d68f104a180",
       "kind": "astronomy-redesign",
-      "outputSha256": "21d4f11bef8f8a1d1b1406f50435d7b6bdb738cd3a1d04d6e14f1dd0fd31dfca"
+      "outputSha256": "f7cae31fda135f7f2a58fa978003deabdf7b7d28bde0eecc73736d68f104a180"
     },
     {
       "path": "assets/observatory/cosmic-warp.mjs",
       "source": "content/cosmic-warp.mjs",
-      "sourceSha256": "f105d5574191f32e91540893969198ca1c5bcd36b2cd4499362d07ce7c83f23a",
+      "sourceSha256": "4e4ca9b8ec7319d287050ce3e20996d3635e98b983fb2552bdd4314f364d4886",
       "kind": "astronomy-redesign",
-      "outputSha256": "f105d5574191f32e91540893969198ca1c5bcd36b2cd4499362d07ce7c83f23a"
+      "outputSha256": "4e4ca9b8ec7319d287050ce3e20996d3635e98b983fb2552bdd4314f364d4886"
     },
     {
       "path": "assets/observatory/boot.js",
       "source": "content/astronomy-boot.js",
-      "sourceSha256": "6c9b1a432175ccce81f0fa7302677f0b4371e1a234d709d33bf89c2ae0df173d",
+      "sourceSha256": "e888f65c0d6679e28690541f78ec6f624eb4b3a1117d5c6247993e7e40a9dfd7",
       "kind": "astronomy-redesign",
-      "outputSha256": "6c9b1a432175ccce81f0fa7302677f0b4371e1a234d709d33bf89c2ae0df173d"
+      "outputSha256": "e888f65c0d6679e28690541f78ec6f624eb4b3a1117d5c6247993e7e40a9dfd7"
     },
     {
       "path": "assets/observatory/boot.css",
       "source": "content/astronomy-boot.css",
-      "sourceSha256": "17501569bce3443dba417656070231f703cbae93fb1be3d55a07b1dd41c06d76",
+      "sourceSha256": "c7d73295a197665ce4b2a5fb133eccb40830ea928c0ed07144fdd2445ad43cf0",
       "kind": "astronomy-redesign",
-      "outputSha256": "17501569bce3443dba417656070231f703cbae93fb1be3d55a07b1dd41c06d76"
+      "outputSha256": "c7d73295a197665ce4b2a5fb133eccb40830ea928c0ed07144fdd2445ad43cf0"
     },
     {
       "path": "assets/observatory/writer.js",

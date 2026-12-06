@@ -40,7 +40,7 @@ for(const file of active){const s=await text(file);assert.ok(!/sound-lines|wire-
 const scene=await text('src/assets/observatory/astronomy-scene.js');assert.match(scene,/export async function createObservatory/);assert.ok(!/\bfetch\s*\(|https?:\/\//.test(scene),'Scene has network dependency');
 const boot=await text('src/assets/observatory/boot.js');assert.match(boot,/createCosmicJourney/);assert.match(boot,/boottime/);
 const journey=await text('src/assets/observatory/cosmic-journey.mjs');
-assert.match(journey,/from '\.\/cosmic-warp\.mjs'/);assert.match(journey,/const DURATION = 12\.4;/);
+assert.match(journey,/from '\.\/cosmic-warp\.mjs'/);assert.match(journey,/const DURATION = 9\.2;/);
 assert.match(boot,/duration=instance\.duration/);assert.ok(!/time\/15|Math\.min\(15|time>=15/.test(boot),'Stale opening duration');
 for(const selector of ['journey-flash','boot-revealing'])assert.ok(boot.includes(selector),'Missing opening integration '+selector);
 assert.ok(!/journey-focus|目标锁定|已锁定|warp-earth|secondWarp/.test(boot+journey),'Retired target marker or second crossing');

@@ -11,7 +11,7 @@ import {connectCdp} from './lib/cdp.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const scratch=process.env.PI_SCRATCH_DIR||path.join(root,'Temp');
 await mkdir(scratch,{recursive:true});process.env.TEMP=scratch;process.env.TMP=scratch;
-const output=path.join(root,'docs/celestial-quality');await mkdir(output,{recursive:true});
+const output=process.env.TEST_EVIDENCE_DIR||path.join(root,'docs/celestial-quality');await mkdir(output,{recursive:true});
 if(process.platform==='win32'&&!process.env.CHROME_PATH)for(const f of ['C:/Program Files/Google/Chrome/Application/chrome.exe','C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'])if(existsSync(f)){process.env.CHROME_PATH=f;break;}
 const base=process.env.TEST_BASE||'http://127.0.0.1:4321',port=27016;
 const report={version:6,startedAt:new Date().toISOString(),base,checks:[],states:[],opening:[],errors:[],failed:[],external:[]};
@@ -111,8 +111,15 @@ try{
     check(await evaluate('window.__originalCanvas===document.querySelector(".astronomy-canvas")'),viewport.name+' navigation keeps one canvas and renderer');
     const solar=await record(viewport.name+'-orbits');
     check(solar.solar?.planets.length===8&&solar.solar.asteroids>=1000,viewport.name+' solar system contains eight planets and an asteroid belt');
-    const solarLayout=await evaluate("(()=>{const el=document.querySelector('.solar-stage'),r=el.getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height,parentWidth:el.parentElement.getBoundingClientRect().width}})()");
-    check((viewport.mobile?Math.abs(solarLayout.width-Math.min(viewport.width*.46,190))<.1:Math.abs(solarLayout.width-solarLayout.parentWidth*.54)<1)&&solarLayout.x+solarLayout.width/2>viewport.width*.6&&solarLayout.y<180,viewport.name+' solar system matches the reference width with mobile adaptation');
+    const solarLayout=await evaluate("(()=>{const el=document.querySelector('.solar-stage'),r=el.getBoundingClientRect(),intro=document.querySelector('.solar-intro').getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:r.height,titleTop:intro.top,overflow:document.documentElement.scrollWidth-innerWidth}})()");
+    const bodies=[solar.solar.sun,...solar.solar.planets];
+    const span=Math.max(...bodies.map(p=>p.x+p.radius))-Math.min(...bodies.map(p=>p.x-p.radius));
+    if(viewport.mobile){
+      check(span/viewport.width>=.64&&span/viewport.width<=.76,viewport.name+' visible solar system fills about two thirds of the viewport');
+      check(Math.max(...bodies.map(p=>p.y+p.radius))<solarLayout.titleTop-16&&solarLayout.overflow===0,viewport.name+' solar system clears the title and page bounds');
+    }else{
+      check(solarLayout.x+solarLayout.width/2>viewport.width*.6,viewport.name+' solar system retains its right-hand composition');
+    }
     check(solar.solar.sun.radius>solarLayout.width*.055&&solar.solar.sun.radius>Math.max(...solar.solar.planets.map(p=>p.radius))*2,viewport.name+' the Sun is a dominant visible body');
     check(solar.solar.planets.every(p=>p.x-p.radius>0&&p.x+p.radius<viewport.width&&p.y-p.radius>85),viewport.name+' planets remain below the navigation and within the viewport');
     await shot(viewport.name+'-orbits');
@@ -177,7 +184,7 @@ try{
     context=base+'/?boot&boottime=1';await cdp.send('Page.navigate',{url:context});
     await until("document.querySelector('.boot')?.dataset.frozen==='true' && window.asterBoot?.getState().ready",'3D voyage ready');
     const voyageStates=[];
-    for(const [seconds,phase]of [[1,'galaxy'],[4.1,'warp-solar'],[5.5,'solar'],[8.7,'approach-earth'],[10.3,'earth'],[11.9,'arrival']]){
+    for(const [seconds,phase]of [[1.2,'galaxy'],[2.37,'warp-solar'],[3.7,'solar'],[5.9,'approach-earth'],[7.85,'earth'],[9,'arrival']]){
       await evaluate(`window.asterBoot.seek(${seconds})`);const actual=await evaluate('window.asterBoot.getState()');
       check(actual.journey?.renderer==='webgl'&&actual.phase===phase&&await evaluate("document.querySelector('main').inert"),viewport.name+' voyage '+phase+' renders in 3D with page focus protected');
       report.opening.push({viewport:viewport.name,...actual});await shot(viewport.name+'-voyage-'+phase);
@@ -186,35 +193,38 @@ try{
     const distance=(a,b)=>Math.hypot(...a.map((value,index)=>value-b[index]));
     check(voyageStates.every((value,index)=>index===0||distance(value.camera.position,voyageStates[index-1].camera.position)>.01),viewport.name+' voyage moves the camera through real world-space positions');
     check(voyageStates.every(value=>value.render.calls>0&&(value.phase.startsWith('warp-')?value.render.triangles>=value.objects.trails*2:value.render.triangles>1000||value.render.points>10000)),viewport.name+' each voyage phase submits real GPU geometry');
-    check(voyageStates.every(value=>value.warmed&&value.duration===12.4&&value.cameraPath==='single-warp-gentle-approach'),viewport.name+' every scene is prewarmed before the single-crossing voyage');
-    check(voyageStates[1].warp.power>.9&&voyageStates[3].warp.power===0&&voyageStates[1].objects.trails===(viewport.mobile?360:700),viewport.name+' only the interstellar crossing renders depth streaks');
-    await evaluate('window.asterBoot.seek(2.9)');const warpEarly=await evaluate('window.asterBoot.getState().journey.warp');
-    await evaluate('window.asterBoot.seek(4.1)');const warpLate=await evaluate('window.asterBoot.getState().journey.warp');
+    check(voyageStates.every(value=>value.warmed&&value.duration===9.2&&value.cameraPath==='single-warp-gentle-approach'),viewport.name+' every scene is prewarmed before the single-crossing voyage');
+    check(voyageStates[1].warp.power>.9&&voyageStates[3].warp.power===0&&voyageStates[1].objects.trails===(viewport.mobile?216:420),viewport.name+' only the interstellar crossing renders depth streaks');
+    await evaluate('window.asterBoot.seek(1.91)');const warpEarly=await evaluate('window.asterBoot.getState().journey.warp');
+    await evaluate('window.asterBoot.seek(2.37)');const warpLate=await evaluate('window.asterBoot.getState().journey.warp');
     check(warpLate.speed>warpEarly.speed*4&&warpLate.distance>warpEarly.distance,viewport.name+' the single crossing accelerates through real depth');
+    await evaluate('window.asterBoot.seek(2.91)');const braking=await evaluate('window.asterBoot.getState().journey.warp');
+    check(braking.speed<warpLate.speed*.25&&braking.distance>warpLate.distance,viewport.name+' the crossing brakes continuously into the solar reveal');
+    check(voyageStates[2].opacity.orbits===1&&voyageStates[3].opacity.orbits<.34,viewport.name+' orbit lines dim as the camera follows Earth');
     check(await evaluate("!document.querySelector('.journey-focus')&&!/定位中|已锁定|目标锁定/.test(document.querySelector('.boot').textContent)"),viewport.name+' opening has no target marker or lock label');
-    const approach=await evaluate("(()=>{const samples=[];for(let t=6.15;t<=11.4;t+=.15){window.asterBoot.seek(t);samples.push(window.asterBoot.getState().journey)}return samples})()");
+    const approach=await evaluate("(()=>{const samples=[];for(let t=4.45;t<=8.55;t+=.15){window.asterBoot.seek(t);samples.push(window.asterBoot.getState().journey)}return samples})()");
     check(approach.every(value=>value.warp.power===0&&value.warp.flash===0&&value.camera.fov===(viewport.mobile?54:48)),viewport.name+' the entire Earth approach has no second warp, flash or FOV surge');
     const ranges=approach.map(value=>distance(value.camera.position,value.earth.position));
     check(ranges.every((value,index)=>index===0||value<=ranges[index-1]+.001)&&ranges.at(-1)<ranges[0]*.04,viewport.name+' the camera continuously approaches Earth without a reverse jump');
     const steps=approach.slice(1).map((value,index)=>distance(value.camera.position,approach[index].camera.position));
     check(steps.at(-4)<steps[5]*.1,viewport.name+' Earth approach decelerates into a quiet arrival');
-    await evaluate('window.asterBoot.seek(4.62)');const flash=await evaluate("Number(getComputedStyle(document.querySelector('.journey-flash')).opacity)");
-    check(flash>.9,viewport.name+' interstellar arrival retains one brief flash');await shot(viewport.name+'-flash-solar');
-    for(const seconds of [0,2.65,3.9,5.1,7.25,8.7,9.22,9.6,11.9]){
+    await evaluate('window.asterBoot.seek(2.98)');const flash=await evaluate("Number(getComputedStyle(document.querySelector('.journey-flash')).opacity)");
+    check(flash>0&&flash<=.10,viewport.name+' interstellar arrival retains a restrained exposure lift');await shot(viewport.name+'-flash-solar');
+    for(const seconds of [0,1.8,2.37,3.25,4.45,5.9,6.97,7.85,9]){
       await evaluate(`window.asterBoot.seek(${seconds})`);
       check(await evaluate("Number(getComputedStyle(document.querySelector('.journey-flash')).opacity)===0"),viewport.name+' flash stays off outside arrivals at '+seconds);
     }
-    await evaluate('window.asterBoot.seek(4.1)');const warpFrame=(await cdp.send('Page.captureScreenshot',{format:'png'})).data;
-    await evaluate('window.asterBoot.seek(10.3);window.asterBoot.seek(4.1)');const replayFrame=(await cdp.send('Page.captureScreenshot',{format:'png'})).data;
+    await evaluate('window.asterBoot.seek(2.37)');const warpFrame=(await cdp.send('Page.captureScreenshot',{format:'png'})).data;
+    await evaluate('window.asterBoot.seek(7.85);window.asterBoot.seek(2.37)');const replayFrame=(await cdp.send('Page.captureScreenshot',{format:'png'})).data;
     check(warpFrame===replayFrame,viewport.name+' reverse seek reproduces the same rendered warp frame');
     check(voyageStates.every(value=>JSON.stringify(value.resources)===JSON.stringify(voyageStates[0].resources)),viewport.name+' voyage reuses its owned resources across every scale');
-    await evaluate('window.asterBoot.seek(9.19)');const beforeHandoff=await evaluate('window.asterBoot.getState().journey');
-    await evaluate('window.asterBoot.seek(9.21)');const afterHandoff=await evaluate('window.asterBoot.getState().journey');
+    await evaluate('window.asterBoot.seek(6.95)');const beforeHandoff=await evaluate('window.asterBoot.getState().journey');
+    await evaluate('window.asterBoot.seek(6.97)');const afterHandoff=await evaluate('window.asterBoot.getState().journey');
     check(!beforeHandoff.earth.handoff&&afterHandoff.earth.handoff&&distance(beforeHandoff.earth.position,afterHandoff.earth.position)<.02&&Math.abs(beforeHandoff.earth.radius-afterHandoff.earth.radius)<1e-6,viewport.name+' detailed Earth handoff preserves world position and radius');
     check(distance(beforeHandoff.camera.position,afterHandoff.camera.position)<.25,viewport.name+' camera stays continuous across the high-detail handoff');
     check(beforeHandoff.opacity.earth>0&&afterHandoff.opacity.earth<1&&beforeHandoff.opacity.solar===1&&afterHandoff.opacity.solar===1,viewport.name+' both Earth models overlap during the detail handoff without a visibility gap');
-    await evaluate('window.asterBoot.seek(11.9)');const memory=await evaluate('window.asterBoot.getState().journey.render');
-    await evaluate('for(let i=0;i<60;i++)window.asterBoot.seek(i%2?8.7:11.9)');const repeated=await evaluate('window.asterBoot.getState().journey.render');
+    await evaluate('window.asterBoot.seek(9)');const memory=await evaluate('window.asterBoot.getState().journey.render');
+    await evaluate('for(let i=0;i<60;i++)window.asterBoot.seek(i%2?6.45:9)');const repeated=await evaluate('window.asterBoot.getState().journey.render');
     check(memory.geometries===repeated.geometries&&memory.textures===repeated.textures,viewport.name+' repeated scene renders keep GPU allocations stable');
     await cdp.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
     await cdp.send('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape',windowsVirtualKeyCode:27});
@@ -248,4 +258,4 @@ try{
   report.status='passed';report.finishedAt=new Date().toISOString();
 }catch(error){report.status='failed';report.failure=error.stack;process.exitCode=1;console.error(error.stack);}
 finally{await writeFile(path.join(output,'acceptance.json'),JSON.stringify(report,null,2));cdp?.close();chrome.reap();}
-console.log(`Celestial acceptance ${report.status}: ${report.checks.length} checks; docs/celestial-quality/acceptance.json`);
+console.log(`Celestial acceptance ${report.status}: ${report.checks.length} checks; ${path.join(output,'acceptance.json')}`);

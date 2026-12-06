@@ -262,9 +262,7 @@ export async function createObservatory(host, { paused = false } = {}) {
   for (const id of ids) models.set(id, { id, root: null, parts: [], cores: [], assemblies: [], active: false, assembly: 0, base: [0, 0, 0], travel: {x:0,y:0,z:0,scale:1}, view: {yaw:0,pitch:0,zoom:1} });
   const originalStyle = { position: host.style.position, inset: host.style.inset, pointerEvents: host.style.pointerEvents };
   const originalData = new Map(['scene', 'phase', 'renderer', 'loadState', 'activity'].map(key => [key, host.dataset[key]]));
-  const hiddenFallbacks = Array.from(host.querySelectorAll('.world-fallback')).map(node => [node, node.hidden, node.style.display]);
   host.style.position = 'fixed'; host.style.inset = '0'; host.style.pointerEvents = 'none';
-  for (const [node] of hiddenFallbacks) { node.hidden = true; node.style.display = 'none'; }
   setData(host, 'scene', currentScene); setData(host, 'phase', 'revealing'); setData(host, 'loadState', 'loading');
 
   function listen(node, type, handler, options) {
@@ -540,10 +538,10 @@ export async function createObservatory(host, { paused = false } = {}) {
       rotation.targetYaw = clamp(rotation.targetYaw + dragVelocityX * dt, -1.1, 1.1);
       const pitchLimit=currentScene==='orbits'?.27:.48;
       rotation.targetPitch = clamp(rotation.targetPitch + dragVelocityY * dt, -pitchLimit, pitchLimit);
-      dragVelocityX *= Math.exp(-5.2 * dt); dragVelocityY *= Math.exp(-5.2 * dt);
+      dragVelocityX *= Math.exp(-7.2 * dt); dragVelocityY *= Math.exp(-7.2 * dt);
     }
-    rotation.yaw = damp(rotation.yaw, rotation.targetYaw, pointerDown ? 17 : 8.5, dt);
-    rotation.pitch = damp(rotation.pitch, rotation.targetPitch, pointerDown ? 17 : 8.5, dt);
+    rotation.yaw = damp(rotation.yaw, rotation.targetYaw, pointerDown ? 17 : 11, dt);
+    rotation.pitch = damp(rotation.pitch, rotation.targetPitch, pointerDown ? 17 : 11, dt);
     state.zoom = damp(state.zoom, state.targetZoom, 7, dt);
     const target = explicitInspect || held ? 1 : 0;
     // Two semi-implicit spring steps remain stable at the .05s frame clamp.
@@ -562,7 +560,8 @@ export async function createObservatory(host, { paused = false } = {}) {
     const view=model.id===currentScene?{yaw:state.rotation.yaw,pitch:state.rotation.pitch,zoom:state.zoom}:model.view;
     model.root.rotation.set(model.base[0]+view.pitch+state.pointer.y*.025+Math.sin(time*.13)*.012*drift,
       model.base[1]+view.yaw+state.pointer.x*.045+Math.sin(time*.095)*.016*drift,model.base[2]);
-    model.root.scale.setScalar(sceneScale(model.id)*travel.scale*view.zoom);
+    const mobileSolarScale = model.id === 'orbits' && state.width <= 760 ? 1.34 : 1;
+    model.root.scale.setScalar(sceneScale(model.id) * mobileSolarScale * travel.scale * view.zoom);
     if(model.sunLight)model.sunLight.intensity=(model.sunIntensity||24)*(stage.scale.x*model.root.scale.x)**2;
     for(const core of model.cores){core.shell.rotation.y=core.tilt+time*core.spin;core.full.visible=true;}
     for(const entry of model.parts){if(entry.motion)entry.motion(time,entry);const n=entry.node;n.position.copy(entry.basePosition);n.rotation.copy(entry.baseRotation);n.scale.copy(entry.baseScale);n.visible=true;}
@@ -763,7 +762,7 @@ export async function createObservatory(host, { paused = false } = {}) {
   } catch { installFallback(); }
   const initial=models.get(currentScene);initial.active=true;initial.assembly=0;
   initial.travel={x:.035,y:-.008,z:0,scale:1};
-  job={type:'revealing',incoming:currentScene,start:0,origin:{...initial.travel},outgoing:[],duration:.85,elapsed:0};
+  job={type:'revealing',incoming:currentScene,start:0,origin:{...initial.travel},outgoing:[],duration:.36,elapsed:0};
   ready = true; setData(host, 'loadState', 'ready');
   listen(window, 'resize', resize, { passive: true }); listen(window, 'scroll', layoutChanged, { passive: true });
   listen(window, 'pointermove', pointerMoved, { passive: false }); listen(window, 'pointerdown', pointerPressed, { passive: false });
@@ -866,7 +865,6 @@ export async function createObservatory(host, { paused = false } = {}) {
       for (const key of Object.keys(images)) delete images[key]; for (const key of Object.keys(maps)) delete maps[key];
       for (const [node, style] of anchorStyles) Object.assign(node.style, style); anchorStyles.clear();
       canvas?.remove();
-      for (const [node, hidden, display] of hiddenFallbacks) { node.hidden = hidden; node.style.display = display; }
       Object.assign(host.style, originalStyle);
       for (const [key, value] of originalData) { if (value === undefined) delete host.dataset[key]; else host.dataset[key] = value; }
       if (window.__astronomyScene === api) delete window.__astronomyScene;

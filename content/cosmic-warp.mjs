@@ -117,7 +117,7 @@ void main() {
  * Returns { update, trailCount, pointCount }; exactly two static GPU batches.
  */
 export function buildWarpTunnel({ THREE, mobile, root, ownGeometry, ownMaterial }) {
-  const trailCount = mobile ? 360 : 700;
+  const trailCount = mobile ? 216 : 420;
   const pointCount = mobile ? 220 : 420;
   const xScale = mobile ? 0.52 : 1.48;
   let seed = 0x57415250;
@@ -146,8 +146,8 @@ export function buildWarpTunnel({ THREE, mobile, root, ownGeometry, ownMaterial 
     const y = Math.sin(angle) * radius;
     const phase = ((i + random()) / trailCount) * SPAN;
     const width = 0.065 + Math.pow(random(), 2) * 0.14;
-    const length = 28 + Math.pow(random(), 0.65) * 62;
-    const brightness = 0.70 + random() * 0.55;
+    const length = 21 + Math.pow(random(), 0.65) * 46.5;
+    const brightness = 0.55 + random() * 0.48;
     const cold = Math.pow(random(), 2) * 0.85;
     for (let j = 0; j < 4; j++) {
       const vertex = i * 4 + j;

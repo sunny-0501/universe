@@ -430,7 +430,7 @@ export function buildGalaxy({ THREE, ASTRO, mobile, root, ownGeometry, ownMateri
       const turn = angle + Math.atan2(radius * 1.31 / (radius + .28), 1.) + normal() * .23;
       const extentX = emission ? .035 + random() * .082 : .045 + random() * .155;
       const extentY = emission ? .025 + random() * .058 : .022 + random() * .065;
-      const gaps = .18 + .82 * Math.pow(.5 + .5 * Math.sin(radius * 9.3 + arm * 2.6), 1.8);
+      const gaps = .25 + .75 * Math.pow(.5 + .5 * Math.sin(radius * 9.3 + arm * 2.6), 1.8);
       const density = emission ? (.10 + random() * .18) * smoothRadius(radius)
         : (.18 + random() * .42) * gaps;
       for (let corner = 0; corner < 4; corner++) {
@@ -503,7 +503,6 @@ const EARTH_FRAGMENT_DECLARATIONS = `
   #define COSMIC_CLOUD_TAPS 1
 #endif
 uniform vec3 uEarthSunWorld, uEarthSunLocal;
-uniform float uEarthTime;
 uniform sampler2D uEarthCloudMap;
 uniform mat4 uEarthCloudFromGround;
 uniform mat3 uEarthCloudUvTransform;
@@ -646,7 +645,7 @@ export function buildEarth({ THREE, ASTRO, mobile, root, maps, ownGeometry, ownM
   const sunWorld = new THREE.Vector3(-.65, .55, .74).normalize();
   const earthUniforms = {
     uEarthSunWorld: { value: sunWorld }, uEarthSunLocal: { value: sunWorld.clone() },
-    uEarthTime: { value: 0 }, uEarthCloudMap: { value: maps.clouds },
+    uEarthCloudMap: { value: maps.clouds },
     uEarthCloudFromGround: { value: root.matrixWorld.clone() },
     uEarthCloudUvTransform: { value: maps.clouds.matrix }
   };
@@ -675,17 +674,6 @@ export function buildEarth({ THREE, ASTRO, mobile, root, maps, ownGeometry, ownM
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
         float waterGrain = cosmicNoise(vEarthLocal * 48.);
         roughnessFactor = mix(.94, .23 + waterGrain * .075, oceanMask);`)
-      .replace('#include <normal_fragment_maps>', `#include <normal_fragment_maps>
-        float footprint = max(length(dFdx(vEarthLocal)), length(dFdy(vEarthLocal)));
-        float waveFilter = 1. - smoothstep(.008, .028, footprint);
-        float waveHeight = sin(dot(vEarthLocal, vec3(138., 19., 94.)) + uEarthTime * .12)
-          * cos(dot(vEarthLocal, vec3(-46., 118., 73.)) - uEarthTime * .09) * .00013 * waveFilter;
-        vec3 dpdx = dFdx(-vEarthView), dpdy = dFdy(-vEarthView);
-        vec3 tangentX = cross(dpdy, normal), tangentY = cross(normal, dpdx);
-        float determinant = dot(dpdx, tangentX);
-        vec3 gradient = (tangentX * dFdx(waveHeight) + tangentY * dFdy(waveHeight))
-          * sign(determinant) / max(abs(determinant), 1e-10);
-        normal = normalize(normal - oceanMask * gradient / max(1., length(gradient) / .055));`)
       .replace('#include <lights_physical_fragment>', `#include <lights_physical_fragment>
         // Water's dielectric F0, with glints produced by the existing GGX light.
         material.specularColor = mix(material.specularColor, vec3(.0204), oceanMask);`)
@@ -699,7 +687,7 @@ export function buildEarth({ THREE, ASTRO, mobile, root, maps, ownGeometry, ownM
         reflectedLight.indirectDiffuse *= mix(.012, .34, earthDay);
         reflectedLight.indirectSpecular *= earthDay * .25;`);
   };
-  earthMaterial.customProgramCacheKey = () => 'cosmic-earth-shadowed-ggx-r180-v3';
+  earthMaterial.customProgramCacheKey = () => 'cosmic-earth-shadowed-ggx-r180-v4';
   const globe = new THREE.Mesh(surfaceGeometry, earthMaterial);
   globe.name = 'cosmic-earth-local-daymap';
   root.add(globe);
@@ -806,7 +794,6 @@ export function buildEarth({ THREE, ASTRO, mobile, root, maps, ownGeometry, ownM
     moon.position.set(lunar.x, lunar.y, lunar.z);
     // Local +X is the near-side meridian. One turn per orbit keeps it Earth-facing.
     moon.quaternion.copy(lunarPlane).multiply(lunarSpin.setFromAxisAngle(lunarUp, lunar.phase + Math.PI));
-    earthUniforms.uEarthTime.value = seconds;
     earthMaterial.opacity = moonMaterial.opacity = alpha;
     earthMaterial.depthWrite = moonMaterial.depthWrite = solidDepth;
     cloudMaterial.opacity = alpha * .90;

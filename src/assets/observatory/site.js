@@ -30,7 +30,7 @@
     if(widest>available)title.style.fontSize=(Math.floor(base*available/widest*10)/10)+'px';
   }
   let motionPaused = readStore('xingxu-motion') === 'off' || (readStore('xingxu-motion') === null && reduced.matches);
-  let scene, animationContext, revealObserver, graphicObserver, tocObserver, pageCleanup, navigationId = 0, navigating = false;
+  let scene, animationContext, tocObserver, pageCleanup, navigationId = 0;
   let currentPage = 'home', currentAddress = location.pathname+location.search, pageReady = Promise.resolve(), toastTimer, scrollQueued = false;
   const routes = { 'index.html':'home','blog.html':'blog','post.html':'post','projects.html':'projects','about.html':'about','contact.html':'contact','doc.html':'doc','write.html':'write','credits.html':'credits','404.html':'notfound' };
   const pagePath = () => location.pathname.split('/').pop() || 'index.html';
@@ -103,7 +103,6 @@
     </section><section class="section blog-overview" aria-labelledby="blog-overview-title"><div class="section-head reveal"><div><div class="section-number">一座真正可以回来的个人博客</div><h2 class="section-title" id="blog-overview-title">先读一篇，再去看世界。</h2><p class="section-sub">天文只是其中一扇窗。随笔、项目和阅读，也都值得被认真留下。</p></div><div class="blog-stats" aria-label="博客统计"><div><strong>${allPosts.length}</strong><span>篇文章</span></div><div><strong>${new Set(allPosts.map(p=>typeForPost(p))).size}</strong><span>种内容</span></div><div><strong>RSS</strong><span>可订阅</span></div></div></div><div class="content-type-grid" aria-label="按内容类型浏览">${contentTypes.map(t=>`<a class="content-type-card" data-type="${esc(t.id)}" href="blog.html?type=${encodeURIComponent(t.id)}"><strong>${esc(t.label)}</strong><span>${esc(t.description)}</span><small>${typeCount(t.id)} 篇</small></a>`).join('')}</div><div class="category-rail reveal" aria-label="按主题浏览"><span>按主题浏览</span>${[...new Set(allPosts.map(p=>p.category))].map(c=>`<a href="blog.html?cat=${encodeURIComponent(c)}">${esc(c)}<small>${allPosts.filter(p=>p.category===c).length}</small></a>`).join('')}</div></section><section class="section" id="transmissions"><div class="section-head reveal"><div><div class="section-number">最近写下的</div><h2 class="section-title">来自这座博客的文章</h2><p class="section-sub">不赶路，慢慢看。每一个问题，都值得留下。</p></div>${link('blog.html','全部文章')}</div><div class="transmission-list">${allPosts.slice(0,5).map(transmission).join('')}</div></section>
     <section class="section featured-work"><div class="section-head reveal"><div><div class="section-number">把好奇变成一次出发</div><h2 class="section-title">下一站，看哪里？</h2><p class="section-sub">从身边的夜空开始，向遥远的光走近一点。</p></div>${link('projects.html','探索计划')}</div><div class="work-grid"><article class="work reveal"><a class="work-art-link" href="${esc(first.link)}"><div class="work-art">${workGraphic('constellation')}</div><div class="work-topline"><span class="mono">观星入门 / 找到你的第一颗星</span>${arrow}</div><h3>${esc(first.name)}</h3></a><p>${esc(first.desc)}</p>${tags(first.tags)}</article><article class="work reveal"><a class="work-art-link" href="post.html?slug=walk-on-the-moon"><div class="work-art">${workGraphic('moon')}</div><div class="work-topline"><span class="mono">月面观察 / 沿着光与影的边界</span>${arrow}</div><h3>去月面，散一次步</h3></a><p>把整轮月亮，变成一片可以慢慢阅读的风景。先画下轮廓，再认识那些遥远的名字。</p>${tags(['月球','晨昏线','观察'])}</article></div></section>
     <section class="fragments"><div class="reveal"><div class="section-number">关于这座观测站</div><h2 class="fragment-heading">宇宙很大，<br>从一颗星开始。</h2><p class="fragment-intro">用眼睛认识夜空，用镜头收藏微光，用文字留下发现。那些看似遥远的事，也能从今晚开始。</p>${link('about.html','认识星序')}</div><div class="reveal"><div class="interest-line"><strong>认识夜空</strong><span>星图 / 星座 / 寻星</span></div><div class="interest-line"><strong>走近月光</strong><span>月面 / 阴影 / 草图</span></div><div class="interest-line"><strong>收藏远方</strong><span>星云 / 星系 / 星野摄影</span></div><div class="touhou-note"><span class="seal" aria-hidden="true">星光</span><p>不必一次看懂宇宙。<br>给好奇心，多一点时间。</p></div></div></section></div><div class="sky-ribbon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M5 5l14 14M5 19 19 5" stroke="currentColor" stroke-width=".8"/></svg><span lang="en">Stay curious. The sky is not the limit.</span></div>`;
-    main.innerHTML=`<div class="shell blog-home"><section class="blog-home-head" aria-label="sunny 的个人博客"><div class="blog-home-copy"><p class="eyebrow intro-motion">sunny / personal blog</p><h1 class="blog-home-title intro-motion">记录正在发生的事。</h1><p class="blog-home-lead intro-motion">我是 sunny。这里写天文，也写生活里的片段、正在做的项目和读完之后仍然留下的问题。</p><div class="blog-home-actions intro-motion">${link('blog.html','浏览文章','primary-link')}${link('write.html','写下一篇')}</div><div class="blog-home-meta intro-motion"><span>${allPosts.length} 篇文章</span><span>${contentTypes.length} 种内容</span><span>RSS 可订阅</span></div></div><div class="blog-home-art" data-celestial-anchor aria-label="sunny 博客的天体装饰"><div class="blog-art-label">today, somewhere<br>under the same sky</div><div class="scene-controls"><span>拖动旋转 · 滚轮缩放</span><button type="button" data-scene-reset aria-label="复位天体视角">复位视角</button></div></div></section><div class="blog-home-grid"><div class="blog-main"><section class="blog-section" id="transmissions" aria-labelledby="latest-title"><div class="section-head"><div><div class="section-number">LATEST NOTES / 最近更新</div><h2 class="section-title" id="latest-title">最近写下的文章</h2><p class="section-sub">从今天开始读，或者从一个你感兴趣的词开始。</p></div>${link('blog.html','查看全部')}</div><div class="transmission-list">${latest.map(transmission).join('')}</div></section><section class="blog-type-strip" aria-labelledby="type-title"><div class="section-number">CONTENT / 内容</div><h2 class="section-title" id="type-title">这个博客写些什么？</h2><div class="content-type-grid">${contentTypes.map(t=>`<a class="content-type-card" href="blog.html?type=${encodeURIComponent(t.id)}"><strong>${esc(t.label)}</strong><span>${esc(t.description)}</span><small>${typeCount(t.id)} 篇</small></a>`).join('')}</div></section></div><aside class="blog-sidebar" aria-label="sunny 博客侧栏"><section class="sidebar-card sunny-card"><div class="sidebar-label">ABOUT SUNNY / 关于</div><div class="sunny-avatar" aria-hidden="true">s</div><h2>你好，我是 sunny。</h2><p>我在这里记录看到的、正在做的，以及还没有想明白的事。</p>${link('about.html','了解更多')}</section><section class="sidebar-card sidebar-topics"><div class="sidebar-label">BROWSE / 浏览</div><div class="sidebar-topic-list">${contentTypes.map(t=>`<a href="blog.html?type=${encodeURIComponent(t.id)}"><span>${esc(t.label)}</span><small>${typeCount(t.id)} 篇</small></a>`).join('')}</div></section><section class="sidebar-card sidebar-write"><div class="sidebar-label">WRITE / 写作</div><h2>今天想留下什么？</h2><p>从一个具体的片段开始，写给未来的自己。</p>${link('write.html','打开写作室','primary-link')}</section></aside></div></div>`;
   }
   function renderBlog(){
     const cats=['全部主题',...new Set(allPosts.map(p=>p.category))];
@@ -181,21 +180,19 @@
   function animatePage(){
     if(motionPaused)return;
     const boot=window.asterBoot;
-    if(boot&&!boot.done){if(!bootWaiting){bootWaiting=true;boot.revealed.then(()=>{bootWaiting=false;animationContext?.revert();animationContext=null;revealObserver?.disconnect();animatePage();});}return;}
+    if(boot&&!boot.done){if(!bootWaiting){bootWaiting=true;boot.revealed.then(()=>{bootWaiting=false;animationContext?.revert();animationContext=null;animatePage();});}return;}
     animationContext=gsap.context(()=>{
-      // Source timing: mirror site@@v=7.js L151–155; retained as the motion benchmark.
-      gsap.from('.intro-motion',{y:22,opacity:0,filter:'blur(5px)',duration:.85,stagger:.07,ease:'power3.out',clearProps:'transform,opacity,filter'});
-      if(currentPage==='home')gsap.from('.hero-title .word',{y:30,opacity:0,filter:'blur(8px)',rotationX:-10,transformPerspective:900,duration:1.15,stagger:.13,delay:.12,ease:'power3.out',clearProps:'transform,opacity,filter'});
+      if(currentPage==='home')gsap.from('.hero-title',{y:6,opacity:0,duration:.24,delay:.12,ease:'power2.out',clearProps:'transform,opacity'});
+      const group=$('.article-body',main);
+      if(currentPage==='post'&&group)gsap.from(group,{y:5,opacity:.85,duration:.19,ease:'power2.out',clearProps:'transform,opacity'});
     },main);
-    revealObserver=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){if(!motionPaused)gsap.fromTo(e.target,{opacity:0,y:22},{opacity:1,y:0,duration:.8,ease:'power3.out',clearProps:'opacity,transform'});revealObserver.unobserve(e.target);}},{rootMargin:'0px 0px -25px 0px',threshold:.04});
-    $$('.reveal',main).forEach(el=>revealObserver.observe(el));
   }
   function updateMotion(){
     document.documentElement.classList.toggle('motion-paused',motionPaused);
     const b=$('#motion-toggle');b.setAttribute('aria-pressed',String(motionPaused));b.setAttribute('aria-label',motionPaused?'开启动效':'暂停动效');$('#motion-label').textContent=motionPaused?'动效已暂停':'星空动效';
     scene?.setPaused(motionPaused);
     window.dispatchEvent(new CustomEvent('xingxu-motion-change',{detail:{paused:motionPaused}}));
-    animationContext?.revert();animationContext=null;revealObserver?.disconnect();graphicObserver?.disconnect();
+    animationContext?.revert();animationContext=null;
     gsap.set('.reveal',{clearProps:'transform,opacity'});
     if(!motionPaused)animatePage();
   }
@@ -215,7 +212,7 @@
     if(focus){if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}
   }
   function render({focus=false,scrollTop=true,restoreY}={}){
-    const id=++navigationId;animationContext?.revert();animationContext=null;revealObserver?.disconnect();graphicObserver?.disconnect();tocObserver?.disconnect();pageCleanup?.();pageCleanup=null;
+    const id=++navigationId;animationContext?.revert();animationContext=null;tocObserver?.disconnect();pageCleanup?.();pageCleanup=null;
     currentPage=route();currentAddress=location.pathname+location.search;document.body.dataset.page=currentPage;
     $$('[data-nav]').forEach(a=>{const active=a.dataset.nav===currentPage||(currentPage==='post'||currentPage==='doc')&&a.dataset.nav==='blog';a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
     const titles={home:'sunny · personal blog',blog:'博客 · sunny',projects:'项目 · sunny',about:'关于 sunny',contact:'来信 · sunny',write:'写作室 · sunny',credits:'来源与致谢 · sunny',notfound:'页面未找到 · sunny'};
@@ -240,23 +237,10 @@
       if(Number.isFinite(restoreY))window.scrollTo({top:restoreY,behavior:'instant'});else restoreHash();
       onScroll();return;
     }
-    const ticket=++navigationId;navigating=true;
-    const destination=routes[url.pathname.split('/').pop()||'index.html'];scene?.setPage(scenePage(destination||'home'),{replay:true});
     const restoreY=pop?history.state?.scrollY:undefined;
     if(!pop)savePosition();
-    gsap.killTweensOf(main);gsap.killTweensOf('.transition-rule');
-    if(!motionPaused){
-      await new Promise(resolve=>{
-        gsap.timeline({onComplete:resolve,onInterrupt:resolve})
-          .to(main,{opacity:0,y:-9,filter:'blur(3px)',duration:.28,ease:'power2.in'},0);
-      });
-    }
-    if(ticket!==navigationId)return;
     if(!pop)history.pushState({observatory:true,scrollY:0},'',url);
-    gsap.set(main,{clearProps:'transform,opacity,filter'});
-    const ready=render({focus:true,scrollTop:!pop,restoreY});const renderedId=navigationId;
-    if(!motionPaused)gsap.fromTo(main,{opacity:0,y:12,filter:'blur(3px)'},{opacity:1,y:0,filter:'blur(0px)',duration:.75,ease:'power3.out',clearProps:'transform,opacity,filter'});
-    await ready;if(renderedId===navigationId)navigating=false;
+    await render({focus:true,scrollTop:!pop,restoreY});
   }
   function onScroll(){if(scrollQueued)return;scrollQueued=true;requestAnimationFrame(()=>{scrollQueued=false;document.documentElement.classList.toggle('scrolled',scrollY>25);document.documentElement.classList.toggle('scrolled-far',scrollY>600);const max=document.documentElement.scrollHeight-innerHeight;const read=currentPage==='post'||currentPage==='doc';$('#reading-progress').style.transform=`scaleX(${read&&max>0?Math.min(scrollY/max,1):0})`;const extent=currentPage==='home'?($('.home-hero')?.offsetHeight||innerHeight):(currentPage==='projects'?($('.solar-hero')?.offsetHeight||innerHeight):($('.page-head')?.offsetHeight||innerHeight));const fade=(read||currentPage==='write') ? .7 : Math.max(.16,1-scrollY/Math.max(500,extent*1.3));$('#visual-world').style.setProperty('--world-fade',fade.toFixed(3));});}
   document.addEventListener('click',async e=>{
@@ -283,7 +267,6 @@
   addEventListener('popstate',()=>navigate(new URL(location.href),true));
   addEventListener('scroll',onScroll,{passive:true});
   addEventListener('resize',()=>{if(innerWidth>760)closeMenu();fitHeadline();onScroll();},{passive:true});
-  addEventListener('pageshow',()=>{gsap.set(main,{clearProps:'transform,opacity,filter'});navigating=false;});
   $('#back-top').addEventListener('click',()=>scrollTo({top:0,behavior:motionPaused?'instant':'smooth'}));
   history.scrollRestoration='manual';footer();render();updateMotion();
   document.fonts?.addEventListener('loadingdone',()=>{fitHeadline();onScroll();});
@@ -299,7 +282,7 @@
       if(booting)window.asterBoot.revealed.then(()=>scene.setPaused(motionPaused));else scene.setPaused(motionPaused);
       host.dataset.loadState=['webgl','canvas'].includes(host.dataset.renderer)?'ready':'fallback';
     }catch(error){host.dataset.renderer='fallback';host.dataset.loadState='fallback';host.dataset.phase='settled';host.dataset.failure=error?.message||'scene initialization';}
-    finally{clearTimeout(patience);window.asterBoot?.handoff();}
+    finally{clearTimeout(patience);}
   }
   requestAnimationFrame(()=>setTimeout(loadScene,0));
 })();
